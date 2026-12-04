@@ -64,7 +64,7 @@ class CodeIn(BaseModel):
 @router.post("/run")
 def run(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
-    samples = [t for t in problem["tests"] if not t["hidden"]]
+    samples = [t for t in problem["tests"] if not t.get("hidden", False)]
     return runner.run_tests(problem, body.language, body.code, samples)
 
 

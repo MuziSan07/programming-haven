@@ -378,7 +378,7 @@ export default function HackathonsTab() {
                 {!h.has_prize && <Badge tone="brand">No prize</Badge>}
               </div>
               <h3 className="mt-3 font-semibold">{h.title}</h3>
-              <p className="text-xs text-muted">{new Date(h.starts_at).toLocaleString()} → {new Date(h.ends_at).toLocaleString()}</p>
+              <p className="text-xs text-muted">{new Date(h.starts_at).toLocaleString()} to {new Date(h.ends_at).toLocaleString()}</p>
               <p className="mt-2 text-xs text-faint">{h.enrolled_count} enrolled · {h.submission_count} submissions</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 <Button size="sm" variant="secondary" onClick={() => setView({ mode: "participants", id: h.id })}><Users className="size-3.5" /> Participants</Button>
