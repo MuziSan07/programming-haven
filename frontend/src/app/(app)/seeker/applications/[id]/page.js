@@ -115,7 +115,7 @@ export default function ApplicationPage() {
         {app.stages.map((s) => <Step key={s.index} app={app} stage={s} onBegin={begin} busy={busy} />)}
       </ol>
       <p className="mt-4 text-xs text-faint">
-        Results from each step go to the Programming Haven hiring team. You&apos;ll see your status change here as they review.
+        Results from each step go to the Programmers Heaven hiring team. You&apos;ll see your status change here as they review.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-2">

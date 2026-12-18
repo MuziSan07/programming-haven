@@ -74,7 +74,7 @@ function CreateGroupForm({ targets, onCancel, onCreated }) {
         <div className="sm:col-span-2">
           <label className="label" htmlFor="g-name">Name</label>
           <input id="g-name" className="input" value={form.name} onChange={set("name")} minLength={3} maxLength={80} required
-            placeholder="e.g. Toptal React sprint, October" />
+            placeholder="For example: React sprint, October" />
         </div>
         <div>
           <label className="label" htmlFor="g-target">Target</label>

@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import {
-  Building, Check, ChevronLeft, ChevronRight, CircleCheck, CircleX, Clock, ClipboardPaste, FolderGit2, ListChecks, Send,
+  Check, ChevronLeft, ChevronRight, CircleCheck, CircleX, Clock, ClipboardPaste, FolderGit2, ListChecks, Send,
   Star, Zap,
 } from "lucide-react";
 import { api } from "@/lib/api";
@@ -97,7 +97,9 @@ function ListBlock({ title, items, icon: Icon, tone = "text-brand-2" }) {
 export default function ProjectPage() {
   const { id } = useParams();
   const { user, setUser } = useAuth();
-  const seeker = user?.account_type === "seeker";
+  const applicationId = useSearchParams().get("application");
+  // Job applicants hand in the project for the hiring team; the review isn't shown to them
+  const seeker = user?.account_type === "seeker" || Boolean(applicationId);
   const { data: p, error, loading, reload, setData } = useApi(`/api/projects/${id}`);
   const [form, setForm] = useState({ repo_url: "", notes: "", code: "" });
   const [busy, setBusy] = useState(false);
@@ -150,12 +152,6 @@ export default function ProjectPage() {
         </div>
         <h1 className="mt-3 text-3xl font-bold tracking-tight">{p.title}</h1>
         <p className="mt-2 max-w-3xl text-muted">{p.summary}</p>
-        {p.companies?.length > 0 && (
-          <p className="mt-3 flex flex-wrap items-center gap-1.5 text-xs text-muted">
-            <Building className="size-3.5" /> Assigned in screenings like:
-            {p.companies.map((c) => <span key={c} className="rounded-md bg-surface-2 px-2 py-0.5">{c}</span>)}
-          </p>
-        )}
       </div>
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">

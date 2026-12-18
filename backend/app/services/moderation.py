@@ -20,7 +20,7 @@ CATEGORIES = ["off_topic", "spam", "self_promotion", "harassment", "hate", "sexu
               "cheating", "personal_info", "low_effort", "other"]
 
 POLICY = (
-    "You moderate the community of Programming Haven, a platform where developers prepare for technical "
+    "You moderate the community of Programmers Heaven, a platform where developers prepare for technical "
     "interviews and remote jobs. ALLOW: genuine technical questions, bugs and problems, code, technical "
     "debates and opinions (even heated, if respectful), system design, career questions about tech jobs, "
     "interview experiences, learning progress, achievements (solved problems, offers, certifications, "

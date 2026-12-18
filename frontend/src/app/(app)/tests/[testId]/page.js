@@ -30,7 +30,7 @@ function CameraBox({ proctor, videoRef, className }) {
         <div className="absolute inset-0 flex items-center justify-center text-faint"><Camera className="size-8" /></div>
       )}
       {camera === "on" && (
-        <span className={cx("absolute bottom-2 left-2 flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold",
+        <span className={cx("absolute bottom-2 left-2 flex items-center gap-1 rounded-[4px] px-2 py-0.5 text-[10px] font-semibold",
           !detectorReady ? "bg-surface-3 text-muted" : faceOk ? "bg-ok/90 text-white" : "bg-bad/90 text-white")}>
           <User className="size-3" />
           {!detectorReady ? "Starting AI…" : faces === 0 ? "No face" : faces > 1 ? `${faces} faces` : "Face OK"}

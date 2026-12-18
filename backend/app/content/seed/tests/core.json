@@ -3,7 +3,7 @@
   {
    "id": "python-dev-assessment",
    "title": "Python Developer Assessment",
-   "style": "Turing-style",
+   "style": "Developer assessment",
    "description": "Language knowledge plus two timed coding problems — the format used by many remote talent networks for their first technical screen.",
    "duration_minutes": 35,
    "pass_mark": 70,
@@ -120,7 +120,7 @@
   {
    "id": "algorithms-sprint",
    "title": "Algorithms Sprint",
-   "style": "Codility-style",
+   "style": "Timed test",
    "description": "Three algorithm problems against the clock, scored on hidden test cases for correctness and edge cases.",
    "duration_minutes": 45,
    "pass_mark": 65,

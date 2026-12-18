@@ -5,11 +5,7 @@
    "title": "Unique Paths",
    "difficulty": "Easy",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "A robot stands in the top-left cell of an `m x n` grid and wants to reach the bottom-right cell. It can only move one cell **right** or one cell **down** per step.\n\nReturn the number of distinct paths the robot can take.",
    "examples": [
     {
@@ -109,11 +105,7 @@
    "title": "Unique Paths with Obstacles",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "A robot starts at the top-left of a grid and must reach the bottom-right, moving only **right** or **down**. Cells containing `1` are obstacles the robot cannot enter; cells containing `0` are free.\n\nReturn the number of distinct paths from start to finish. If the start or the finish is blocked, the answer is `0`.",
    "examples": [
     {
@@ -2307,11 +2299,7 @@
    "title": "Minimum Path Sum",
    "difficulty": "Easy",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple"
-   ],
+   "companies": [],
    "description": "You are given a grid of non-negative integers. Starting at the top-left cell, travel to the bottom-right cell moving only **right** or **down**. The cost of a path is the sum of all values on cells it visits (including both ends).\n\nReturn the minimum possible cost.",
    "examples": [
     {
@@ -29762,11 +29750,7 @@
    "title": "House Robber II",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Houses stand in a **circle**, each holding some cash `nums[i]`. A thief may rob any set of houses as long as no two adjacent houses are robbed; because the street is circular, the first and last houses are also adjacent.\n\nReturn the maximum amount the thief can take.",
    "examples": [
     {
@@ -30882,12 +30866,7 @@
    "title": "Longest Common Subsequence",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta"
-   ],
+   "companies": [],
    "description": "Given two strings `text1` and `text2`, return the length of their longest common **subsequence**. A subsequence keeps the relative order of characters but may skip characters; it does not need to be contiguous.\n\nReturn `0` if the strings share no characters.",
    "examples": [
     {
@@ -30987,11 +30966,7 @@
    "title": "Longest Palindromic Subsequence",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given a string `s`, return the length of the longest subsequence of `s` that reads the same forwards and backwards. Characters may be skipped but must keep their original order.",
    "examples": [
     {
@@ -31085,11 +31060,7 @@
    "title": "Count Palindromic Substrings",
    "difficulty": "Easy",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Amazon"
-   ],
+   "companies": [],
    "description": "Given a string `s`, return how many of its **substrings** (contiguous, counted by position, not by distinct text) are palindromes.\n\nFor example in `\"aaa\"` the substrings `\"a\"` at three different positions count three times.",
    "examples": [
     {
@@ -31190,11 +31161,7 @@
    "title": "Distinct Subsequences",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given strings `s` and `t`, return the number of distinct ways `t` can be formed as a subsequence of `s`. Two ways are different if they use a different set of index positions in `s`, even when the resulting letters are the same.",
    "examples": [
     {
@@ -31305,11 +31272,7 @@
    "title": "Interleaving String",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given strings `s1`, `s2` and `s3`, decide whether `s3` can be built by **interleaving** `s1` and `s2`: merge the two strings by repeatedly taking the next unused character from either one, preserving the relative order of characters within each string, until both are exhausted.\n\nReturn `true` if `s3` can be formed this way, otherwise `false`.",
    "examples": [
     {
@@ -31436,11 +31399,7 @@
    "title": "Target Sum",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Meta",
-    "Google",
-    "Amazon"
-   ],
+   "companies": [],
    "description": "You are given an array of non-negative integers `nums` and an integer `target`. Put a `+` or `-` sign in front of every number, then add everything up.\n\nReturn how many different sign assignments make the total equal `target`. Two assignments differ if any single element has a different sign (so zeros each double the count).",
    "examples": [
     {
@@ -31631,11 +31590,7 @@
    "title": "Coin Change II",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given a target `amount` and a list of distinct coin denominations `coins` (each available in unlimited quantity), return the number of **combinations** of coins that add up to `amount`. Order does not matter: `1+2` and `2+1` are the same combination.\n\nReturn `0` if the amount cannot be formed. An amount of `0` has exactly one combination (use no coins).",
    "examples": [
     {
@@ -31780,11 +31735,7 @@
    "title": "Ordered Combination Count",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an array of distinct positive integers `nums` and a `target`, count the number of **sequences** (ordered) of elements from `nums`, with repetition allowed, whose sum is exactly `target`. Sequences with the same numbers in a different order count separately.",
    "examples": [
     {
@@ -31919,12 +31870,7 @@
    "title": "Maximal Square",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a binary matrix of `0`s and `1`s. Find the largest square that contains only `1`s and return its **area** (side length squared). Return `0` if there is no `1`.",
    "examples": [
     {
@@ -70372,12 +70318,7 @@
    "title": "Longest Increasing Path in a Matrix",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer matrix, return the length of the longest **strictly increasing** path. From each cell you may step up, down, left or right (no diagonals, no leaving the grid). A path of a single cell has length 1.",
    "examples": [
     {
@@ -80823,11 +80764,7 @@
    "title": "Stock Trading with Cooldown",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Goldman Sachs"
-   ],
+   "companies": [],
    "description": "`prices[i]` is the price of a stock on day `i`. You may buy and sell as many times as you like, holding at most one share at a time, with one extra rule: after you **sell**, you cannot buy on the very next day (a one-day cooldown).\n\nReturn the maximum total profit.",
    "examples": [
     {
@@ -82951,12 +82888,7 @@
    "title": "Stock Trading with Two Transactions",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Goldman Sachs"
-   ],
+   "companies": [],
    "description": "`prices[i]` is the price of a stock on day `i`. You may complete **at most two** buy-then-sell transactions, and you must sell before you buy again (no overlapping, one share at a time).\n\nReturn the maximum profit. If no profitable trade exists, return `0`.",
    "examples": [
     {
@@ -103093,12 +103025,7 @@
    "title": "Wildcard Matching",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Implement wildcard pattern matching between a string `s` and a pattern `p`. In the pattern, `?` matches exactly one character, `*` matches any sequence of characters (including the empty sequence), and every other character matches only itself.\n\nReturn `true` only if the pattern matches the **entire** string.",
    "examples": [
     {
@@ -103216,12 +103143,7 @@
    "title": "Super Egg Drop",
    "difficulty": "Expert",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Goldman Sachs",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You have `k` identical eggs and a building with `n` floors. There is an unknown critical floor `f` (0 <= f <= n): an egg dropped from any floor above `f` breaks, and from floor `f` or below it survives and can be reused. A broken egg cannot be used again.\n\nReturn the minimum number of drops that **guarantees** you can determine `f` in the worst case.",
    "examples": [
     {
@@ -103346,12 +103268,7 @@
    "title": "Russian Doll Envelopes",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Each envelope is a pair `[width, height]`. One envelope fits inside another only if **both** its width and its height are strictly smaller. Envelopes cannot be rotated.\n\nReturn the largest number of envelopes that can be nested one inside the next.",
    "examples": [
     {
@@ -131544,12 +131461,7 @@
    "title": "Subsets",
    "difficulty": "Easy",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an array `nums` of **distinct** integers, return every possible subset (the power set), including the empty subset and the full set.\n\nEach subset must be listed in ascending order, and the list of subsets must be sorted lexicographically (compare element by element; a shorter list that is a prefix of a longer one comes first). That makes the answer unique, e.g. `[]` always comes first.",
    "examples": [
     {
@@ -135138,11 +135050,7 @@
    "title": "Subsets with Duplicates",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` that may contain **duplicates**, return all distinct subsets. Two subsets are the same if they contain the same values with the same counts.\n\nEach subset is listed in ascending order and the list of subsets is sorted lexicographically (compare element by element; a shorter list that is a prefix of a longer one comes first).",
    "examples": [
     {
@@ -137003,12 +136911,7 @@
    "title": "Permutations",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "LinkedIn"
-   ],
+   "companies": [],
    "description": "Given an array `nums` of **distinct** integers, return all possible orderings (permutations) of its elements.\n\nThe list of permutations must be sorted lexicographically by value (compare element by element), which makes the output unique. For `[3,1,2]` the first permutation is `[1,2,3]` and the last is `[3,2,1]`.",
    "examples": [
     {
@@ -143120,11 +143023,7 @@
    "title": "Permutations with Duplicates",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` that may contain **duplicates**, return all **distinct** permutations. The result must be sorted lexicographically by value (compare element by element), so the output order is unique.",
    "examples": [
     {
@@ -144311,12 +144210,7 @@
    "title": "Combination Sum",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Airbnb",
-    "Meta"
-   ],
+   "companies": [],
    "description": "Given an array of **distinct** positive integers `candidates` and a positive `target`, return every unique combination of candidates that sums to `target`. A candidate may be used any number of times.\n\nEach combination is listed in ascending order and the list of combinations is sorted lexicographically (compare element by element; a prefix comes before its extensions). Return `[]` if no combination exists.",
    "examples": [
     {
@@ -144701,12 +144595,7 @@
    "title": "Letter Combinations of a Phone Number",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Uber"
-   ],
+   "companies": [],
    "description": "On an old phone keypad the digits map to letters: `2`=abc, `3`=def, `4`=ghi, `5`=jkl, `6`=mno, `7`=pqrs, `8`=tuv, `9`=wxyz.\n\nGiven a string `digits` containing only `2`-`9`, return every letter string it could spell, sorted in ascending alphabetical order. If `digits` is empty, return an empty list.",
    "examples": [
     {
@@ -145566,12 +145455,7 @@
    "title": "Palindrome Partitioning",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Split a string `s` into consecutive pieces so that **every piece is a palindrome**. Return all possible partitions.\n\nEach partition is a list of the pieces in order. The list of partitions must be sorted lexicographically (compare piece by piece as strings; a shorter piece that is a prefix of a longer one comes first).",
    "examples": [
     {
@@ -146652,12 +146536,7 @@
    "title": "Word Search",
    "difficulty": "Medium",
    "pattern": "Backtracking",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given a grid of single-character strings and a `word`. Return `true` if the word can be traced through the grid by moving between horizontally or vertically adjacent cells, using each cell **at most once** in one path.",
    "examples": [
     {
@@ -146989,12 +146868,7 @@
    "title": "Jump Game",
    "difficulty": "Easy",
    "pattern": "Greedy",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Google"
-   ],
+   "companies": [],
    "description": "You stand on index `0` of an array `nums`. The value `nums[i]` is the **maximum** number of positions you can jump forward from index `i` (you may also jump any shorter distance, or `0`).\n\nReturn `true` if you can reach the last index, otherwise `false`.",
    "examples": [
     {
@@ -197130,12 +197004,7 @@
    "title": "Jump Game II",
    "difficulty": "Medium",
    "pattern": "Greedy",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "You stand on index `0` of `nums`, where `nums[i]` is the maximum forward jump length from index `i`. The last index is guaranteed to be reachable.\n\nReturn the **minimum number of jumps** needed to reach the last index.",
    "examples": [
     {
@@ -210284,12 +210153,7 @@
    "title": "Gas Station",
    "difficulty": "Medium",
    "pattern": "Greedy",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Bloomberg",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "There are `n` stations on a circular road. Station `i` offers `gas[i]` units of fuel, and driving from station `i` to station `i+1` (wrapping around) burns `cost[i]` units. Your tank is empty and unlimited in capacity; you start at some station, fill up there, and drive clockwise.\n\nReturn the **smallest** starting index from which you can complete one full lap, or `-1` if no starting station works. Your tank must never go below zero while driving.",
    "examples": [
     {
@@ -250444,12 +250308,7 @@
    "title": "Candy Distribution",
    "difficulty": "Hard",
    "pattern": "Greedy",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Apple",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Children stand in a line, each with a rating `ratings[i]`. You must hand out candies so that:\n\n- every child gets at least one candy, and\n- a child with a strictly higher rating than an immediate neighbour gets strictly more candies than that neighbour.\n\nReturn the minimum total number of candies needed.",
    "examples": [
     {
@@ -320606,12 +320465,7 @@
    "title": "Partition Labels",
    "difficulty": "Easy",
    "pattern": "Greedy",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Cut the string `s` into as many consecutive parts as possible so that **each letter appears in at most one part**. Return a list with the length of every part, in order.",
    "examples": [
     {
@@ -320741,12 +320595,7 @@
    "title": "Count of Smaller Numbers After Self",
    "difficulty": "Expert",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, return an array `counts` of the same length where `counts[i]` is the number of elements to the **right** of index `i` that are strictly smaller than `nums[i]`.\n\nA quadratic scan is too slow for the largest inputs; aim for `O(n log n)`.",
    "examples": [
     {

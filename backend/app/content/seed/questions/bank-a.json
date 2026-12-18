@@ -19,10 +19,7 @@
     "operators",
     "numbers"
    ],
-   "companies": [
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-002",
@@ -43,10 +40,7 @@
     "strings",
     "slicing"
    ],
-   "companies": [
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-003",
@@ -67,10 +61,7 @@
     "lists",
     "references"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-004",
@@ -91,10 +82,7 @@
     "truthiness",
     "operators"
    ],
-   "companies": [
-    "Bloomberg",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-005",
@@ -115,10 +103,7 @@
     "numbers",
     "floats"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-006",
@@ -139,10 +124,7 @@
     "scope",
     "loops"
    ],
-   "companies": [
-    "Turing",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-007",
@@ -163,10 +145,7 @@
     "strings",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-008",
@@ -187,10 +166,7 @@
     "comprehensions",
     "scope"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-009",
@@ -204,11 +180,7 @@
     "fundamentals",
     "identity"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-010",
@@ -222,10 +194,7 @@
     "functions",
     "fundamentals"
    ],
-   "companies": [
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-011",
@@ -239,11 +208,7 @@
     "fundamentals",
     "mutability"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-012",
@@ -264,10 +229,7 @@
     "closures",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-013",
@@ -288,10 +250,7 @@
     "generators",
     "iterators"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-014",
@@ -312,10 +271,7 @@
     "exceptions",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-015",
@@ -336,10 +292,7 @@
     "tuples",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-016",
@@ -360,10 +313,7 @@
     "classes",
     "attributes"
    ],
-   "companies": [
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-017",
@@ -384,10 +334,7 @@
     "sorting",
     "stability"
    ],
-   "companies": [
-    "Bloomberg",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-018",
@@ -407,10 +354,7 @@
     "caching",
     "functools"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-019",
@@ -430,10 +374,7 @@
     "context-managers",
     "exceptions"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-020",
@@ -447,11 +388,7 @@
     "generators",
     "iterators"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-021",
@@ -465,10 +402,7 @@
     "context-managers",
     "contextlib"
    ],
-   "companies": [
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-022",
@@ -482,10 +416,7 @@
     "testing",
     "pytest"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-023",
@@ -499,11 +430,7 @@
     "exceptions",
     "design"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-024",
@@ -524,10 +451,7 @@
     "mro",
     "inheritance"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-025",
@@ -548,10 +472,7 @@
     "data-model",
     "hashing"
    ],
-   "companies": [
-    "Google",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-026",
@@ -572,10 +493,7 @@
     "asyncio",
     "concurrency"
    ],
-   "companies": [
-    "Uber",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-027",
@@ -596,10 +514,7 @@
     "generators",
     "coroutines"
    ],
-   "companies": [
-    "Google",
-    "Dropbox"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-028",
@@ -620,10 +535,7 @@
     "copying",
     "references"
    ],
-   "companies": [
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-029",
@@ -637,11 +549,7 @@
     "descriptors",
     "data-model"
    ],
-   "companies": [
-    "Google",
-    "Dropbox",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-030",
@@ -655,10 +563,7 @@
     "data-model",
     "dunder"
    ],
-   "companies": [
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-031",
@@ -672,11 +577,7 @@
     "typing",
     "mypy"
    ],
-   "companies": [
-    "Dropbox",
-    "Stripe",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-032",
@@ -696,10 +597,7 @@
    "tags": [
     "metaclasses"
    ],
-   "companies": [
-    "Google",
-    "Dropbox"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-033",
@@ -720,10 +618,7 @@
     "generators",
     "cleanup"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-034",
@@ -743,10 +638,7 @@
    "tags": [
     "descriptors"
    ],
-   "companies": [
-    "Dropbox",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-py-035",
@@ -760,11 +652,7 @@
     "imports",
     "modules"
    ],
-   "companies": [
-    "Dropbox",
-    "Google",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-001",
@@ -785,11 +673,7 @@
     "types",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-002",
@@ -810,10 +694,7 @@
     "coercion",
     "operators"
    ],
-   "companies": [
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-003",
@@ -834,10 +715,7 @@
     "arrays",
     "sorting"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-004",
@@ -858,10 +736,7 @@
     "hoisting",
     "scope"
    ],
-   "companies": [
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-005",
@@ -882,10 +757,7 @@
     "equality",
     "coercion"
    ],
-   "companies": [
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-006",
@@ -906,10 +778,7 @@
     "arrays",
     "functional"
    ],
-   "companies": [
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-007",
@@ -930,10 +799,7 @@
     "destructuring",
     "es6"
    ],
-   "companies": [
-    "Meta",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-008",
@@ -954,10 +820,7 @@
     "const",
     "mutability"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-009",
@@ -971,11 +834,7 @@
     "scope",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-010",
@@ -989,11 +848,7 @@
     "closures",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-011",
@@ -1007,11 +862,7 @@
     "functions",
     "this"
    ],
-   "companies": [
-    "Amazon",
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-012",
@@ -1032,10 +883,7 @@
     "closures",
     "timers"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-013",
@@ -1056,10 +904,7 @@
     "arrays",
     "gotchas"
    ],
-   "companies": [
-    "Meta",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-014",
@@ -1080,10 +925,7 @@
     "this",
     "call-site"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-015",
@@ -1104,10 +946,7 @@
     "async",
     "errors"
    ],
-   "companies": [
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-016",
@@ -1128,10 +967,7 @@
     "objects",
     "ordering"
    ],
-   "companies": [
-    "Meta",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-017",
@@ -1152,10 +988,7 @@
     "json",
     "gotchas"
    ],
-   "companies": [
-    "Amazon",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-018",
@@ -1176,10 +1009,7 @@
     "strings",
     "unicode"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-019",
@@ -1200,10 +1030,7 @@
     "copying",
     "references"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-020",
@@ -1217,11 +1044,7 @@
     "this",
     "functions"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-021",
@@ -1235,11 +1058,7 @@
     "modules",
     "node"
    ],
-   "companies": [
-    "Microsoft",
-    "Netflix",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-022",
@@ -1253,11 +1072,7 @@
     "dom",
     "events"
    ],
-   "companies": [
-    "Google",
-    "Adobe",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-023",
@@ -1272,11 +1087,7 @@
     "async",
     "errors"
    ],
-   "companies": [
-    "Meta",
-    "Stripe",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-024",
@@ -1297,10 +1108,7 @@
     "hoisting",
     "scope"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-025",
@@ -1321,10 +1129,7 @@
     "iterators",
     "es6"
    ],
-   "companies": [
-    "Meta",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-026",
@@ -1344,10 +1149,7 @@
    "tags": [
     "promises"
    ],
-   "companies": [
-    "Google",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-027",
@@ -1368,10 +1170,7 @@
     "objects",
     "immutability"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-028",
@@ -1392,10 +1191,7 @@
     "event-loop",
     "microtasks"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-029",
@@ -1409,11 +1205,7 @@
     "objects",
     "algorithms"
    ],
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-030",
@@ -1427,11 +1219,7 @@
     "generators",
     "async"
    ],
-   "companies": [
-    "Netflix",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-031",
@@ -1445,11 +1233,7 @@
     "design",
     "patterns"
    ],
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-032",
@@ -1470,10 +1254,7 @@
     "coercion",
     "equality"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-033",
@@ -1494,10 +1275,7 @@
     "classes",
     "inheritance"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-034",
@@ -1518,10 +1296,7 @@
     "event-loop",
     "promises"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qa-js-035",
@@ -1535,11 +1310,7 @@
     "performance",
     "v8"
    ],
-   "companies": [
-    "Google",
-    "Netflix",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-001",
@@ -1560,11 +1331,7 @@
     "any",
     "unknown"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-002",
@@ -1584,11 +1351,7 @@
     "types",
     "interfaces"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-003",
@@ -1609,10 +1372,7 @@
     "structural-typing",
     "objects"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-004",
@@ -1633,10 +1393,7 @@
     "inference",
     "literals"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-005",
@@ -1657,10 +1414,7 @@
     "null-safety",
     "strict"
    ],
-   "companies": [
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-006",
@@ -1681,10 +1435,7 @@
     "readonly",
     "arrays"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-007",
@@ -1698,11 +1449,7 @@
     "fundamentals",
     "tooling"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-008",
@@ -1716,11 +1463,7 @@
     "interfaces",
     "types"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-009",
@@ -1734,11 +1477,7 @@
     "enums",
     "types"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-010",
@@ -1758,10 +1497,7 @@
    "tags": [
     "narrowing"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-011",
@@ -1782,11 +1518,7 @@
     "generics",
     "keyof"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-012",
@@ -1805,11 +1537,7 @@
    "tags": [
     "utility-types"
    ],
-   "companies": [
-    "Microsoft",
-    "Stripe",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-013",
@@ -1830,10 +1558,7 @@
     "assertions",
     "runtime"
    ],
-   "companies": [
-    "Amazon",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-014",
@@ -1854,10 +1579,7 @@
     "const-assertions",
     "keyof"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-015",
@@ -1878,10 +1600,7 @@
     "overloads",
     "functions"
    ],
-   "companies": [
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-016",
@@ -1902,10 +1621,7 @@
     "classes",
     "private"
    ],
-   "companies": [
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-017",
@@ -1919,11 +1635,7 @@
     "structural-typing",
     "branding"
    ],
-   "companies": [
-    "Google",
-    "Stripe",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-018",
@@ -1937,11 +1649,7 @@
     "unions",
     "narrowing"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-019",
@@ -1956,11 +1664,7 @@
     "zod",
     "api"
    ],
-   "companies": [
-    "Stripe",
-    "Toptal",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-020",
@@ -1981,10 +1685,7 @@
     "conditional-types",
     "distribution"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-021",
@@ -2005,10 +1706,7 @@
     "mapped-types",
     "template-literals"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-022",
@@ -2029,10 +1727,7 @@
     "infer",
     "recursion"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-023",
@@ -2053,10 +1748,7 @@
     "variance",
     "functions"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-024",
@@ -2077,10 +1769,7 @@
     "satisfies",
     "inference"
    ],
-   "companies": [
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-025",
@@ -2094,11 +1783,7 @@
     "generics",
     "design"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-026",
@@ -2112,11 +1797,7 @@
     "migration",
     "tsconfig"
    ],
-   "companies": [
-    "Toptal",
-    "Microsoft",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-027",
@@ -2137,10 +1818,7 @@
     "template-literals",
     "recursion"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-028",
@@ -2161,10 +1839,7 @@
     "conditional-types",
     "never"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-029",
@@ -2185,10 +1860,7 @@
     "unions",
     "excess-properties"
    ],
-   "companies": [
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-ts-030",
@@ -2202,11 +1874,7 @@
     "type-system",
     "soundness"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-001",
@@ -2227,11 +1895,7 @@
     "strings",
     "immutability"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-002",
@@ -2252,10 +1916,7 @@
     "operators",
     "types"
    ],
-   "companies": [
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-003",
@@ -2276,10 +1937,7 @@
     "overflow",
     "types"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-004",
@@ -2300,10 +1958,7 @@
     "arrays",
     "defaults"
    ],
-   "companies": [
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-005",
@@ -2324,10 +1979,7 @@
     "control-flow",
     "switch"
    ],
-   "companies": [
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-006",
@@ -2348,10 +2000,7 @@
     "final",
     "collections"
    ],
-   "companies": [
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-007",
@@ -2365,11 +2014,7 @@
     "jvm",
     "fundamentals"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-008",
@@ -2383,11 +2028,7 @@
     "strings",
     "fundamentals"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-009",
@@ -2401,11 +2042,7 @@
     "oop",
     "interfaces"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-010",
@@ -2426,10 +2063,7 @@
     "exceptions",
     "resources"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-011",
@@ -2449,10 +2083,7 @@
    "tags": [
     "streams"
    ],
-   "companies": [
-    "Oracle",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-012",
@@ -2473,11 +2104,7 @@
     "collections",
     "overloading"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-013",
@@ -2497,10 +2124,7 @@
    "tags": [
     "collections"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-014",
@@ -2521,11 +2145,7 @@
     "hashing",
     "collections"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-015",
@@ -2546,11 +2166,7 @@
     "generics",
     "wildcards"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-016",
@@ -2571,10 +2187,7 @@
     "records",
     "java16"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-017",
@@ -2588,11 +2201,7 @@
     "collections",
     "complexity"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-018",
@@ -2606,11 +2215,7 @@
     "exceptions",
     "design"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-019",
@@ -2625,11 +2230,7 @@
     "streams",
     "java8"
    ],
-   "companies": [
-    "Oracle",
-    "Netflix",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-020",
@@ -2650,10 +2251,7 @@
     "collections",
     "iterators"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-021",
@@ -2674,10 +2272,7 @@
     "exceptions",
     "finally"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-022",
@@ -2698,10 +2293,7 @@
     "overloading",
     "boxing"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-023",
@@ -2722,11 +2314,7 @@
     "concurrency",
     "executors"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-024",
@@ -2748,10 +2336,7 @@
     "pattern-matching",
     "java21"
    ],
-   "companies": [
-    "Oracle",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-025",
@@ -2765,11 +2350,7 @@
     "concurrency",
     "collections"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-026",
@@ -2783,11 +2364,7 @@
     "generics",
     "erasure"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-027",
@@ -2808,10 +2385,7 @@
     "class-loading",
     "initialization"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-028",
@@ -2832,10 +2406,7 @@
     "strings",
     "string-pool"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-029",
@@ -2856,10 +2427,7 @@
     "operators",
     "narrowing"
    ],
-   "companies": [
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qa-java-030",
@@ -2874,11 +2442,7 @@
     "class-loading",
     "memory"
    ],
-   "companies": [
-    "Oracle",
-    "Netflix",
-    "Google"
-   ]
+   "companies": []
   }
  ]
 }

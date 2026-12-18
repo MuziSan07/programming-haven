@@ -1,6 +1,12 @@
-.venv
-__pycache__
+**/__pycache__
+**/*.py[cod]
 *.db
-.env
-.pytest_cache
+*.db-*
+uploads
 tests
+.cache
+.pytest_cache
+.venv
+venv
+.env
+.env.*

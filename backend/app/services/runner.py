@@ -78,12 +78,39 @@ def _command(language: str, path: str, workdir: str) -> list[str]:
     raise ValueError(f"Unsupported language: {language}")
 
 
+def _sandbox_ids() -> tuple[int, int] | None:
+    """uid/gid that submitted code runs as, when the API runs as root inside its container.
+
+    Submissions then can't read the API's environment (secrets) through /proc, its uploads or its files.
+    """
+    name = get_settings().run_as_user
+    if os.name != "posix" or not name or os.geteuid() != 0:
+        return None
+    import pwd
+
+    entry = pwd.getpwnam(name)
+    return entry.pw_uid, entry.pw_gid
+
+
+def _demote(ids: tuple[int, int] | None) -> None:
+    if ids:
+        os.setgroups([])
+        os.setgid(ids[1])
+        os.setuid(ids[0])
+
+
+def _compile_preexec():
+    ids = _sandbox_ids()
+    return (lambda: _demote(ids)) if ids else None
+
+
 def _limits(language: str):
     if os.name != "posix":
         return None
     import resource
 
     settings = get_settings()
+    ids = _sandbox_ids()
 
     def apply():
         cpu = int(settings.run_timeout_seconds) + 1
@@ -93,8 +120,23 @@ def _limits(language: str):
         if language == "python":
             mem = settings.run_memory_mb * 1024 * 1024
             resource.setrlimit(resource.RLIMIT_AS, (mem, mem))
+        _demote(ids)
 
     return apply
+
+
+def _hand_over(workdir: str) -> None:
+    """Give the run folder (and the shared Go cache) to the sandbox user."""
+    ids = _sandbox_ids()
+    if not ids:
+        return
+    GO_CACHE.mkdir(parents=True, exist_ok=True)
+    for path in (GO_CACHE.parent, GO_CACHE):
+        os.chown(path, *ids)
+    for root, dirs, files in os.walk(workdir):
+        os.chown(root, *ids)
+        for name in files:
+            os.chown(os.path.join(root, name), *ids)
 
 
 def _env(workdir: str) -> dict:
@@ -124,12 +166,13 @@ def execute(language: str, source: str, stdin: str = "", max_output: int = MAX_O
                 f.write(content)
             paths.append(extra)
         env = _env(workdir)
+        _hand_over(workdir)
         compile_cmd = _compile_command(language, paths, workdir)
         if compile_cmd:
             GO_CACHE.mkdir(parents=True, exist_ok=True)
             try:
                 comp = subprocess.run(compile_cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                                      cwd=workdir, env=env, timeout=COMPILE_TIMEOUT)
+                                      cwd=workdir, env=env, timeout=COMPILE_TIMEOUT, preexec_fn=_compile_preexec())
             except subprocess.TimeoutExpired:
                 return RunResult("", "Compilation timed out", -1, 0, True)
             if comp.returncode != 0:

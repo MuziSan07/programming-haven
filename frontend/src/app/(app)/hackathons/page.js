@@ -62,12 +62,12 @@ export default function HackathonsPage() {
   return (
     <div className="mx-auto max-w-6xl animate-fade-up">
       <PageHeader eyebrow="Hackathons" title="Build, ship, get noticed"
-        description="Online hackathons run by Programming Haven. Enroll, build during the live window, submit your repo and climb the leaderboard." />
+        description="Online hackathons run by Programmers Heaven. Enroll, build during the live window, submit your repo and climb the leaderboard." />
       {data.length === 0 ? (
         <Card className="flex flex-col items-center gap-3 p-12 text-center">
           <Rocket className="size-10 text-brand" />
           <p className="text-lg font-semibold">No hackathons yet</p>
-          <p className="max-w-md text-sm text-muted">Hackathons are announced by the Programming Haven team. Check back soon or keep sharpening your skills.</p>
+          <p className="max-w-md text-sm text-muted">Hackathons are announced by the Programmers Heaven team. Check back soon or keep sharpening your skills.</p>
         </Card>
       ) : (
         PHASES.map(({ id, label, tone }) => {

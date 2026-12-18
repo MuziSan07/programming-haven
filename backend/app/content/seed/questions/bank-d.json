@@ -18,10 +18,7 @@
     "jsx",
     "fundamentals"
    ],
-   "companies": [
-    "Meta",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-002",
@@ -41,10 +38,7 @@
     "events",
     "jsx"
    ],
-   "companies": [
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-003",
@@ -64,10 +58,7 @@
     "conditional-rendering",
     "gotchas"
    ],
-   "companies": [
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-004",
@@ -87,10 +78,7 @@
     "jsx",
     "fundamentals"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-005",
@@ -104,10 +92,7 @@
     "state",
     "architecture"
    ],
-   "companies": [
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-006",
@@ -127,10 +112,7 @@
     "hooks",
     "useRef"
    ],
-   "companies": [
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-007",
@@ -151,10 +133,7 @@
     "closures",
     "useEffect"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-008",
@@ -174,10 +153,7 @@
     "strict-mode",
     "useEffect"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-009",
@@ -197,10 +173,7 @@
     "hooks",
     "performance"
    ],
-   "companies": [
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-010",
@@ -214,10 +187,7 @@
     "error-handling",
     "architecture"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-011",
@@ -231,10 +201,7 @@
     "hooks",
     "testing"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-012",
@@ -254,10 +221,7 @@
     "hooks",
     "rendering"
    ],
-   "companies": [
-    "Meta",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-013",
@@ -277,10 +241,7 @@
     "keys",
     "reconciliation"
    ],
-   "companies": [
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-014",
@@ -294,10 +255,7 @@
     "server-components",
     "ssr"
    ],
-   "companies": [
-    "Meta",
-    "Vercel"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-015",
@@ -311,10 +269,7 @@
     "context",
     "performance"
    ],
-   "companies": [
-    "Meta",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-016",
@@ -334,10 +289,7 @@
     "concurrent",
     "state-management"
    ],
-   "companies": [
-    "Meta",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-017",
@@ -351,10 +303,7 @@
     "ssr",
     "hydration"
    ],
-   "companies": [
-    "Vercel",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-react-018",
@@ -368,10 +317,7 @@
     "data-fetching",
     "architecture"
    ],
-   "companies": [
-    "Meta",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-001",
@@ -391,10 +337,7 @@
     "npm",
     "fundamentals"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-002",
@@ -414,10 +357,7 @@
     "env",
     "fundamentals"
    ],
-   "companies": [
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-003",
@@ -437,10 +377,7 @@
     "express",
     "middleware"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-004",
@@ -454,10 +391,7 @@
     "npm",
     "tooling"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-005",
@@ -477,10 +411,7 @@
     "events",
     "errors"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-006",
@@ -500,10 +431,7 @@
     "modules",
     "commonjs"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-007",
@@ -523,10 +451,7 @@
     "promises",
     "async"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-008",
@@ -546,10 +471,7 @@
     "async",
     "observability"
    ],
-   "companies": [
-    "Uber",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-009",
@@ -563,10 +485,7 @@
     "reliability",
     "kubernetes"
    ],
-   "companies": [
-    "Uber",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-010",
@@ -580,10 +499,7 @@
     "security",
     "express"
    ],
-   "companies": [
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-011",
@@ -603,10 +519,7 @@
     "promises",
     "errors"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-012",
@@ -620,10 +533,7 @@
     "async",
     "performance"
    ],
-   "companies": [
-    "Uber",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-013",
@@ -637,10 +547,7 @@
     "performance",
     "event-loop"
    ],
-   "companies": [
-    "Netflix",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-014",
@@ -660,10 +567,7 @@
     "libuv",
     "performance"
    ],
-   "companies": [
-    "Netflix",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-node-015",
@@ -678,10 +582,7 @@
     "queues",
     "webhooks"
    ],
-   "companies": [
-    "Stripe",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-001",
@@ -701,10 +602,7 @@
     "docker",
     "fundamentals"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-002",
@@ -724,10 +622,7 @@
     "docker",
     "caching"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-003",
@@ -747,10 +642,7 @@
     "cloud-models",
     "fundamentals"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-004",
@@ -770,10 +662,7 @@
     "kubernetes",
     "networking"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-005",
@@ -787,10 +676,7 @@
     "ci-cd",
     "fundamentals"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-006",
@@ -810,10 +696,7 @@
     "kubernetes",
     "resources"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-007",
@@ -833,10 +716,7 @@
     "docker",
     "images"
    ],
-   "companies": [
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-008",
@@ -856,10 +736,7 @@
     "scalability",
     "architecture"
    ],
-   "companies": [
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-009",
@@ -873,10 +750,7 @@
     "ci-cd",
     "deployment"
    ],
-   "companies": [
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-010",
@@ -890,10 +764,7 @@
     "sre",
     "reliability"
    ],
-   "companies": [
-    "Google",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-011",
@@ -913,10 +784,7 @@
     "kubernetes",
     "autoscaling"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-012",
@@ -936,10 +804,7 @@
     "migrations",
     "deployment"
    ],
-   "companies": [
-    "Amazon",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-013",
@@ -953,10 +818,7 @@
     "finops",
     "cost"
    ],
-   "companies": [
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-014",
@@ -976,10 +838,7 @@
     "kubernetes",
     "availability"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-cloud-015",
@@ -994,10 +853,7 @@
     "architecture",
     "availability"
    ],
-   "companies": [
-    "Amazon",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-001",
@@ -1017,10 +873,7 @@
     "branching",
     "basics"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-002",
@@ -1040,10 +893,7 @@
     "basics",
     "internals"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-003",
@@ -1063,10 +913,7 @@
     "staging",
     "basics"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-004",
@@ -1086,10 +933,7 @@
     "cherry-pick",
     "history"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-005",
@@ -1109,10 +953,7 @@
     "rebase",
     "collaboration"
    ],
-   "companies": [
-    "Atlassian",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-006",
@@ -1126,10 +967,7 @@
     "merge",
     "collaboration"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-007",
@@ -1149,10 +987,7 @@
     "detached-head",
     "recovery"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-008",
@@ -1172,10 +1007,7 @@
     "rebase",
     "advanced"
    ],
-   "companies": [
-    "Atlassian",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-009",
@@ -1189,10 +1021,7 @@
     "workflow",
     "pull-requests"
    ],
-   "companies": [
-    "Atlassian",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "qd-git-010",
@@ -1206,10 +1035,7 @@
     "repository-management",
     "performance"
    ],
-   "companies": [
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-001",
@@ -1229,10 +1055,7 @@
     "fundamentals",
     "test-types"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-002",
@@ -1252,10 +1075,7 @@
     "fundamentals",
     "techniques"
    ],
-   "companies": [
-    "Turing",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-003",
@@ -1275,10 +1095,7 @@
     "test-design",
     "boundary"
    ],
-   "companies": [
-    "Toptal",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-004",
@@ -1292,10 +1109,7 @@
     "bug-reporting",
     "communication"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-005",
@@ -1315,10 +1129,7 @@
     "isolation",
     "flaky-tests"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-006",
@@ -1338,10 +1149,7 @@
     "coverage",
     "metrics"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-007",
@@ -1361,10 +1169,7 @@
     "e2e",
     "flaky-tests"
    ],
-   "companies": [
-    "Google",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-008",
@@ -1378,10 +1183,7 @@
     "legacy-code",
     "strategy"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-009",
@@ -1401,10 +1203,7 @@
     "performance",
     "load-testing"
    ],
-   "companies": [
-    "Netflix",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-010",
@@ -1424,10 +1223,7 @@
     "determinism",
     "test-design"
    ],
-   "companies": [
-    "Google",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-011",
@@ -1441,10 +1237,7 @@
     "performance",
     "planning"
    ],
-   "companies": [
-    "Amazon",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "qd-qa-012",
@@ -1458,10 +1251,7 @@
     "strategy",
     "leadership"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-001",
@@ -1481,10 +1271,7 @@
     "fundamentals",
     "clustering"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-002",
@@ -1504,10 +1291,7 @@
     "fundamentals",
     "tuning"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-003",
@@ -1527,10 +1311,7 @@
     "feature-engineering",
     "encoding"
    ],
-   "companies": [
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-004",
@@ -1550,10 +1331,7 @@
     "optimization",
     "training"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-005",
@@ -1567,10 +1345,7 @@
     "optimization",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-006",
@@ -1590,10 +1365,7 @@
     "ensembles",
     "random-forest"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-007",
@@ -1613,10 +1385,7 @@
     "deep-learning",
     "regularization"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-008",
@@ -1636,10 +1405,7 @@
     "imbalanced-data",
     "leakage"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-009",
@@ -1659,10 +1425,7 @@
     "metrics",
     "classification"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-010",
@@ -1676,10 +1439,7 @@
     "regularization",
     "linear-models"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-011",
@@ -1699,10 +1459,7 @@
     "deep-learning",
     "transformers"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-012",
@@ -1722,10 +1479,7 @@
     "calibration",
     "evaluation"
    ],
-   "companies": [
-    "Google",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-013",
@@ -1740,10 +1494,7 @@
     "rag",
     "architecture"
    ],
-   "companies": [
-    "Microsoft",
-    "OpenAI"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-014",
@@ -1763,10 +1514,7 @@
     "drift",
     "monitoring"
    ],
-   "companies": [
-    "Netflix",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ml-015",
@@ -1780,10 +1528,7 @@
     "recommender",
     "mlops"
    ],
-   "companies": [
-    "Netflix",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-001",
@@ -1803,10 +1548,7 @@
     "statistics",
     "fundamentals"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-002",
@@ -1826,10 +1568,7 @@
     "pandas",
     "joins"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-003",
@@ -1849,10 +1588,7 @@
     "visualization",
     "eda"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-004",
@@ -1866,10 +1602,7 @@
     "eda",
     "fundamentals"
    ],
-   "companies": [
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-005",
@@ -1889,10 +1622,7 @@
     "statistics",
     "hypothesis-testing"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-006",
@@ -1912,10 +1642,7 @@
     "statistics",
     "probability"
    ],
-   "companies": [
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-007",
@@ -1935,10 +1662,7 @@
     "statistics",
     "ab-testing"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-008",
@@ -1952,10 +1676,7 @@
     "feature-engineering",
     "churn"
    ],
-   "companies": [
-    "Netflix",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-009",
@@ -1975,10 +1696,7 @@
     "ab-testing",
     "power"
    ],
-   "companies": [
-    "Meta",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-010",
@@ -1998,10 +1716,7 @@
     "ab-testing",
     "data-quality"
    ],
-   "companies": [
-    "Microsoft",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-011",
@@ -2015,10 +1730,7 @@
     "causal-inference",
     "analytics"
    ],
-   "companies": [
-    "Meta",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-ds-012",
@@ -2032,10 +1744,7 @@
     "ab-testing",
     "variance-reduction"
    ],
-   "companies": [
-    "Meta",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-001",
@@ -2055,10 +1764,7 @@
     "flutter",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-002",
@@ -2078,10 +1784,7 @@
     "ui",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-003",
@@ -2101,10 +1804,7 @@
     "navigation",
     "deep-links"
    ],
-   "companies": [
-    "Amazon",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-004",
@@ -2124,10 +1824,7 @@
     "android",
     "background-work"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-005",
@@ -2147,10 +1844,7 @@
     "auth",
     "networking"
    ],
-   "companies": [
-    "Uber",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-006",
@@ -2164,10 +1858,7 @@
     "release",
     "api-design"
    ],
-   "companies": [
-    "Uber",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-007",
@@ -2187,10 +1878,7 @@
     "performance",
     "ui-thread"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-008",
@@ -2211,10 +1899,7 @@
     "state",
     "lifecycle"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-009",
@@ -2228,10 +1913,7 @@
     "crashes",
     "observability"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-mob-010",
@@ -2246,10 +1928,7 @@
     "system-design",
     "messaging"
    ],
-   "companies": [
-    "Meta",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-001",
@@ -2263,10 +1942,7 @@
     "motivation",
     "career"
    ],
-   "companies": [
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-002",
@@ -2280,10 +1956,7 @@
     "culture-fit",
     "management"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-003",
@@ -2297,10 +1970,7 @@
     "achievements",
     "impact"
    ],
-   "companies": [
-    "Amazon",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-004",
@@ -2314,10 +1984,7 @@
     "motivation",
     "values"
    ],
-   "companies": [
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-005",
@@ -2331,10 +1998,7 @@
     "prioritization",
     "time-management"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-006",
@@ -2348,10 +2012,7 @@
     "ownership",
     "initiative"
    ],
-   "companies": [
-    "Amazon",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-007",
@@ -2365,10 +2026,7 @@
     "learning",
     "adaptability"
    ],
-   "companies": [
-    "Google",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-008",
@@ -2382,10 +2040,7 @@
     "stakeholders",
     "communication"
    ],
-   "companies": [
-    "Toptal",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-009",
@@ -2399,10 +2054,7 @@
     "process-improvement",
     "initiative"
    ],
-   "companies": [
-    "Atlassian",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-010",
@@ -2416,10 +2068,7 @@
     "boundaries",
     "negotiation"
    ],
-   "companies": [
-    "Amazon",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-011",
@@ -2433,10 +2082,7 @@
     "feedback",
     "leadership"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "qd-hr-012",
@@ -2450,10 +2096,7 @@
     "leadership",
     "change-management"
    ],
-   "companies": [
-    "Amazon",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-001",
@@ -2467,10 +2110,7 @@
     "accountability",
     "self-management"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-002",
@@ -2484,10 +2124,7 @@
     "tools",
     "async"
    ],
-   "companies": [
-    "Atlassian",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-003",
@@ -2501,10 +2138,7 @@
     "boundaries",
     "time-zones"
    ],
-   "companies": [
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-004",
@@ -2518,10 +2152,7 @@
     "async",
     "documentation"
    ],
-   "companies": [
-    "GitLab",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-005",
@@ -2535,10 +2166,7 @@
     "time-zones",
     "blocking"
    ],
-   "companies": [
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-006",
@@ -2552,10 +2180,7 @@
     "meetings",
     "inclusion"
    ],
-   "companies": [
-    "GitLab",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-007",
@@ -2569,10 +2194,7 @@
     "conflict",
     "text-communication"
    ],
-   "companies": [
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-008",
@@ -2586,10 +2208,7 @@
     "mentoring",
     "growth"
    ],
-   "companies": [
-    "Google",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-009",
@@ -2603,10 +2222,7 @@
     "conflict-resolution",
     "design"
    ],
-   "companies": [
-    "Amazon",
-    "GitLab"
-   ]
+   "companies": []
   },
   {
    "id": "qd-remote-010",
@@ -2620,10 +2236,7 @@
     "leadership",
     "distributed-teams"
    ],
-   "companies": [
-    "GitLab",
-    "Automattic"
-   ]
+   "companies": []
   }
  ]
 }

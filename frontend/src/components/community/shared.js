@@ -80,7 +80,7 @@ export function ModerationNotice({ moderation, className }) {
         </p>
         {moderation.reason && <p className="text-xs opacity-90">{moderation.reason}</p>}
         {!pending && moderation.status === "rejected" && (
-          <p className="mt-1 text-xs opacity-80">Programming Haven is for tech. Edit it to focus on a technical question,
+          <p className="mt-1 text-xs opacity-80">Programmers Heaven is for tech. Edit it to focus on a technical question,
             problem or achievement and it will be checked again.</p>
         )}
       </div>

@@ -100,7 +100,7 @@ export default function ModerationTab() {
       <div className="mb-4 flex flex-wrap gap-2">
         {FILTERS.map(([k, label]) => (
           <button key={k} onClick={() => setStatus(k)}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium", status === k ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium", status === k ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {label}
           </button>
         ))}

@@ -209,7 +209,7 @@ function JobEditor({ job, meta, onSaved, onCancel }) {
           <input type="checkbox" checked={form.show_client} onChange={set("show_client")} className="size-4 accent-[var(--color-brand)]" />
           Show the client name on the public job post
         </label>
-        <p className="text-xs text-faint sm:col-span-2">When hidden, the job shows as posted by Programming Haven.</p>
+        <p className="text-xs text-faint sm:col-span-2">When hidden, the job shows as posted by Programmers Heaven.</p>
       </Card>
 
       <Card className="space-y-4 p-5">
@@ -475,7 +475,7 @@ export default function JobsTab() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="flex items-center gap-2 font-semibold"><BriefcaseBusiness className="size-4 text-brand" /> Jobs</h2>
-          <p className="text-sm text-muted">Post roles for companies hiring through Programming Haven. Open jobs appear on the home page and the public job board.</p>
+          <p className="text-sm text-muted">Post roles for companies hiring through Programmers Heaven. Open jobs appear on the home page and the public job board.</p>
         </div>
         <Button onClick={() => setView({ name: "edit", job: null })}><Plus className="size-4" /> Post a job</Button>
       </div>

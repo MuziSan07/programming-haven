@@ -125,7 +125,7 @@ export default function CareerPage() {
   return (
     <div className="mx-auto max-w-7xl animate-fade-up">
       <PageHeader eyebrow="Profile Review" title="Get past the profile screen"
-        description="Recruiters at Toptal, Turing, Lemon.io and remote US/UK/EU companies decide in seconds. Get a scored review of your resume, LinkedIn or GitHub with prioritised fixes and rewrites of your weakest lines." />
+        description="Recruiters decide in seconds. Get a scored review of your resume, LinkedIn or GitHub with prioritised fixes and rewrites of your weakest lines." />
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)]">
         <div className="flex min-w-0 flex-col gap-5">

@@ -21,44 +21,52 @@ from . import mind_drills
 from .mind import active_days as mind_days
 from .scoring import solved_slugs
 
-# Category weights describe what each network's pipeline actually tests
+# Career goals. Each weighting describes what that kind of hiring process tests. Keys are stored on plans and groups.
 TARGETS = {
-    "toptal": {"label": "Toptal", "pipeline": ["English & culture call", "Timed Codility algorithms", "Live coding",
-                                                "Test project"],
-               "weights": {"dsa": 0.36, "interview": 0.16, "english": 0.12, "project": 0.12, "questions": 0.1,
-                           "lesson": 0.08, "debug": 0.06},
-               "tests": ["toptal-style-algorithm-screen", "codility-advanced-edge-cases", "algorithms-sprint"],
-               "interviews": ["live-coding", "english", "technical", "system-design"]},
-    "turing": {"label": "Turing", "pipeline": ["Tech stack MCQ tests", "Timed coding challenge", "Soft-skills vetting"],
+    "freelance": {"label": "Freelance talent network",
+                  "pipeline": ["English and culture call", "Timed algorithm test", "Live coding", "Test project"],
+                  "weights": {"dsa": 0.36, "interview": 0.16, "english": 0.12, "project": 0.12, "questions": 0.1,
+                              "lesson": 0.08, "debug": 0.06},
+                  "tests": ["toptal-style-algorithm-screen", "codility-advanced-edge-cases", "algorithms-sprint"],
+                  "interviews": ["live-coding", "english", "technical", "system-design"]},
+    "skills": {"label": "Skills based screening",
+               "pipeline": ["Tech stack tests", "Timed coding challenge", "Soft skills interview"],
                "weights": {"questions": 0.3, "dsa": 0.28, "lesson": 0.12, "test": 0.1, "interview": 0.1,
                            "english": 0.06, "debug": 0.04},
                "tests": ["turing-style-deep-dive", "python-dev-assessment", "javascript-fundamentals"],
                "interviews": ["technical", "behavioral", "english"]},
-    "lemon": {"label": "Lemon.io", "pipeline": ["Profile screening", "English soft-skill call",
-                                                "Technical interview with live coding"],
-              "weights": {"questions": 0.22, "interview": 0.22, "dsa": 0.18, "english": 0.14, "debug": 0.1,
-                          "review": 0.08, "lesson": 0.06},
-              "tests": ["lemon-io-senior-screen", "backend-engineer-test", "frontend-engineer-test"],
-              "interviews": ["technical", "live-coding", "english", "behavioral"]},
-    "ateam": {"label": "A.Team", "pipeline": ["Profile & portfolio", "Product-minded builder interview",
-                                              "System design"],
-              "weights": {"system": 0.24, "interview": 0.18, "project": 0.18, "review": 0.14, "questions": 0.12,
-                          "dsa": 0.08, "english": 0.06},
-              "tests": ["backend-engineer-test", "cs-fundamentals-gauntlet"],
-              "interviews": ["system-design", "behavioral", "technical"]},
-    "braintrust": {"label": "Braintrust", "pipeline": ["Profile review", "AI screening interview",
-                                                       "Client interviews"],
-                   "weights": {"interview": 0.28, "questions": 0.22, "english": 0.16, "project": 0.12, "dsa": 0.1,
-                               "review": 0.06, "lesson": 0.06},
-                   "tests": ["backend-engineer-test", "frontend-engineer-test"],
-                   "interviews": ["technical", "behavioral", "english"]},
-    "remote": {"label": "Remote US/UK/EU jobs", "pipeline": ["Online assessment", "DSA rounds", "System design",
-                                                              "Behavioral"],
+    "contract": {"label": "Contract roles with startups",
+                 "pipeline": ["Profile screening", "English call", "Technical interview with live coding"],
+                 "weights": {"questions": 0.22, "interview": 0.22, "dsa": 0.18, "english": 0.14, "debug": 0.1,
+                             "review": 0.08, "lesson": 0.06},
+                 "tests": ["lemon-io-senior-screen", "backend-engineer-test", "frontend-engineer-test"],
+                 "interviews": ["technical", "live-coding", "english", "behavioral"]},
+    "product": {"label": "Senior product teams",
+                "pipeline": ["Portfolio review", "Product builder interview", "System design"],
+                "weights": {"system": 0.24, "interview": 0.18, "project": 0.18, "review": 0.14, "questions": 0.12,
+                            "dsa": 0.08, "english": 0.06},
+                "tests": ["backend-engineer-test", "cs-fundamentals-gauntlet"],
+                "interviews": ["system-design", "behavioral", "technical"]},
+    "remote": {"label": "Remote product companies",
+               "pipeline": ["Online assessment", "Coding rounds", "System design", "Behaviour interview"],
                "weights": {"dsa": 0.36, "system": 0.14, "interview": 0.12, "test": 0.1, "questions": 0.1,
                            "review": 0.08, "debug": 0.06, "lesson": 0.04},
                "tests": ["google-style-oa", "amazon-style-oa", "meta-style-coding-screen", "microsoft-style-coding-round"],
                "interviews": ["live-coding", "behavioral", "system-design", "technical"]},
 }
+# Plans and groups made before the goals were renamed keep working
+TARGET_ALIASES = {"toptal": "freelance", "turing": "skills", "lemon": "contract", "braintrust": "contract",
+                  "ateam": "product"}
+
+
+def resolve_target(key: str | None) -> str | None:
+    """The current goal key for a stored or submitted one, or None if it is unknown."""
+    key = TARGET_ALIASES.get(key or "", key)
+    return key if key in TARGETS else None
+
+
+def target_info(key: str | None) -> dict:
+    return TARGETS[resolve_target(key) or "remote"]
 
 ROLE_TOPICS = {
     "Frontend": ["JavaScript", "React", "TypeScript", "Web & HTTP", "Testing & QA"],
@@ -362,7 +370,7 @@ def build_days(db: Session, user: User, target_id: str, language: str, start: da
                hours_per_week: int, from_day: date | None = None, analysis: dict | None = None,
                keep: dict[str, list] | None = None, level: str = "mid") -> list[dict]:
     """Return plan weeks. Days before `from_day` are taken from `keep` (an existing plan's days by date)."""
-    target = TARGETS[target_id]
+    target = target_info(target_id)
     exp = experience(level)
     analysis = analysis or analyse(db, user)
     picker = _Picker(db, user, target, language, analysis, level)
@@ -522,11 +530,11 @@ def plan_stats(plan: StudyPlan, today: date) -> dict:
 
 
 def coach_note(user: User, plan: StudyPlan, analysis: dict, week: int, adherence: dict) -> dict:
-    target = TARGETS.get(plan.target, TARGETS["remote"])
+    target = target_info(plan.target)
     messages = [
-        {"role": "system", "content": "You are a blunt but encouraging career coach who has placed hundreds of "
-                                      "engineers through Toptal, Turing, Lemon.io, A.Team, Braintrust and remote "
-                                      "FAANG-style pipelines. Respond only with JSON."},
+        {"role": "system", "content": "You are a blunt but encouraging career coach who has helped hundreds of "
+                                      "engineers pass demanding remote hiring processes. Never name specific "
+                                      "companies. Respond only with JSON."},
         {"role": "user", "content": f"Candidate: {user.name}, aiming for {target['label']} as a {user.target_role}. "
                                     f"Experience: {experience(plan.experience)['label']}.\n"
                                     f"Pipeline: {', '.join(target['pipeline'])}.\nPlan: {plan.weeks} weeks, "

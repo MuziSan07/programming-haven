@@ -175,7 +175,7 @@ export default function FlashcardsPage() {
                       <p className="truncate text-sm font-medium">{t.topic}</p>
                       <p className="text-xs text-faint">{t.total} cards · {t.mature} mature</p>
                     </div>
-                    <span className={cx("rounded-full px-2.5 py-0.5 text-xs font-medium tabular-nums",
+                    <span className={cx("rounded-[4px] px-2.5 py-0.5 text-xs font-medium tabular-nums",
                       t.due ? "bg-brand/15 text-[#b4a3ff]" : "bg-surface-3 text-faint")}>{t.due} due</span>
                     <Button size="sm" variant="secondary" disabled={!t.due} loading={starting === t.topic}
                       onClick={() => start(t.topic)} aria-label={`Study ${t.topic}`}>

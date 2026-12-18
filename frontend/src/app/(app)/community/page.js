@@ -69,13 +69,13 @@ export default function CommunityPage() {
           <div className="mb-4 flex flex-wrap items-center gap-2">
             {[["", "All"], ...Object.entries(POST_KINDS).map(([k, v]) => [k, `${v.label}s`])].map(([k, label]) => (
               <button key={k || "all"} onClick={() => setKind(k)}
-                className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+                className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
                   kind === k ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
                 {label}
               </button>
             ))}
             <button onClick={() => setMine(!mine)}
-              className={cx("ml-auto rounded-full border px-3 py-1.5 text-xs font-medium",
+              className={cx("ml-auto rounded-[4px] border px-3 py-1.5 text-xs font-medium",
                 mine ? "border-brand bg-brand/15 text-text" : "border-line text-muted hover:text-text")}>
               My posts
             </button>
@@ -103,7 +103,7 @@ export default function CommunityPage() {
             <Card className="flex flex-col items-center gap-3 p-10 text-center">
               <MessagesSquare className="size-10 text-faint" />
               <p className="font-medium">{mine ? "You haven't posted yet." : "No posts here yet."}</p>
-              <p className="max-w-sm text-sm text-muted">Stuck on a bug, prepping for a Toptal screen, or just shipped something? Be the first to post.</p>
+              <p className="max-w-sm text-sm text-muted">Stuck on a bug, preparing for an interview, or just shipped something? Be the first to post.</p>
               <Button href="/community/new" size="sm"><Plus className="size-4" /> Start a thread</Button>
             </Card>
           ) : (

@@ -72,11 +72,7 @@
      "description": "Setup, decisions and trade-offs are easy to follow"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-fe-design-system",
@@ -151,11 +147,7 @@
      "description": "Working exports map, treeshaking, types published"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Stripe-style",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-fe-kanban",
@@ -217,10 +209,7 @@
      "description": "Clear README and notes on trade-offs"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-be-url-shortener",
@@ -293,11 +282,7 @@
      "description": "API docs, run instructions, design notes"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-be-payments-ledger",
@@ -365,11 +350,7 @@
      "description": "Explains consistency model, failure modes and what was deliberately left out"
     }
    ],
-   "companies": [
-    "Stripe-style",
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-be-notification-service",
@@ -442,11 +423,7 @@
      "description": "Event contract, architecture diagram, operations notes"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-fs-booking",
@@ -518,11 +495,7 @@
      "description": "Setup, schema, decisions"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-fs-team-chat",
@@ -598,11 +571,7 @@
      "description": "Protocol description and architecture notes"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-fs-expense-tracker",
@@ -668,10 +637,7 @@
      "description": "Run instructions"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-mob-habit-tracker",
@@ -736,11 +702,7 @@
      "description": "Setup for emulator/device and design notes"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "proj-mob-offline-field-app",
@@ -813,11 +775,7 @@
      "description": "Sync protocol and failure-mode description"
     }
    ],
-   "companies": [
-    "Turing",
-    "A.Team",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "proj-mob-ride-share-ui",
@@ -884,11 +842,7 @@
      "description": "Mock server instructions and design notes"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ml-support-rag",
@@ -963,11 +917,7 @@
      "description": "Reproducible instructions and clear write-up of results"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ml-churn-model",
@@ -1035,10 +985,7 @@
      "description": "Reproducible instructions"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ml-llm-agent-eval",
@@ -1106,11 +1053,7 @@
      "description": "Iteration log, trade-offs, limitations clearly stated"
     }
    ],
-   "companies": [
-    "Toptal",
-    "A.Team",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ds-ab-test-analysis",
@@ -1179,11 +1122,7 @@
      "description": "Environment and data instructions"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ds-demand-forecast",
@@ -1251,11 +1190,7 @@
      "description": "Clear write-up of choices and limits"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-ds-eda-health",
@@ -1322,10 +1257,7 @@
      "description": "Environment and data source notes"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-de-etl-pipeline",
@@ -1394,11 +1326,7 @@
      "description": "Data model diagram and operating instructions"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-de-streaming-clickstream",
@@ -1467,11 +1395,7 @@
      "description": "Semantics explanation, runbook, trade-offs"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-de-lakehouse-quality",
@@ -1541,11 +1465,7 @@
      "description": "Contract reference and design decisions"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-do-cicd-iac",
@@ -1614,11 +1534,7 @@
      "description": "Runbook, diagram, cost notes"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-do-k8s-observability",
@@ -1689,11 +1605,7 @@
      "description": "Runbook quality and evidence from load tests"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-do-backup-automation",
@@ -1756,10 +1668,7 @@
      "description": "Operator-friendly instructions and recovery steps"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-qa-e2e-framework",
@@ -1827,11 +1736,7 @@
      "description": "Test plan and contributor guide"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-qa-api-contract-tests",
@@ -1897,10 +1802,7 @@
      "description": "How to run and extend"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-qa-perf-testing",
@@ -1968,11 +1870,7 @@
      "description": "Assumptions and limits stated"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-sec-vuln-app-audit",
@@ -2034,11 +1932,7 @@
      "description": "Scope discipline, ethics, no unsafe advice"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-sec-auth-service",
@@ -2107,11 +2001,7 @@
      "description": "Decisions defended, limitations noted"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Stripe-style",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-sec-secrets-scanner",
@@ -2178,10 +2068,7 @@
      "description": "Usage and rule authoring guide"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-sec-zero-trust-gateway",
@@ -2246,11 +2133,7 @@
      "description": "Threat model, assumptions, residual risks, operations notes"
     }
    ],
-   "companies": [
-    "Toptal",
-    "A.Team",
-    "Stripe-style"
-   ]
+   "companies": []
   },
   {
    "id": "proj-bc-erc20-staking",
@@ -2313,11 +2196,7 @@
      "description": "Security analysis, gas notes, deployment guide"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-bc-nft-marketplace",
@@ -2392,11 +2271,7 @@
      "description": "Setup and deployment"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-bc-wallet-tracker",
@@ -2463,10 +2338,7 @@
      "description": "No keys exposed, clear setup"
     }
    ],
-   "companies": [
-    "Lemon.io",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "proj-game-platformer",
@@ -2532,11 +2404,7 @@
      "description": "Controls, tuning rationale, build steps"
     }
    ],
-   "companies": [
-    "Turing",
-    "Lemon.io",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "proj-game-multiplayer-arena",
@@ -2605,11 +2473,7 @@
      "description": "Protocol, bandwidth analysis and limits"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-game-procgen-dungeon",
@@ -2675,11 +2539,7 @@
      "description": "Algorithm explanation and statistics"
     }
    ],
-   "companies": [
-    "Turing",
-    "Lemon.io",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "proj-emb-sensor-node",
@@ -2748,11 +2608,7 @@
      "description": "Wiring, power budget and setup"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "Lemon.io"
-   ]
+   "companies": []
   },
   {
    "id": "proj-emb-rtos-controller",
@@ -2821,11 +2677,7 @@
      "description": "Task design and timing report"
     }
    ],
-   "companies": [
-    "Toptal",
-    "Turing",
-    "A.Team"
-   ]
+   "companies": []
   },
   {
    "id": "proj-emb-iot-gateway",
@@ -2894,11 +2746,7 @@
      "description": "Provisioning flow and threat notes"
     }
    ],
-   "companies": [
-    "Turing",
-    "Toptal",
-    "A.Team"
-   ]
+   "companies": []
   }
  ]
 }

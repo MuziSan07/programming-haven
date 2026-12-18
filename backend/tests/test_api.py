@@ -76,11 +76,21 @@ def test_interview_flow_offline(client, auth):
     assert done["feedback"]["overall_score"] > 0
 
 
-def test_dashboard_and_paths(client, auth):
+def test_dashboard_and_no_company_paths(client, auth):
     dash = client.get("/api/dashboard", headers=auth).json()
     assert dash["readiness"]["score"] > 0 and dash["activity"]
-    paths = client.get("/api/paths/companies", headers=auth).json()
-    assert {p["slug"] for p in paths} >= {"toptal", "turing", "lemon-io"}
+    # Company paths were removed; company names now appear only in Mock Vetting
+    assert client.get("/api/paths/companies", headers=auth).status_code == 404
+
+
+def test_coach_goals_are_neutral_and_old_keys_still_work(client, auth):
+    goals = client.get("/api/coach/targets", headers=auth)
+    labels = " ".join(t["label"] for t in (goals.json() if goals.status_code == 200 else []))
+    for name in ("Toptal", "Turing", "Lemon", "A.Team", "Braintrust"):
+        assert name not in labels
+    from app.services.coach import resolve_target, target_info
+    assert resolve_target("toptal") == "freelance" and resolve_target("nope") is None
+    assert target_info("ateam")["label"] == "Senior product teams"
 
 
 def test_question_bank(client, auth):

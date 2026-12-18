@@ -33,4 +33,4 @@ def verify(cert_id: str, db: Session = Depends(get_db)):
     cert = db.get(Certificate, cert_id)
     if not cert:
         raise HTTPException(404, "No certificate with this ID exists")
-    return {**cert_out(cert), "valid": True, "issuer": "Programming Haven"}
+    return {**cert_out(cert), "valid": True, "issuer": "Programmers Heaven"}

@@ -15,7 +15,7 @@ const ACTIVITY_ICON = { submission: Code, test: ClipboardCheck, interview: Mic }
 
 function greeting() {
   const h = new Date().getHours();
-  return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+  return h < 12 ? "Good Morning" : h < 18 ? "Good Afternoon" : "Good Evening";
 }
 
 function Stat({ icon: Icon, label, value, sub, color }) {
@@ -62,7 +62,7 @@ function TimeCard({ time }) {
       {Object.keys(time.by_area).length > 0 && (
         <div className="mt-4 flex flex-wrap gap-2 text-xs text-muted">
           {Object.entries(time.by_area).sort((a, b) => b[1] - a[1]).map(([area, v]) => (
-            <span key={area} className="rounded-full bg-surface-2 px-2.5 py-1">{AREA_LABEL[area] || area}: {humanDuration(v)}</span>
+            <span key={area} className="rounded-[4px] bg-surface-2 px-2.5 py-1">{AREA_LABEL[area] || area}: {humanDuration(v)}</span>
           ))}
         </div>
       )}
@@ -203,10 +203,12 @@ export default function DashboardPage() {
 
   return (
     <div className="mx-auto max-w-6xl animate-fade-up">
-      <div className="mb-8">
-        <p className="text-sm text-muted">{greeting()},</p>
-        <h1 className="text-3xl font-bold tracking-tight">{user.name.split(" ")[0]}</h1>
-        <p className="mt-1 text-sm text-muted">Training for <span className="text-text">{user.target_role}</span> roles</p>
+      <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="text-sm font-semibold tracking-[0.08em] text-muted uppercase">Training for {user.target_role} roles</p>
+          <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">{greeting()}, {user.name.split(" ")[0]}</h1>
+        </div>
+        <Button href="/coach" size="lg">Continue Today&apos;s Plan <ArrowRight className="size-4" /></Button>
       </div>
 
       {newBadges.length > 0 && !badgesDismissed && (
@@ -329,12 +331,12 @@ export default function DashboardPage() {
 
         <Card className="flex flex-col p-6">
           <Map className="size-6 text-brand" />
-          <h2 className="mt-3 font-semibold">Target a company</h2>
+          <h2 className="mt-3 font-semibold">Run a mock hiring process</h2>
           <p className="mt-1 flex-1 text-sm text-muted">
-            Follow a step-by-step path built around how Toptal, Turing, Lemon.io and others screen developers.
+            Go through every stage of a real hiring process before it counts, then read your final report.
           </p>
-          <Button href="/paths" variant="secondary" className="mt-5">
-            Explore company paths <ArrowRight className="size-4" />
+          <Button href="/vetting" variant="secondary" className="mt-5">
+            Start mock vetting <ArrowRight className="size-4" />
           </Button>
         </Card>
       </div>

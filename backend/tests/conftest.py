@@ -4,7 +4,8 @@ import tempfile
 # Isolated database and deterministic offline AI for every test run.
 # Must be set before the app is imported.
 _db_dir = tempfile.mkdtemp(prefix="haven-test-")
-os.environ["DATABASE_URL"] = f"sqlite:///{_db_dir}/test.db"
+# CI also runs the suite against PostgreSQL by setting TEST_DATABASE_URL.
+os.environ["DATABASE_URL"] = os.environ.get("TEST_DATABASE_URL") or f"sqlite:///{_db_dir}/test.db"
 os.environ["RESUMES_DIR"] = f"{_db_dir}/resumes"  # never write test resumes into the real uploads folder
 os.environ["GROQ_API_KEY"] = ""
 os.environ["OLLAMA_URL"] = ""

@@ -14,7 +14,7 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import GroupChallenge, GroupMember, GroupMessage, RoundAttempt, StudyGroup, User
 from ..services import ai, moderation
-from ..services.coach import TARGETS
+from ..services.coach import TARGETS, resolve_target, target_info
 from ..services.leagues import week_start
 from ..services.scoring import level_for, solved_slugs, xp_since
 
@@ -34,7 +34,7 @@ def _count(db: Session, group_id: int) -> int:
 def _summary(db: Session, g: StudyGroup, user: User) -> dict:
     me = _member(db, g.id, user.id)
     return {"id": g.id, "name": g.name, "target": g.target,
-            "target_label": TARGETS.get(g.target, {}).get("label", g.target), "description": g.description,
+            "target_label": target_info(g.target)["label"], "description": g.description,
             "members": _count(db, g.id), "max_members": g.max_members, "is_public": g.is_public,
             "joined": me is not None, "role": me.role if me else None,
             "invite_code": g.invite_code if me else None}
@@ -61,8 +61,10 @@ class GroupIn(BaseModel):
 
 @router.post("")
 def create(body: GroupIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    if body.target not in TARGETS:
+    target = resolve_target(body.target)
+    if not target:
         raise HTTPException(400, "Unknown target")
+    body.target = target
     verdict = moderation.moderate("post", f"Study group name: {body.name}\n{body.description}")
     if verdict["verdict"] == "rejected":
         raise HTTPException(400, verdict["reason"] or "That name or description isn't allowed")
@@ -150,7 +152,7 @@ def _challenge(db: Session, g: StudyGroup) -> GroupChallenge:
         item = store.get_item(db, "debug", rid)
         tasks.append({"type": "debug", "ref": rid, "title": item["title"], "difficulty": item["difficulty"],
                       "href": f"/rounds/debug/{rid}"})
-    label = TARGETS.get(g.target, TARGETS["remote"])["label"]
+    label = target_info(g.target)["label"]
     listing = "\n".join(f"- {t['title']} ({t['difficulty']})" for t in tasks)
     fallback = {"title": f"Week of {ws.strftime('%d %b')}: {label} sprint",
                 "description": "Everyone solves the same set this week. Post your approach in the chat before "

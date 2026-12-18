@@ -81,11 +81,7 @@
     "auth",
     "fastapi"
    ],
-   "companies": [
-    "Stripe",
-    "Okta",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-avatar-upload",
@@ -141,11 +137,7 @@
     "file-upload",
     "flask"
    ],
-   "companies": [
-    "Google",
-    "Dropbox",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-search-pagination",
@@ -229,11 +221,7 @@
     "django",
     "n+1"
    ],
-   "companies": [
-    "Amazon",
-    "Shopify",
-    "Etsy"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-celery-email-job",
@@ -316,11 +304,7 @@
     "celery",
     "idempotency"
    ],
-   "companies": [
-    "Uber",
-    "Airbnb",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-csv-import",
@@ -404,11 +388,7 @@
     "sqlalchemy",
     "testing"
    ],
-   "companies": [
-    "Stripe",
-    "Salesforce",
-    "HubSpot"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-webhook-handler",
@@ -483,11 +463,7 @@
     "idempotency",
     "ssrf"
    ],
-   "companies": [
-    "Stripe",
-    "PayPal",
-    "Square"
-   ]
+   "companies": []
   },
   {
    "id": "rev-py-permissions-cache",
@@ -552,11 +528,7 @@
     "authz",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Okta",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "rev-js-rate-limiter",
@@ -621,11 +593,7 @@
     "express",
     "security"
    ],
-   "companies": [
-    "Cloudflare",
-    "Stripe",
-    "Twitter"
-   ]
+   "companies": []
   },
   {
    "id": "rev-js-xss-comments",
@@ -690,11 +658,7 @@
     "frontend",
     "security"
    ],
-   "companies": [
-    "Meta",
-    "Shopify",
-    "Reddit"
-   ]
+   "companies": []
   },
   {
    "id": "rev-ts-react-data-fetching",
@@ -778,11 +742,7 @@
     "data-fetching",
     "typescript"
    ],
-   "companies": [
-    "Meta",
-    "Netflix",
-    "Airbnb"
-   ]
+   "companies": []
   },
   {
    "id": "rev-js-notification-sender",
@@ -865,11 +825,7 @@
     "promises",
     "sql-injection"
    ],
-   "companies": [
-    "Uber",
-    "Amazon",
-    "Slack"
-   ]
+   "companies": []
   },
   {
    "id": "rev-ts-useDebouncedSearch",
@@ -944,11 +900,7 @@
     "xss",
     "race-condition"
    ],
-   "companies": [
-    "Google",
-    "Airbnb",
-    "Algolia"
-   ]
+   "companies": []
   },
   {
    "id": "rev-ts-worker-pool",
@@ -1023,11 +975,7 @@
     "worker-pool",
     "typescript"
    ],
-   "companies": [
-    "Google",
-    "Cloudflare",
-    "Vercel"
-   ]
+   "companies": []
   },
   {
    "id": "rev-java-user-lookup",
@@ -1101,11 +1049,7 @@
     "sql-injection",
     "password-hashing"
    ],
-   "companies": [
-    "JPMorgan",
-    "Oracle",
-    "Goldman Sachs"
-   ]
+   "companies": []
   },
   {
    "id": "rev-java-account-transfer",
@@ -1180,11 +1124,7 @@
     "payments",
     "spring"
    ],
-   "companies": [
-    "JPMorgan",
-    "Stripe",
-    "Goldman Sachs"
-   ]
+   "companies": []
   },
   {
    "id": "rev-java-cache-service",
@@ -1258,11 +1198,7 @@
     "concurrency",
     "spring"
    ],
-   "companies": [
-    "Netflix",
-    "Amazon",
-    "Walmart"
-   ]
+   "companies": []
   },
   {
    "id": "rev-java-report-job",
@@ -1337,11 +1273,7 @@
     "spring",
     "n+1"
    ],
-   "companies": [
-    "Oracle",
-    "SAP",
-    "Intuit"
-   ]
+   "companies": []
   },
   {
    "id": "rev-go-upload-handler",
@@ -1406,11 +1338,7 @@
     "file-upload",
     "path-traversal"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Cloudflare"
-   ]
+   "companies": []
   },
   {
    "id": "rev-go-worker-pool",
@@ -1476,11 +1404,7 @@
     "worker-pool",
     "race-condition"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Dropbox"
-   ]
+   "companies": []
   },
   {
    "id": "rev-go-token-bucket",
@@ -1555,11 +1479,7 @@
     "concurrency",
     "data-race"
    ],
-   "companies": [
-    "Cloudflare",
-    "Stripe",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "rev-sql-orders-report",
@@ -1633,11 +1553,7 @@
     "performance",
     "sargability"
    ],
-   "companies": [
-    "Amazon",
-    "Snowflake",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "rev-sql-migration-users",
@@ -1721,11 +1637,7 @@
     "postgres",
     "zero-downtime"
    ],
-   "companies": [
-    "Stripe",
-    "GitHub",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "rev-cpp-buffer-class",
@@ -1799,11 +1711,7 @@
     "memory-safety",
     "raii"
    ],
-   "companies": [
-    "Microsoft",
-    "Bloomberg",
-    "NVIDIA"
-   ]
+   "companies": []
   },
   {
    "id": "rev-cpp-thread-queue",
@@ -1887,11 +1795,7 @@
     "condition-variable",
     "tsan"
    ],
-   "companies": [
-    "NVIDIA",
-    "Apple",
-    "Google"
-   ]
+   "companies": []
   }
  ]
 }

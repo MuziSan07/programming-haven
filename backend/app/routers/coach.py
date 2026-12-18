@@ -41,8 +41,8 @@ def _out(plan: StudyPlan, today: date) -> dict:
     days = [d for w in plan.plan.get("weeks", []) for d in w["days"]]
     today_day = next((d for d in days if d["date"] == today.isoformat()), None)
     upcoming = today < plan.start_date
-    return {"id": plan.id, "target": plan.target, "target_label": plan.target_label,
-            "pipeline": coach.TARGETS.get(plan.target, {}).get("pipeline", []), "weeks": plan.weeks,
+    return {"id": plan.id, "target": plan.target, "target_label": coach.target_info(plan.target)["label"],
+            "pipeline": coach.target_info(plan.target)["pipeline"], "weeks": plan.weeks,
             "hours_per_week": plan.hours_per_week, "language": plan.language,
             "experience": plan.experience or "mid", "experience_label": coach.experience(plan.experience)["label"],
             "start_date": plan.start_date.isoformat(),
@@ -97,8 +97,10 @@ class PlanIn(BaseModel):
 
 @router.post("/plan")
 def create_plan(body: PlanIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    if body.target not in coach.TARGETS:
+    target = coach.resolve_target(body.target)
+    if not target:
         raise HTTPException(400, "Unknown target")
+    body.target = target
     if not q.track(db, body.language):
         raise HTTPException(400, "Unknown language")
     if body.target_role:

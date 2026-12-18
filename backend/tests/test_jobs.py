@@ -75,7 +75,7 @@ def test_admin_posts_job_and_board_is_public(client):
     ids = [j["id"] for j in board]
     assert job["id"] in ids and draft["id"] not in ids
     public = client.get(f"/api/jobs/{job['id']}").json()
-    assert public["company"] == "Programming Haven" and "client_name" not in public and public["accepting"]
+    assert public["company"] == "Programmers Heaven" and "client_name" not in public and public["accepting"]
     assert [s["type"] for s in public["stages"]] == ["resume", "interview"]
     assert client.get(f"/api/jobs/{draft['id']}").status_code == 404
 
@@ -88,9 +88,10 @@ def test_seeker_applies_and_gets_vetted(client):
     admin = _login(client, "jobs-admin@example.com")
     job = next(j for j in client.get("/api/admin/jobs", headers=admin).json()["jobs"] if j["title"] == JOB["title"])
 
+    # Learners can apply too, once their job profile is complete
     learner = _login(client, "jobs-learner@example.com")
     r = client.post(f"/api/jobs/{job['id']}/apply", headers=learner, json={})
-    assert r.status_code == 403 and "Job Seeker" in r.json()["detail"]
+    assert r.status_code == 400 and "profile" in r.json()["detail"]
 
     seeker = _register(client, "seeker-incomplete@example.com", "seeker")
     assert client.post(f"/api/jobs/{job['id']}/apply", headers=seeker, json={}).status_code == 400
@@ -149,6 +150,6 @@ def test_weak_candidate_is_screened_out(client):
     assert app["stages"][1]["status"] == "skipped" and app["feedback"]
     # Withdrawing is for live applications only
     assert client.post(f"/api/applications/{app['id']}/withdraw", headers=seeker).status_code == 400
-    # Learners can't see seeker endpoints
+    # Learners have a job profile too
     learner = _login(client, "jobs-learner@example.com")
-    assert client.get("/api/seeker/profile", headers=learner).status_code == 403
+    assert client.get("/api/seeker/profile", headers=learner).json()["complete"] is False

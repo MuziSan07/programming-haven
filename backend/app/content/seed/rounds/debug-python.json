@@ -28,10 +28,7 @@
     "money",
     "order-of-operations"
    ],
-   "companies": [
-    "Shopify",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-retry-backoff",
@@ -60,10 +57,7 @@
     "retry",
     "backoff"
    ],
-   "companies": [
-    "Amazon",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-paginator",
@@ -92,10 +86,7 @@
     "pagination",
     "integer-division"
    ],
-   "companies": [
-    "GitHub",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-config-defaults",
@@ -125,10 +116,7 @@
     "shallow-copy",
     "shared-state"
    ],
-   "companies": [
-    "Dropbox",
-    "Instacart"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-word-frequency",
@@ -156,10 +144,7 @@
     "normalization",
     "text"
    ],
-   "companies": [
-    "Elastic",
-    "Twitter"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-lru-cache",
@@ -187,10 +172,7 @@
     "ordereddict",
     "integer-division"
    ],
-   "companies": [
-    "Google",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-rate-limiter",
@@ -218,10 +200,7 @@
     "boundary",
     "sliding-window"
    ],
-   "companies": [
-    "Cloudflare",
-    "Stripe"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-csv-sales-report",
@@ -250,10 +229,7 @@
     "sorting",
     "normalization"
    ],
-   "companies": [
-    "Salesforce",
-    "Datadog"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-permission-checker",
@@ -282,10 +258,7 @@
     "authorization",
     "set-operations"
    ],
-   "companies": [
-    "Okta",
-    "AWS"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-inventory-reserve",
@@ -314,10 +287,7 @@
     "inventory",
     "validation"
    ],
-   "companies": [
-    "Shopify",
-    "Walmart"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-event-dedupe",
@@ -346,10 +316,7 @@
     "boundary",
     "composite-key"
    ],
-   "companies": [
-    "Segment",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-task-scheduler",
@@ -378,10 +345,7 @@
     "scheduling",
     "sort-key"
    ],
-   "companies": [
-    "Airbnb",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-room-booking-timezones",
@@ -411,10 +375,7 @@
     "interval-overlap",
     "timedelta"
    ],
-   "companies": [
-    "Google",
-    "Calendly"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-bank-ledger",
@@ -443,10 +404,7 @@
     "rounding",
     "validation"
    ],
-   "companies": [
-    "Stripe",
-    "Square"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-jwt-expiry",
@@ -475,10 +433,7 @@
     "boundary",
     "clock-skew"
    ],
-   "companies": [
-    "Auth0",
-    "Okta"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-catalog-cache",
@@ -507,10 +462,7 @@
     "aliasing",
     "defensive-copy"
    ],
-   "companies": [
-    "Etsy",
-    "Shopify"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-form-validators",
@@ -539,10 +491,7 @@
     "truthiness",
     "validation"
    ],
-   "companies": [
-    "Stripe",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-py-bundle-pricing",
@@ -572,11 +521,7 @@
     "mutable-default",
     "graph"
    ],
-   "companies": [
-    "Google",
-    "Stripe",
-    "Amazon"
-   ]
+   "companies": []
   }
  ]
 }

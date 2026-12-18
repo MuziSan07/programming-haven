@@ -30,14 +30,14 @@ PEERS = [
     ("Grace Mwangi", "Data Scientist"), ("Arjun Mehta", "AI Engineer"), ("Laila Karimi", "Frontend Developer"),
 ]
 GROUPS = [
-    ("Toptal Algorithms Squad", "toptal", "Codility-style timed practice every weekday, 9pm PKT."),
-    ("Turing Python Track", "turing", "Python MCQs and coding challenges for the Turing vetting."),
-    ("System Design Saturdays", "ateam", "Whiteboard a new system every Saturday, review each other's diagrams."),
+    ("Algorithms Squad", "freelance", "Timed algorithm practice every weekday at 9pm."),
+    ("Python Track", "skills", "Python questions and coding challenges, a little every day."),
+    ("System Design Saturdays", "product", "Draw a new system every Saturday and review each other's diagrams."),
 ]
 CHAT = [
     "Finished the sliding window one, the trick is shrinking only when the window becomes invalid.",
     "Anyone up for a mock live-coding session tonight? I'll interview, you solve.",
-    "My Codility score went from 62 to 88 after a week of edge-case drills. Keep going!",
+    "My timed test score went from 62 to 88 after a week of edge case drills. Keep going!",
     "Reminder: weekly contest closes Sunday night, try to get at least the first two.",
 ]
 

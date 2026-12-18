@@ -116,8 +116,8 @@ def hint(body: HintIn, user: User = Depends(get_current_user), db: Session = Dep
 def review(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     messages = [
-        {"role": "system", "content": "You are a senior engineer reviewing interview code the way Toptal or "
-                                      "Turing reviewers do. Be specific and constructive. Respond only with JSON."},
+        {"role": "system", "content": "You are a senior engineer reviewing interview code the way a strict "
+                                      "hiring reviewer would. Be specific and constructive. Respond only with JSON."},
         {"role": "user", "content": f"Problem: {problem['title']}\n{problem['description']}\n"
                                     f"Optimal complexity: {problem['complexity']}\n\n"
                                     f"Candidate {body.language} code:\n```\n{body.code}\n```\n\n"

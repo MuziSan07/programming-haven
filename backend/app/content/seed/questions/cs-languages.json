@@ -19,11 +19,7 @@
     "functions",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-002",
@@ -44,11 +40,7 @@
     "operators",
     "identity"
    ],
-   "companies": [
-    "Amazon",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-003",
@@ -69,11 +61,7 @@
     "numbers",
     "operators"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-004",
@@ -87,11 +75,7 @@
     "data-structures",
     "complexity"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-005",
@@ -112,11 +96,7 @@
     "closures",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-006",
@@ -137,11 +117,7 @@
     "generators",
     "iterators"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-007",
@@ -155,12 +131,7 @@
     "decorators",
     "functions"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-008",
@@ -180,11 +151,7 @@
     "hashing",
     "dict"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-009",
@@ -205,11 +172,7 @@
     "copy",
     "mutability"
    ],
-   "companies": [
-    "Amazon",
-    "Bloomberg",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-010",
@@ -229,12 +192,7 @@
     "gil",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Uber",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-011",
@@ -248,12 +206,7 @@
     "asyncio",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Microsoft",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-012",
@@ -273,11 +226,7 @@
     "memory",
     "classes"
    ],
-   "companies": [
-    "Google",
-    "Bloomberg",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-013",
@@ -298,11 +247,7 @@
     "mro",
     "inheritance"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-014",
@@ -317,11 +262,7 @@
     "gc",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-015",
@@ -343,11 +284,7 @@
     "gotchas",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-016",
@@ -368,11 +305,7 @@
     "descriptors",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-017",
@@ -387,12 +320,7 @@
     "internals",
     "hashing"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Bloomberg",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-py-018",
@@ -406,12 +334,7 @@
     "performance",
     "profiling"
    ],
-   "companies": [
-    "Uber",
-    "Amazon",
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-001",
@@ -432,12 +355,7 @@
     "types",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-002",
@@ -458,11 +376,7 @@
     "coercion",
     "operators"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-003",
@@ -483,11 +397,7 @@
     "hoisting",
     "scope"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-004",
@@ -501,12 +411,7 @@
     "equality",
     "coercion"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-005",
@@ -527,12 +432,7 @@
     "closures",
     "event-loop"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-006",
@@ -553,11 +453,7 @@
     "this",
     "strict-mode"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-007",
@@ -571,12 +467,7 @@
     "event-loop",
     "async"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Uber",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-008",
@@ -597,12 +488,7 @@
     "event-loop",
     "promises"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-009",
@@ -622,12 +508,7 @@
     "arrays",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Bloomberg",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-010",
@@ -648,12 +529,7 @@
     "async-await",
     "event-loop"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-011",
@@ -668,12 +544,7 @@
     "oop",
     "classes"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Adobe",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-012",
@@ -693,12 +564,7 @@
     "promises",
     "async"
    ],
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Uber",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-013",
@@ -713,13 +579,7 @@
     "performance",
     "functions"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Adobe",
-    "Uber",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-014",
@@ -740,11 +600,7 @@
     "objects",
     "immutability"
    ],
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-015",
@@ -765,11 +621,7 @@
     "microtasks",
     "promises"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-016",
@@ -790,11 +642,7 @@
     "coercion",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-017",
@@ -809,12 +657,7 @@
     "performance",
     "frontend"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Adobe",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-js-018",
@@ -829,13 +672,7 @@
     "concurrency",
     "promises"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Uber",
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-001",
@@ -856,12 +693,7 @@
     "strings",
     "equality"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-002",
@@ -882,12 +714,7 @@
     "boxing",
     "gotchas"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-003",
@@ -907,11 +734,7 @@
     "oop",
     "access-modifiers"
    ],
-   "companies": [
-    "Oracle",
-    "Turing",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-004",
@@ -925,12 +748,7 @@
     "fundamentals",
     "references"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-005",
@@ -950,12 +768,7 @@
     "collections",
     "equals-hashcode"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Bloomberg",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-006",
@@ -976,11 +789,7 @@
     "exceptions",
     "control-flow"
    ],
-   "companies": [
-    "Oracle",
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-007",
@@ -995,13 +804,7 @@
     "internals",
     "hashing"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-008",
@@ -1020,11 +823,7 @@
    "tags": [
     "exceptions"
    ],
-   "companies": [
-    "Oracle",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-009",
@@ -1044,11 +843,7 @@
     "interfaces",
     "java8"
    ],
-   "companies": [
-    "Oracle",
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-010",
@@ -1063,12 +858,7 @@
     "jmm",
     "volatile"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Amazon",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-011",
@@ -1088,12 +878,7 @@
     "concurrency",
     "volatile"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-012",
@@ -1108,12 +893,7 @@
     "gc",
     "performance"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-013",
@@ -1134,11 +914,7 @@
     "concurrency",
     "collections"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-014",
@@ -1159,11 +935,7 @@
     "generics",
     "type-erasure"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-015",
@@ -1184,11 +956,7 @@
     "initialization",
     "polymorphism"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-016",
@@ -1209,12 +977,7 @@
     "streams",
     "laziness"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-017",
@@ -1229,12 +992,7 @@
     "locks",
     "loom"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Amazon",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-java-018",
@@ -1249,12 +1007,7 @@
     "debugging",
     "memory"
    ],
-   "companies": [
-    "Oracle",
-    "Amazon",
-    "Uber",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-001",
@@ -1274,12 +1027,7 @@
     "pointers",
     "references"
    ],
-   "companies": [
-    "Microsoft",
-    "Bloomberg",
-    "Google",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-002",
@@ -1300,11 +1048,7 @@
     "pointers",
     "gotchas"
    ],
-   "companies": [
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-003",
@@ -1324,11 +1068,7 @@
     "const",
     "pointers"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-004",
@@ -1342,12 +1082,7 @@
     "memory",
     "raii"
    ],
-   "companies": [
-    "Microsoft",
-    "Apple",
-    "Google",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-005",
@@ -1367,12 +1102,7 @@
     "rule-of-five",
     "memory"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Apple",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-006",
@@ -1393,12 +1123,7 @@
     "destructors",
     "oop"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Amazon",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-007",
@@ -1419,12 +1144,7 @@
     "stl",
     "iterator-invalidation"
    ],
-   "companies": [
-    "Google",
-    "Bloomberg",
-    "Microsoft",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-008",
@@ -1438,12 +1158,7 @@
     "smart-pointers",
     "memory"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Apple",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-009",
@@ -1464,11 +1179,7 @@
     "slicing",
     "polymorphism"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-010",
@@ -1488,12 +1199,7 @@
     "move-semantics",
     "rvalue"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-011",
@@ -1508,12 +1214,7 @@
     "templates",
     "stl"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-012",
@@ -1532,12 +1233,7 @@
    "tags": [
     "undefined-behavior"
    ],
-   "companies": [
-    "Google",
-    "Apple",
-    "Bloomberg",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-013",
@@ -1558,11 +1254,7 @@
     "raii",
     "destructors"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-014",
@@ -1577,12 +1269,7 @@
     "internals",
     "oop"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Apple",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-015",
@@ -1602,11 +1289,7 @@
     "stl",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Bloomberg",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-016",
@@ -1627,12 +1310,7 @@
     "memory-model",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Apple",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-017",
@@ -1647,12 +1325,7 @@
     "memory-model",
     "lock-free"
    ],
-   "companies": [
-    "Google",
-    "Apple",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-cpp-018",
@@ -1667,12 +1340,7 @@
     "optimization",
     "internals"
    ],
-   "companies": [
-    "Apple",
-    "Google",
-    "Bloomberg",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-001",
@@ -1694,11 +1362,7 @@
     "slices",
     "maps"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-002",
@@ -1719,11 +1383,7 @@
     "maps",
     "panic"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-003",
@@ -1744,12 +1404,7 @@
     "slices",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-004",
@@ -1763,12 +1418,7 @@
     "error-handling",
     "defer"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Toptal",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-005",
@@ -1788,11 +1438,7 @@
    "tags": [
     "defer"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-006",
@@ -1814,11 +1460,7 @@
     "gotchas",
     "errors"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-007",
@@ -1832,12 +1474,7 @@
     "channels",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-008",
@@ -1858,11 +1495,7 @@
     "channels",
     "deadlock"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-009",
@@ -1883,11 +1516,7 @@
     "closures",
     "loops"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-010",
@@ -1901,12 +1530,7 @@
     "context",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Microsoft",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-011",
@@ -1927,11 +1551,7 @@
     "mutex",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-012",
@@ -1952,11 +1572,7 @@
     "concurrency",
     "race"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-013",
@@ -1971,11 +1587,7 @@
     "performance",
     "memory"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-014",
@@ -1996,11 +1608,7 @@
     "slices",
     "gotchas"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-015",
@@ -2020,10 +1628,7 @@
     "select",
     "channels"
    ],
-   "companies": [
-    "Google",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-016",
@@ -2044,11 +1649,7 @@
     "channels",
     "close"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-017",
@@ -2063,11 +1664,7 @@
     "runtime",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-go-018",
@@ -2082,12 +1679,7 @@
     "pipelines",
     "design"
    ],
-   "companies": [
-    "Google",
-    "Uber",
-    "Toptal",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-001",
@@ -2107,12 +1699,7 @@
     "fundamentals",
     "polymorphism"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-002",
@@ -2132,12 +1719,7 @@
     "composition",
     "uml"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-003",
@@ -2157,12 +1739,7 @@
     "patterns",
     "structural"
    ],
-   "companies": [
-    "Oracle",
-    "Microsoft",
-    "Adobe",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-004",
@@ -2176,13 +1753,7 @@
     "solid",
     "design-principles"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-005",
@@ -2202,12 +1773,7 @@
     "solid",
     "lsp"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-006",
@@ -2227,12 +1793,7 @@
     "patterns",
     "behavioral"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Amazon",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-007",
@@ -2247,12 +1808,7 @@
     "testing",
     "solid"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Oracle",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-008",
@@ -2272,11 +1828,7 @@
     "patterns",
     "creational"
    ],
-   "companies": [
-    "Oracle",
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-009",
@@ -2296,11 +1848,7 @@
     "solid",
     "isp"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-010",
@@ -2315,12 +1863,7 @@
     "creational",
     "concurrency"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-011",
@@ -2341,11 +1884,7 @@
     "refactoring",
     "ocp"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-012",
@@ -2360,13 +1899,7 @@
     "ood",
     "patterns"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Uber",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-013",
@@ -2386,12 +1919,7 @@
     "patterns",
     "structural"
    ],
-   "companies": [
-    "Oracle",
-    "Microsoft",
-    "Amazon",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-014",
@@ -2412,11 +1940,7 @@
     "behavioral",
     "double-dispatch"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-015",
@@ -2431,12 +1955,7 @@
     "composition",
     "design-principles"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Oracle",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-016",
@@ -2457,11 +1976,7 @@
     "lsp",
     "contracts"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-017",
@@ -2476,12 +1991,7 @@
     "patterns",
     "scalability"
    ],
-   "companies": [
-    "Amazon",
-    "Uber",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-oop-018",
@@ -2502,11 +2012,7 @@
     "extensibility",
     "theory"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-001",
@@ -2526,12 +2032,7 @@
     "hashing",
     "complexity"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-002",
@@ -2552,12 +2053,7 @@
     "complexity",
     "loops"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Adobe",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-003",
@@ -2577,12 +2073,7 @@
     "graphs",
     "bfs"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-004",
@@ -2597,12 +2088,7 @@
     "linked-lists",
     "complexity"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-005",
@@ -2622,12 +2108,7 @@
     "binary-search",
     "complexity"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-006",
@@ -2647,12 +2128,7 @@
     "heap",
     "complexity"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Bloomberg",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-007",
@@ -2666,13 +2142,7 @@
     "hashing",
     "collisions"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Bloomberg",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-008",
@@ -2692,12 +2162,7 @@
     "amortized",
     "dynamic-array"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-009",
@@ -2718,12 +2183,7 @@
     "bfs",
     "shortest-path"
    ],
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-010",
@@ -2738,13 +2198,7 @@
     "shortest-path",
     "heap"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-011",
@@ -2764,12 +2218,7 @@
     "sorting",
     "quicksort"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-012",
@@ -2789,12 +2238,7 @@
     "union-find",
     "amortized"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-013",
@@ -2807,13 +2251,7 @@
    "tags": [
     "dynamic-programming"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-014",
@@ -2833,12 +2271,7 @@
     "trees",
     "ordered-set"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Bloomberg",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-015",
@@ -2858,11 +2291,7 @@
     "amortized",
     "analysis"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-016",
@@ -2882,11 +2311,7 @@
     "recurrences",
     "analysis"
    ],
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-017",
@@ -2902,14 +2327,7 @@
     "linked-lists",
     "hashing"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-dsa-018",
@@ -2924,13 +2342,7 @@
     "two-pointers",
     "proof"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-001",
@@ -2950,12 +2362,7 @@
     "processes",
     "threads"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-002",
@@ -2975,12 +2382,7 @@
     "deadlock",
     "concurrency"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-003",
@@ -3000,12 +2402,7 @@
     "system-calls",
     "kernel"
    ],
-   "companies": [
-    "Microsoft",
-    "Apple",
-    "Google",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-004",
@@ -3020,13 +2417,7 @@
     "threads",
     "scheduling"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Apple",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-005",
@@ -3046,12 +2437,7 @@
     "paging",
     "virtual-memory"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Apple",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-006",
@@ -3072,12 +2458,7 @@
     "mutex",
     "semaphore"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-007",
@@ -3092,13 +2473,7 @@
     "paging",
     "tlb"
    ],
-   "companies": [
-    "Microsoft",
-    "Google",
-    "Apple",
-    "Amazon",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-008",
@@ -3118,12 +2493,7 @@
     "scheduling",
     "fcfs"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Turing",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-009",
@@ -3143,11 +2513,7 @@
     "paging",
     "replacement"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-010",
@@ -3162,13 +2528,7 @@
     "producer-consumer",
     "concurrency"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Apple",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-011",
@@ -3188,11 +2548,7 @@
     "paging",
     "lru"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-012",
@@ -3207,12 +2563,7 @@
     "fork",
     "unix"
    ],
-   "companies": [
-    "Google",
-    "Apple",
-    "Amazon",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-013",
@@ -3233,12 +2584,7 @@
     "fork",
     "processes"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-014",
@@ -3259,12 +2605,7 @@
     "real-time",
     "locks"
    ],
-   "companies": [
-    "Apple",
-    "Microsoft",
-    "Google",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-015",
@@ -3284,11 +2625,7 @@
     "deadlock",
     "bankers-algorithm"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-016",
@@ -3309,12 +2646,7 @@
     "memory",
     "calculation"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Google",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-017",
@@ -3330,12 +2662,7 @@
     "linux",
     "networking"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Uber",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-os-018",
@@ -3351,12 +2678,7 @@
     "linux",
     "performance"
    ],
-   "companies": [
-    "Google",
-    "Apple",
-    "Meta",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-001",
@@ -3376,12 +2698,7 @@
     "acid",
     "transactions"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-002",
@@ -3401,13 +2718,7 @@
     "sql",
     "joins"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Bloomberg",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-003",
@@ -3427,13 +2738,7 @@
     "sql",
     "aggregation"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Oracle",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-004",
@@ -3447,13 +2752,7 @@
     "normalization",
     "schema-design"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle",
-    "Microsoft",
-    "Bloomberg",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-005",
@@ -3474,12 +2773,7 @@
     "null",
     "gotchas"
    ],
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-006",
@@ -3499,12 +2793,7 @@
     "indexing",
     "performance"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Oracle",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-007",
@@ -3519,13 +2808,7 @@
     "b-tree",
     "performance"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Oracle",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-008",
@@ -3545,12 +2828,7 @@
     "transactions",
     "isolation"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle",
-    "Microsoft",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-009",
@@ -3570,13 +2848,7 @@
     "sql",
     "window-functions"
    ],
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-010",
@@ -3591,13 +2863,7 @@
     "isolation",
     "mvcc"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Oracle",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-011",
@@ -3618,12 +2884,7 @@
     "isolation",
     "anomalies"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-012",
@@ -3638,14 +2899,7 @@
     "window-functions",
     "interview-coding"
    ],
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber",
-    "Bloomberg",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-013",
@@ -3666,12 +2920,7 @@
     "sargability",
     "performance"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-014",
@@ -3692,12 +2941,7 @@
     "deadlock",
     "locking"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle",
-    "Microsoft",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-015",
@@ -3713,13 +2957,7 @@
     "mysql",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Oracle",
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-016",
@@ -3740,11 +2978,7 @@
     "bcnf",
     "theory"
    ],
-   "companies": [
-    "Oracle",
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-017",
@@ -3760,12 +2994,7 @@
     "b-tree",
     "internals"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Uber",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-db-018",
@@ -3780,12 +3009,7 @@
     "consistency",
     "microservices"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Uber",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-001",
@@ -3806,12 +3030,7 @@
     "udp",
     "transport"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-002",
@@ -3831,12 +3050,7 @@
     "osi",
     "ip"
    ],
-   "companies": [
-    "Microsoft",
-    "Oracle",
-    "Amazon",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-003",
@@ -3856,12 +3070,7 @@
     "http",
     "status-codes"
    ],
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Turing",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-004",
@@ -3877,14 +3086,7 @@
     "tls",
     "fundamentals"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Meta",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-005",
@@ -3904,12 +3106,7 @@
     "tcp",
     "handshake"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-006",
@@ -3929,12 +3126,7 @@
     "dns",
     "records"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-007",
@@ -3949,13 +3141,7 @@
     "security",
     "pki"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Cloudflare"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-008",
@@ -3975,12 +3161,7 @@
     "subnetting",
     "ip"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-009",
@@ -4001,12 +3182,7 @@
     "http3",
     "tcp"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Cloudflare"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-010",
@@ -4020,13 +3196,7 @@
     "tcp",
     "congestion-control"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-011",
@@ -4046,12 +3216,7 @@
     "tcp",
     "connection-teardown"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-012",
@@ -4072,13 +3237,7 @@
     "http",
     "browser"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Adobe",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-013",
@@ -4093,13 +3252,7 @@
     "system-design",
     "networking"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Uber",
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-014",
@@ -4120,12 +3273,7 @@
     "routing",
     "ethernet"
    ],
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Oracle",
-    "Google"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-015",
@@ -4146,12 +3294,7 @@
     "throughput",
     "bdp"
    ],
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Cloudflare"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-016",
@@ -4172,12 +3315,7 @@
     "security",
     "dnssec"
    ],
-   "companies": [
-    "Google",
-    "Cloudflare",
-    "Microsoft",
-    "Amazon"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-017",
@@ -4192,12 +3330,7 @@
     "http3",
     "udp"
    ],
-   "companies": [
-    "Google",
-    "Meta",
-    "Cloudflare",
-    "Apple"
-   ]
+   "companies": []
   },
   {
    "id": "q-net-018",
@@ -4213,13 +3346,7 @@
     "tcp",
     "reliability"
    ],
-   "companies": [
-    "Amazon",
-    "Google",
-    "Uber",
-    "Microsoft",
-    "Meta"
-   ]
+   "companies": []
   }
  ]
 }

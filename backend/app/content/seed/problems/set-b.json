@@ -5,11 +5,7 @@
    "title": "Maximum Depth of Binary Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given the `root` of a binary tree, return its maximum depth: the number of nodes on the longest path from the root down to a leaf. An empty tree has depth `0`.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -641,11 +637,7 @@
    "title": "Invert Binary Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given the `root` of a binary tree, mirror it: swap the left and right child of every node. Return the root of the inverted tree.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`. Return the inverted tree in the same encoding, with trailing `null` values removed. An empty tree is `[]`.",
    "examples": [
     {
@@ -1528,12 +1520,7 @@
    "title": "Validate Binary Search Tree",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given the `root` of a binary tree, return `true` if it is a valid binary search tree (BST).\n\nIn a valid BST, for every node all values in its left subtree are strictly smaller than the node's value, all values in its right subtree are strictly greater, and both subtrees are themselves valid BSTs. Duplicates therefore make a tree invalid.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -2273,12 +2260,7 @@
    "title": "Lowest Common Ancestor of a BST",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "You are given a binary search tree (all values distinct) as a level-order array with `null` for missing children, plus two values `p` and `q` that both exist in the tree.\n\nReturn the value of their lowest common ancestor: the deepest node that has both `p` and `q` in its subtree (a node counts as a descendant of itself).",
    "examples": [
     {
@@ -3829,12 +3811,7 @@
    "title": "Binary Tree Level Order Traversal",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given the `root` of a binary tree, return the values of its nodes grouped by depth: a list of lists, where the first list holds the root, the second the root's children from left to right, and so on.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`. An empty tree gives `[]`.",
    "examples": [
     {
@@ -4576,12 +4553,7 @@
    "title": "Binary Tree Maximum Path Sum",
    "difficulty": "Hard",
    "pattern": "Trees",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A path in a binary tree is a sequence of nodes where each consecutive pair is connected by a parent-child edge, and no node appears twice. The path does not need to pass through the root and must contain at least one node.\n\nThe path sum is the sum of the node values along the path. Given the `root` of a binary tree, return the maximum path sum over all possible paths. Node values may be negative.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -5600,12 +5572,7 @@
    "title": "Kth Smallest Element in a BST",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Given the `root` of a binary search tree (distinct values) and an integer `k`, return the `k`-th smallest value in the tree, where `k = 1` means the smallest.\n\nThe tree is given as a level-order array where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -7233,12 +7200,7 @@
    "title": "Implement Trie (Prefix Tree)",
    "difficulty": "Medium",
    "pattern": "Tries",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Design a trie that supports three operations on lowercase strings:\n\n- `insert(word)` stores a word.\n- `search(word)` returns `true` only if that exact word was inserted earlier.\n- `startsWith(prefix)` returns `true` if any inserted word begins with `prefix`.\n\nTo fit the function-call format, you receive a list `ops` of operations, each written as `[name, argument]` (for example `[\"insert\", \"apple\"]`). Process them in order and return a list of results with one entry per operation: `null` for `insert`, and a boolean for `search` and `startsWith`.",
    "examples": [
     {
@@ -8091,12 +8053,7 @@
    "title": "Word Search II",
    "difficulty": "Hard",
    "pattern": "Tries",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Airbnb"
-   ],
+   "companies": [],
    "description": "You are given an `m x n` grid of lowercase letters `board` and a list of distinct `words`. Return every word from the list that can be formed by a path through the grid.\n\nA path moves between horizontally or vertically adjacent cells, and the same cell may not be used twice within a single word. Words may be returned in any order, and each found word appears once in the output.",
    "examples": [
     {
@@ -8577,12 +8534,7 @@
    "title": "Kth Largest Element in an Array",
    "difficulty": "Medium",
    "pattern": "Heap / Priority Queue",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` and an integer `k`, return the `k`-th largest element in sorted order (not the k-th distinct value). Duplicates count separately: in `[5,5,4]` the 2nd largest is `5`.\n\nTry to do better than sorting the whole array.",
    "examples": [
     {
@@ -11711,13 +11663,7 @@
    "title": "Find Median from Data Stream",
    "difficulty": "Hard",
    "pattern": "Heap / Priority Queue",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Design a structure that receives integers one at a time and can report the median of everything received so far. The median is the middle value of the sorted numbers; with an even count it is the average of the two middle values.\n\nTo fit the function-call format you receive a list `ops` of operations: `[\"addNum\", x]` adds a number and `[\"findMedian\"]` queries the median. Return a list with one entry per operation: `null` for `addNum`, and the median (a number) for `findMedian`. Medians are always exact: whole values are returned as integers and halves as `x.5`. `findMedian` is only called after at least one `addNum`.",
    "examples": [
     {
@@ -13829,12 +13775,7 @@
    "title": "Task Scheduler",
    "difficulty": "Medium",
    "pattern": "Greedy",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A CPU must run a list of tasks, each labelled with a capital letter. One task takes one time unit, and the CPU may also sit idle for a unit. The same label may not run twice within `n` time units of each other: after running a task labelled `X`, at least `n` other units (tasks or idle) must pass before `X` runs again. Tasks can run in any order.\n\nReturn the minimum number of time units needed to finish all tasks.",
    "examples": [
     {
@@ -17989,13 +17930,7 @@
    "title": "Number of Islands",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given a 2D grid of the strings `\"1\"` (land) and `\"0\"` (water). An island is a maximal group of land cells connected horizontally or vertically (diagonals do not connect). Everything outside the grid is water.\n\nReturn the number of islands.",
    "examples": [
     {
@@ -40179,13 +40114,7 @@
    "title": "Course Schedule",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Meta",
-    "Uber"
-   ],
+   "companies": [],
    "description": "There are `numCourses` courses labelled `0` to `numCourses - 1`. The list `prerequisites` contains pairs `[a, b]`, meaning you must complete course `b` before you can take course `a`.\n\nReturn `true` if it is possible to finish all courses, otherwise `false`.",
    "examples": [
     {
@@ -47525,12 +47454,7 @@
    "title": "Network Delay Time",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "A network has `n` nodes labelled `1` to `n`. The list `times` holds directed links `[u, v, w]`: a signal sent from `u` reaches `v` after `w` time units.\n\nA signal is sent from node `k`. Return the time it takes until every node has received it, or `-1` if some node can never be reached.",
    "examples": [
     {
@@ -53585,12 +53509,7 @@
    "title": "Redundant Connection",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "An undirected graph on nodes `1..n` started as a tree (connected, no cycles) and then had exactly one extra edge added, so it now contains exactly one cycle. The graph is given as a list of `edges` in the order they were added.\n\nReturn the edge that, when removed, turns the graph back into a tree. If several edges lie on the cycle, return the one that appears **last** in `edges`.",
    "examples": [
     {
@@ -56188,13 +56107,7 @@
    "title": "Word Ladder",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "You are given two words `begin_word` and `end_word` of equal length, and a list of words `word_list`. A transformation sequence changes one letter at a time, and every word after the first must be in `word_list`.\n\nReturn the number of words in the shortest transformation sequence from `begin_word` to `end_word` (counting both ends), or `0` if no sequence exists. `begin_word` does not have to be in the list, but `end_word` must be.",
    "examples": [
     {
@@ -57008,13 +56921,7 @@
    "title": "Alien Dictionary",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Airbnb",
-    "Uber"
-   ],
+   "companies": [],
    "description": "A foreign language uses the lowercase English letters, but in an unknown alphabetical order. You are given `words`, a list of words sorted lexicographically according to that unknown order.\n\nDeduce an ordering of the letters that appears in `words` consistent with the list. Only letters that appear in the words are included in the answer. If several orderings are valid, return the lexicographically smallest one (compare as ordinary English strings). If the list is inconsistent (for example it contains a cycle of constraints, or a longer word appears before its own prefix), return the empty string `\"\"`.",
    "examples": [
     {
@@ -57283,13 +57190,7 @@
    "title": "Coin Change",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You have coins of several denominations in `coins` and an `amount` of money. Each denomination can be used any number of times.\n\nReturn the fewest coins needed to make exactly `amount`, or `-1` if it cannot be made. An amount of `0` needs `0` coins.",
    "examples": [
     {
@@ -57425,13 +57326,7 @@
    "title": "Longest Increasing Subsequence",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, return the length of the longest strictly increasing subsequence. A subsequence keeps the original order but may skip elements, and the chosen values must strictly increase.",
    "examples": [
     {
@@ -61570,13 +61465,7 @@
    "title": "Edit Distance",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given two strings `word1` and `word2`, return the minimum number of single-character operations needed to turn `word1` into `word2`. The allowed operations are: insert a character, delete a character, and replace a character.",
    "examples": [
     {
@@ -61684,13 +61573,7 @@
    "title": "Word Break",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given a string `s` and a list of words `word_dict`, return `true` if `s` can be split into a sequence of one or more dictionary words (spaces inserted between them). A dictionary word may be reused any number of times.",
    "examples": [
     {
@@ -61830,12 +61713,7 @@
    "title": "Partition Equal Subset Sum",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an array of positive integers `nums`, return `true` if you can split it into two groups (every element in exactly one group) whose sums are equal, and `false` otherwise.",
    "examples": [
     {
@@ -62512,12 +62390,7 @@
    "title": "Burst Balloons",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "There are `n` balloons in a row, the i-th holding the number `nums[i]`. You burst every balloon, one at a time. Bursting balloon `i` earns `left * nums[i] * right` coins, where `left` and `right` are the numbers on the balloons currently adjacent to it. If a neighbour does not exist (the edge of the row), treat its number as `1`.\n\nReturn the maximum total coins you can earn by choosing the best bursting order.",
    "examples": [
     {
@@ -62805,13 +62678,7 @@
    "title": "Regular Expression Matching",
    "difficulty": "Hard",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Implement matching of a string `s` against a pattern `p` that supports two special characters:\n\n- `.` matches any single character.\n- `*` matches zero or more copies of the character immediately before it (that character may itself be `.`).\n\nThe match must cover the entire string, not just part of it. Return `true` if `s` matches `p`.",
    "examples": [
     {
@@ -62946,13 +62813,7 @@
    "title": "N-Queens (Count Solutions)",
    "difficulty": "Hard",
    "pattern": "Backtracking",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Place `n` queens on an `n x n` chessboard so that no two queens attack each other: no two may share a row, a column, or a diagonal.\n\nReturn the number of distinct valid placements. (Rotations and reflections count as different placements.)",
    "examples": [
     {

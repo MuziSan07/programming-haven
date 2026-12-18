@@ -5,11 +5,7 @@
    "title": "Same Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given the roots of two binary trees `p` and `q`, return `true` if they have exactly the same shape and every pair of corresponding nodes holds the same value, otherwise `false`.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -1734,11 +1730,7 @@
    "title": "Symmetric Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Return `true` if a binary tree is a mirror image of itself around its center: the left subtree must be the mirror of the right subtree, both in shape and in values.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -2339,11 +2331,7 @@
    "title": "Diameter of Binary Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google"
-   ],
+   "companies": [],
    "description": "The diameter of a binary tree is the number of edges on the longest path between any two nodes. The path may or may not pass through the root. Return the diameter of the given tree.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -7478,11 +7466,7 @@
    "title": "Balanced Binary Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Bloomberg",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A binary tree is height-balanced if, for every node, the heights of its left and right subtrees differ by at most one. Return `true` if the given tree is height-balanced.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -11212,11 +11196,7 @@
    "title": "Subtree of Another Tree",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given two binary trees `root` and `sub_root`, return `true` if `root` contains a node whose entire subtree (that node and all its descendants) is identical in structure and values to `sub_root`.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -12962,11 +12942,7 @@
    "title": "Path Sum",
    "difficulty": "Easy",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Return `true` if the tree has a root-to-leaf path whose node values add up to `target_sum`. A leaf is a node with no children, and the path must end at a leaf.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -14289,11 +14265,7 @@
    "title": "Path Sum II",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Return every root-to-leaf path whose values sum to `target_sum`. Each path is a list of node values from root to leaf. Report the paths in the order a left-before-right depth-first traversal finds them.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -15199,11 +15171,7 @@
    "title": "Binary Tree Right Side View",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Imagine standing on the right side of a binary tree. Return the values of the nodes you can see, ordered from top to bottom. At each depth you see the rightmost node of that level.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -19459,11 +19427,7 @@
    "title": "Count Good Nodes in Binary Tree",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google"
-   ],
+   "companies": [],
    "description": "In a binary tree, a node `x` is called good if no node on the path from the root to `x` has a value greater than `x`'s value. The root is always good. Return the number of good nodes.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -24784,12 +24748,7 @@
    "title": "Construct Binary Tree from Preorder and Inorder",
    "difficulty": "Hard",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given the preorder and inorder traversals of a binary tree whose node values are all distinct. Rebuild the tree and return it as a level-order array, using `null` for missing children and trimming trailing `null`s.\n\nPreorder visits root, then left subtree, then right subtree. Inorder visits left subtree, then root, then right subtree. Both lists contain the same values. For example, preorder `[3,9,20,15,7]` and inorder `[9,3,15,20,7]` give `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -26942,12 +26901,7 @@
    "title": "Lowest Common Ancestor of a Binary Tree",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given a binary tree with distinct node values and two values `p` and `q` that both exist in the tree, return the value of their lowest common ancestor: the deepest node that has both `p` and `q` in its subtree. A node counts as a descendant of itself, so if `p` is an ancestor of `q` the answer is `p`.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -30903,12 +30857,7 @@
    "title": "Binary Tree Zigzag Level Order Traversal",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg",
-    "Meta"
-   ],
+   "companies": [],
    "description": "Return the level-order traversal of a binary tree in zigzag fashion: the first level is read left to right, the second right to left, the third left to right again, and so on. Return a list of levels.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -36014,11 +35963,7 @@
    "title": "Sum Root to Leaf Numbers",
    "difficulty": "Medium",
    "pattern": "Trees",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Every node of the tree holds a single digit from `0` to `9`. Each root-to-leaf path spells a number by concatenating the digits along it, for example the path `1 -> 2 -> 3` is the number `123`. Return the sum of the numbers over all root-to-leaf paths.\n\nTrees are given as level-order arrays where `null` marks a missing child (children of a `null` are not listed), for example `[3,9,20,null,null,15,7]`.",
    "examples": [
     {
@@ -36184,12 +36129,7 @@
    "title": "Clone Graph",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a connected undirected graph as an adjacency list: `adj[i]` lists the neighbors of node `i + 1` (nodes are labeled `1..n`, in the order given). Build a deep copy of the graph - brand new node objects with the same connections - and return it in the same adjacency-list format.\n\nIn an interview you would be handed a `Node` class and a reference to one node; here, build the copy internally with your own node objects and serialize it at the end. The returned neighbor lists must keep the same neighbor order as the input. An empty graph is `[]`.",
    "examples": [
     {
@@ -41786,12 +41726,7 @@
    "title": "Pacific Atlantic Water Flow",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "A rectangular island is described by a grid `heights`, where `heights[r][c]` is the height of cell `(r, c)`. The Pacific ocean touches the top and left edges; the Atlantic ocean touches the bottom and right edges. Water on a cell can flow to any of its four neighbors whose height is less than or equal to the current cell's height, and water on an edge cell flows into the adjacent ocean.\n\nReturn all cells `[r, c]` from which water can reach both oceans, sorted by row and then by column.",
    "examples": [
     {
@@ -47949,11 +47884,7 @@
    "title": "Surrounded Regions",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a board of `\"X\"` and `\"O\"` strings. A region is a group of `\"O\"` cells connected horizontally or vertically. A region is surrounded if none of its cells lies on the border of the board. Capture every surrounded region by turning all of its `\"O\"` cells into `\"X\"`. Regions that touch the border (and everything connected to them) stay unchanged.\n\nReturn the resulting board.",
    "examples": [
     {
@@ -53485,11 +53416,7 @@
    "title": "Walls and Gates",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon"
-   ],
+   "companies": [],
    "description": "You are given a grid of rooms with three kinds of cells: `-1` is a wall, `0` is a gate, and `2147483647` (call it INF) is an empty room. Fill every empty room with the number of steps to its nearest gate, moving up, down, left or right and never through walls. Rooms that cannot reach any gate stay `2147483647`.\n\nReturn the updated grid.",
    "examples": [
     {
@@ -58767,12 +58694,7 @@
    "title": "Course Schedule II",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "There are `num_courses` courses labeled `0..num_courses-1`. Each entry `[a, b]` of `prerequisites` means you must finish course `b` before taking course `a`. Return an order in which you can take all courses. Because many valid orders can exist, return the lexicographically smallest one (compare the lists element by element). If it is impossible to finish all courses because of a cycle, return an empty list.",
    "examples": [
     {
@@ -64051,12 +63973,7 @@
    "title": "Graph Valid Tree",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "LinkedIn"
-   ],
+   "companies": [],
    "description": "You have `n` nodes labeled `0..n-1` and a list of undirected `edges`. Return `true` if these edges make the graph a valid tree: connected and containing no cycles.",
    "examples": [
     {
@@ -72223,12 +72140,7 @@
    "title": "Number of Connected Components in an Undirected Graph",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "LinkedIn",
-    "Amazon",
-    "Meta"
-   ],
+   "companies": [],
    "description": "Given `n` nodes labeled `0..n-1` and a list of undirected `edges`, return the number of connected components in the graph. Isolated nodes count as components of their own.",
    "examples": [
     {
@@ -81195,11 +81107,7 @@
    "title": "Minimum Height Trees",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A tree is an undirected connected graph with no cycles. Given a tree of `n` nodes labeled `0..n-1` as a list of `edges`, you may pick any node as the root. The height of the rooted tree is the number of edges on the longest path from the root down. Return all root labels that give the minimum possible height, in ascending order.",
    "examples": [
     {
@@ -91402,12 +91310,7 @@
    "title": "Cheapest Flights Within K Stops",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Uber",
-    "Airbnb"
-   ],
+   "companies": [],
    "description": "There are `n` cities labeled `0..n-1`. Each entry `[from, to, price]` of `flights` is a one-way flight. Return the cheapest total price to travel from `src` to `dst` using at most `k` stops, where a stop is an intermediate city (so at most `k + 1` flights). If no such trip exists, return `-1`.",
    "examples": [
     {
@@ -104660,11 +104563,7 @@
    "title": "Swim in Rising Water",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta"
-   ],
+   "companies": [],
    "description": "You are given a square `grid` of side `n` that contains every integer from `0` to `n*n - 1` exactly once; `grid[r][c]` is the elevation of cell `(r, c)`. At time `t` the water level everywhere is `t`. You may move between two 4-directionally adjacent cells if both of their elevations are at most `t`. You start at the top-left cell and want to reach the bottom-right cell. Moving is instant, but you can only stand in cells already submerged (elevation <= t).\n\nReturn the smallest time `t` at which you can get from the top-left to the bottom-right cell.",
    "examples": [
     {
@@ -108409,12 +108308,7 @@
    "title": "Reconstruct Itinerary",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Uber",
-    "Airbnb",
-    "Amazon"
-   ],
+   "companies": [],
    "description": "You have a list of airline `tickets`, each `[from, to]` using 3-letter uppercase airport codes. Rebuild the itinerary that starts at `\"JFK\"` and uses every ticket exactly once. A valid itinerary is guaranteed to exist.\n\nIf several valid itineraries exist, return the one that is smallest in lexicographic order when compared airport by airport. For example `[\"JFK\",\"LGA\",...]` comes before `[\"JFK\",\"LGB\",...]`.",
    "examples": [
     {
@@ -112640,12 +112534,7 @@
    "title": "Accounts Merge",
    "difficulty": "Hard",
    "pattern": "Graphs",
-   "companies": [
-    "Meta",
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Each entry of `accounts` is a list whose first element is a person's name and whose remaining elements are email addresses belonging to that account. Two accounts belong to the same person if they share at least one email address. Names alone never prove two accounts are the same person - different people may share a name - but accounts that share an email always have the same name.\n\nMerge the accounts. Return one list per person: the name followed by that person's distinct emails in ascending (lexicographic) order. Return the list of merged accounts sorted lexicographically, comparing the lists element by element (name first, then emails).",
    "examples": [
     {
@@ -114047,12 +113936,7 @@
    "title": "Evaluate Division",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given equations of the form `A / B = value` as `equations[i] = [A, B]` and `values[i]`. All variables are strings and the equations are consistent (no contradictions). Answer each query `[C, D]` by computing `C / D` using the known equations, or `-1.0` if the answer cannot be determined (including when a variable never appears in the equations). A variable divided by itself is `1.0` if it appears in the equations.\n\nReturn the answers as floating-point numbers rounded to 5 decimal places.",
    "examples": [
     {
@@ -115480,11 +115364,7 @@
    "title": "Last Stone Weight",
    "difficulty": "Easy",
    "pattern": "Heap / Priority Queue",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You have a collection of stones with positive integer weights. Each turn, take the two heaviest stones and smash them together. If their weights are equal, both are destroyed. Otherwise the lighter one is destroyed and the heavier one is reduced to the difference of the two weights. Continue until at most one stone remains.\n\nReturn the weight of the last remaining stone, or `0` if no stones remain.",
    "examples": [
     {
@@ -117906,12 +117786,7 @@
    "title": "Top K Frequent Words",
    "difficulty": "Medium",
    "pattern": "Heap / Priority Queue",
-   "companies": [
-    "Amazon",
-    "Bloomberg",
-    "Meta",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given a list of lowercase `words` and an integer `k`, return the `k` most frequent words. Sort the result by frequency from highest to lowest; words with the same frequency are ordered alphabetically (lexicographically smaller first).",
    "examples": [
     {
@@ -120002,12 +119877,7 @@
    "title": "Kth Largest Element in a Stream",
    "difficulty": "Easy",
    "pattern": "Heap / Priority Queue",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Design a structure that tracks the `k`-th largest element of a growing collection (the k-th largest in sorted order, counting duplicates). It starts with the numbers in `nums`, then receives the values in `adds` one at a time. Simulate it: after each add, record the current k-th largest, and return all recorded values as a list.\n\nIt is guaranteed that `nums.length + 1 >= k`, so the k-th largest exists after every add.",
    "examples": [
     {
@@ -123604,11 +123474,7 @@
    "title": "Find the Town Judge",
    "difficulty": "Easy",
    "pattern": "Graphs",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "In a town of `n` people labeled `1..n` there may be a secret judge. If the judge exists, then (1) the judge trusts nobody, and (2) everybody else trusts the judge. Exactly one person can satisfy both conditions.\n\nYou are given `trust`, where each `[a, b]` means person `a` trusts person `b`. Return the label of the judge, or `-1` if there is none.",
    "examples": [
     {

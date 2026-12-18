@@ -196,7 +196,7 @@ export default function PostPage() {
         <div className="flex flex-wrap items-center gap-2">
           <KindBadge kind={post.kind} />
           {post.hackathon && (
-            <Link href={`/hackathons/${post.hackathon.slug}`} className="rounded-full bg-brand/15 px-2.5 py-0.5 text-xs text-[#b4a3ff] hover:underline">
+            <Link href={`/hackathons/${post.hackathon.slug}`} className="rounded-[4px] bg-brand/15 px-2.5 py-0.5 text-xs text-[#b4a3ff] hover:underline">
               {post.hackathon.title}
             </Link>
           )}

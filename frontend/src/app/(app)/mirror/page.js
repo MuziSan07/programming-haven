@@ -114,7 +114,7 @@ export default function MirrorPage() {
               </div>
             )}
             {camera === "on" && (
-              <span className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full bg-black/60 px-2.5 py-1 text-xs text-white">
+              <span className="absolute top-3 left-3 flex items-center gap-1.5 rounded-[4px] bg-black/60 px-2.5 py-1 text-xs text-white">
                 <span className="size-2 animate-pulse rounded-full bg-bad" /> {name} can see you
               </span>
             )}
@@ -158,7 +158,7 @@ export default function MirrorPage() {
           <div className="flex flex-wrap gap-2 px-4 pb-2">
             {PROMPTS.map((p) => (
               <button key={p} onClick={() => ask(p)} disabled={busy}
-                className="rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text disabled:opacity-40">
+                className="rounded-[4px] border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text disabled:opacity-40">
                 {p}
               </button>
             ))}

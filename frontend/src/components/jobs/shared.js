@@ -96,17 +96,16 @@ export function Pipeline({ stages, compact }) {
   );
 }
 
-/** The apply box: sign-up prompt for visitors, a nudge for learner accounts, the form for Job Seekers. */
+/** The apply box: a sign-up prompt for visitors, the form for anyone signed in (Job Seekers and learners). */
 function ApplyPanel({ job, basePath }) {
   const { user } = useAuth();
   const router = useRouter();
-  const seeker = user?.account_type === "seeker";
-  const profile = useApi(seeker ? "/api/seeker/profile" : null);
-  const apps = useApi(seeker ? "/api/applications" : null);
+  const profile = useApi(user ? "/api/seeker/profile" : null);
+  const apps = useApi(user ? "/api/applications" : null);
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(null);
-  const back = encodeURIComponent(`${basePath}/${job.id}`);
+  const back = encodeURIComponent(`${user ? "/seeker/jobs" : basePath}/${job.id}`);
 
   if (!job.accepting) {
     return <p className="text-sm text-muted">This role is no longer accepting applications.</p>;
@@ -118,14 +117,6 @@ function ApplyPanel({ job, basePath }) {
         <Button href={`/register?type=seeker&next=${back}`} className="w-full">Sign up as a Job Seeker to apply</Button>
         <Button href={`/login?next=${back}`} variant="secondary" className="w-full">I already have an account</Button>
       </div>
-    );
-  }
-  if (!seeker) {
-    return (
-      <p className="text-sm leading-relaxed text-muted">
-        You&apos;re signed in with a learning account. Applications need a separate Job Seeker account: sign out and
-        sign up as a Job Seeker with another email.
-      </p>
     );
   }
   if (profile.loading || apps.loading) return <p className="text-sm text-muted">Checking your profile…</p>;
@@ -166,27 +157,40 @@ function ApplyPanel({ job, basePath }) {
         placeholder="Two or three sentences about the most relevant thing you've built." />
       {error && <p className="text-sm text-bad">{error}</p>}
       <Button onClick={apply} loading={busy} className="w-full">Apply and start vetting</Button>
-      <p className="text-[11px] leading-relaxed text-faint">Your resume and profile go to the Programming Haven team. Vetting starts as soon as you apply.</p>
+      <p className="text-[11px] leading-relaxed text-faint">Your resume and profile go to the Programmers Heaven team. Vetting starts as soon as you apply.</p>
     </div>
   );
 }
 
 export function JobDetail({ job, basePath = "/jobs" }) {
+  const facts = [["Location", job.location], ["Type", job.employment_type], ["Level", job.seniority], ["Pay", job.salary || "Shared on request"]];
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_340px]">
-      <div className="min-w-0 space-y-6">
-        <div>
-          <p className="text-sm text-muted">{job.company}</p>
-          <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">{job.title}</h1>
-          <JobFacts job={job} className="mt-3" />
-          {job.skills.length > 0 && (
-            <div className="mt-4 flex flex-wrap gap-1.5">{job.skills.map((s) => <Badge key={s}>{s}</Badge>)}</div>
-          )}
+    <div className="space-y-6">
+      <div className="relative overflow-hidden rounded-md bg-hero px-6 pt-8 text-hero-fg sm:px-10 sm:pt-10">
+        <div aria-hidden="true" className="pointer-events-none absolute -top-10 -right-20 size-[340px] rotate-45 bg-brand/14" />
+        <div className="relative">
+          <p className="text-sm font-semibold tracking-[0.08em] text-hero-fg/70 uppercase">Posted by {job.company}</p>
+          <h1 className="mt-3 text-3xl leading-tight font-semibold tracking-tight sm:text-5xl">{job.title}</h1>
+          {job.summary && <p className="mt-3 max-w-2xl text-lg leading-relaxed text-hero-fg/75">{job.summary}</p>}
+          <dl className="mt-8 grid grid-cols-2 border-t border-hero-fg/15 sm:grid-cols-4">
+            {facts.map(([k, v], i) => (
+              <div key={k} className={cx("py-5 pr-4", i && "sm:border-l sm:border-hero-fg/15 sm:pl-5")}>
+                <dt className="text-sm text-hero-fg/70">{k}</dt>
+                <dd className="mt-1 text-lg font-semibold">{v}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
+      </div>
+    <div className="grid gap-6 lg:grid-cols-[1fr_360px]">
+      <div className="min-w-0 space-y-6">
+        {job.skills.length > 0 && (
+          <div className="flex flex-wrap gap-1.5">{job.skills.map((s) => <Badge key={s} tone="brand">{s}</Badge>)}</div>
+        )}
         <Card className="p-6 sm:p-8"><Markdown>{job.description}</Markdown></Card>
         <div>
           <h2 className="mb-1 font-semibold">How vetting works for this role</h2>
-          <p className="mb-4 text-sm text-muted">Every applicant goes through the same steps, run by our AI vetting system. You take each step when you&apos;re ready.</p>
+          <p className="mb-4 text-sm text-muted">Every applicant takes the same steps. You start each one when you are ready.</p>
           <Pipeline stages={job.stages} />
         </div>
       </div>
@@ -196,6 +200,7 @@ export function JobDetail({ job, basePath = "/jobs" }) {
           <ApplyPanel job={job} basePath={basePath} />
         </Card>
       </div>
+    </div>
     </div>
   );
 }

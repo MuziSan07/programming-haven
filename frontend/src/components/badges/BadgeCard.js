@@ -37,7 +37,7 @@ export default function BadgeCard({ badge }) {
             <Lock className="absolute -right-1.5 -bottom-1.5 size-5 rounded-full border border-line bg-surface p-1 text-faint" />
           )}
         </span>
-        <span className="rounded-full px-2 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        <span className="rounded-[4px] px-2 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
           style={{ color: tier.color, background: `${tier.color}1a`, opacity: badge.earned ? 1 : 0.6 }}>
           {tier.label}
         </span>

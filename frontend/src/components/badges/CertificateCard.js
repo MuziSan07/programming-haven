@@ -31,7 +31,7 @@ export default function CertificateCard({ cert }) {
     const params = new URLSearchParams({
       startTask: "CERTIFICATION_NAME",
       name: cert.title,
-      organizationName: "Programming Haven",
+      organizationName: "Programmers Heaven",
       issueYear: String(cert.issue_year),
       issueMonth: String(cert.issue_month),
       certUrl: verifyUrl(),

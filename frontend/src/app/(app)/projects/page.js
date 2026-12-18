@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, Building, Clock, Hammer } from "lucide-react";
+import { ArrowRight, Clock, Hammer } from "lucide-react";
 import { useApi } from "@/lib/useApi";
 import { Badge, Card, ErrorState, PageHeader, PageLoader, cx, scoreColor } from "@/components/ui";
 import { TechChip } from "@/components/TechLogo";
@@ -22,12 +22,12 @@ export default function ProjectsPage() {
   return (
     <div className="mx-auto max-w-7xl animate-fade-up">
       <PageHeader eyebrow="Take-Home Projects" title="Real take-home assignments, for every niche"
-        description="The projects companies and talent networks actually assign. Build it, submit your code, and get reviewed against the same rubric a senior reviewer would use." />
+        description="The kind of projects hiring teams actually assign. Build it, submit your code, and get reviewed against the same rubric a senior reviewer would use." />
 
       <div className="mb-3 flex flex-wrap gap-2">
         {["", ...data.niches].map((n) => (
           <button key={n || "all"} onClick={() => setNiche(n)}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
               niche === n ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {n || "All niches"}{n && <span className="ml-1 opacity-60">{counts[n]}</span>}
           </button>
@@ -65,10 +65,6 @@ export default function ProjectsPage() {
               </div>
               <div className="mt-5 flex items-center justify-between border-t border-line pt-4 text-xs text-muted">
                 <span className="flex items-center gap-1"><Clock className="size-3.5" />~{p.hours}h</span>
-                {p.companies?.length > 0 && (
-                  <span className="flex min-w-0 items-center gap-1 truncate"><Building className="size-3.5 shrink-0" />
-                    <span className="truncate">{p.companies.slice(0, 2).join(", ")}</span></span>
-                )}
                 {p.best_score !== null && p.best_score !== undefined ? (
                   <span className="font-bold" style={{ color: scoreColor(p.best_score) }}>Best {p.best_score}</span>
                 ) : (

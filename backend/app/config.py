@@ -44,6 +44,8 @@ class Settings(BaseSettings):
     # Code runner limits
     run_timeout_seconds: float = 5.0
     run_memory_mb: int = 256
+    # Linux user that submitted code runs as when the API runs as root (the Docker image sets it)
+    run_as_user: str = ""
 
     @property
     def cors_origin_list(self) -> list[str]:

@@ -82,7 +82,7 @@ export default function NewPostPage() {
           <label className="label" htmlFor="title">Title</label>
           <input id="title" className="input" required minLength={5} maxLength={200} value={form.title}
             onChange={(e) => setForm({ ...form, title: e.target.value })}
-            placeholder={form.kind === "achievement" ? "Passed the Turing technical interview!" : "Be specific, e.g. 'Why is my React effect running twice?'"} />
+            placeholder={form.kind === "achievement" ? "Passed my first technical interview!" : "Be specific, e.g. 'Why is my React effect running twice?'"} />
         </div>
         <Card className="overflow-hidden">
           <div className="flex items-center gap-1 border-b border-line px-2 py-1.5">

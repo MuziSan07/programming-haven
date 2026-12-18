@@ -1,0 +1,82 @@
+# Production stack. Lives on the server in /home/dev/haven next to Caddyfile and .env (never committed).
+# Deployed by .github/workflows/deploy.yml; images come from GitHub Container Registry.
+name: haven
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: haven
+      POSTGRES_DB: haven
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U haven -d haven"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks: [internal]
+    logging: *logging
+
+  backend:
+    image: ${IMAGE_PREFIX:-ghcr.io/muzisan07/programming-haven}-backend:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://haven:${POSTGRES_PASSWORD}@db:5432/haven
+      CORS_ORIGINS: https://${SITE_ADDRESS}
+      OLLAMA_URL: ""
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      db: { condition: service_healthy }
+    # Submitted code runs in here, so keep the container tight.
+    cap_drop: [ALL]
+    cap_add: [SETUID, SETGID, CHOWN, KILL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 512
+    mem_limit: 4g
+    networks: [internal]
+    logging: *logging
+
+  frontend:
+    image: ${IMAGE_PREFIX:-ghcr.io/muzisan07/programming-haven}-frontend:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    depends_on: [backend]
+    networks: [internal]
+    logging: *logging
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [frontend, backend]
+    networks: [internal]
+    logging: *logging
+
+networks:
+  internal:
+
+volumes:
+  pgdata:
+  uploads:
+  caddy_data:
+  caddy_config:

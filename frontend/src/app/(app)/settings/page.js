@@ -6,6 +6,7 @@ import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { usePersona } from "@/lib/usePersona";
 import Avatar from "@/components/Avatar";
+import ThemePicker from "@/components/ThemePicker";
 import { Button, Card, PageHeader, cx } from "@/components/ui";
 
 const ROLES = [
@@ -35,10 +36,12 @@ export default function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-4xl animate-fade-up">
-      <PageHeader eyebrow="Settings" title="Your profile & interviewer" />
+      <PageHeader eyebrow="Settings" title="Your Profile, Theme and Interviewer" />
 
-      <Card className="p-6">
-        <h2 className="font-semibold">Choose your AI interviewer</h2>
+      <ThemePicker />
+
+      <Card className="mt-6 p-6">
+        <h2 className="font-semibold">Choose your interviewer</h2>
         <p className="mt-1 text-sm text-muted">They run your interviews, coach you while you code and check your setup on camera.</p>
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
           {personas.map((p) => {

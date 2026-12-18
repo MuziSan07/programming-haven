@@ -72,7 +72,7 @@ export function TutorPanel({ context, onClose, className, title = "Haven AI Tuto
         <div className="flex flex-wrap gap-2 px-4 pb-2">
           {SUGGESTIONS.map((s) => (
             <button key={s} onClick={() => send(s)}
-              className="rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text">
+              className="rounded-[4px] border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text">
               {s}
             </button>
           ))}

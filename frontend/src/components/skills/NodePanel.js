@@ -60,7 +60,7 @@ export default function NodePanel({ node, byId, unlock, onSelect, onClose }) {
       {node.difficulty_mix && (
         <div className="mt-4 flex flex-wrap gap-1.5">
           {Object.entries(node.difficulty_mix).map(([d, n]) => (
-            <span key={d} className="rounded-full bg-surface-2 px-2.5 py-1 text-[11px] text-muted">{n} {d}</span>
+            <span key={d} className="rounded-[4px] bg-surface-2 px-2.5 py-1 text-[11px] text-muted">{n} {d}</span>
           ))}
         </div>
       )}

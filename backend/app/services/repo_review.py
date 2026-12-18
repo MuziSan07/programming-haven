@@ -708,7 +708,7 @@ def _prompt(project: dict, signals: dict, data: dict, notes: str) -> list[dict]:
     criteria = ", ".join(json.dumps(c["criterion"]) for c in project.get("rubric", []))
     return [
         {"role": "system", "content": "You are a demanding hiring manager at a top remote talent network "
-                                      "(Toptal, Turing level) reviewing a candidate's take-home repository. You "
+                                      "reviewing a candidate's take-home repository. You "
                                       "read the actual code, judge it against the rubric and reject average work. "
                                       "Cite file paths as evidence. Never repeat secret values. Respond only "
                                       "with JSON."},

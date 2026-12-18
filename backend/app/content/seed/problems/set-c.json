@@ -5,12 +5,7 @@
    "title": "Remove Duplicates from Sorted Array",
    "difficulty": "Easy",
    "pattern": "Two Pointers",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` sorted in non-decreasing order, remove the duplicates **in place** so that each distinct value appears exactly once, keeping the original relative order.\n\nReturn the resulting prefix as a list, i.e. the distinct values in order. Your solution should use O(1) extra space beyond the returned list: overwrite the array front-to-back with a write pointer.",
    "examples": [
     {
@@ -2197,12 +2192,7 @@
    "title": "Move Zeroes",
    "difficulty": "Easy",
    "pattern": "Two Pointers",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, move every `0` to the end of the array while preserving the relative order of the non-zero elements. Do it in place with a single pass and without allocating a second array, then return the modified array.",
    "examples": [
     {
@@ -5335,12 +5325,7 @@
    "title": "Majority Element",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` of length `n`, return the value that appears **more than** `n / 2` times. You may assume such a value always exists.\n\nThere is a solution that uses only O(1) extra space; try to find it rather than counting everything in a hash map.",
    "examples": [
     {
@@ -7452,12 +7437,7 @@
    "title": "Missing Number",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "An array `nums` holds `n` **distinct** integers, each taken from the range `0..n` inclusive, so exactly one number from that range is absent. Return the missing number.\n\nTry to do it in O(n) time with O(1) extra space.",
    "examples": [
     {
@@ -9365,12 +9345,7 @@
    "title": "Find All Duplicates in an Array",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Meta"
-   ],
+   "companies": [],
    "description": "You are given an integer array `nums` of length `n` where every value lies in the range `1..n`, and each value appears **once or twice**. Return all values that appear twice, sorted in ascending order.\n\nA hash set is the easy answer. The interesting version uses O(1) extra space (not counting the output) by exploiting the fact that values double as valid indices.",
    "examples": [
     {
@@ -11303,12 +11278,7 @@
    "title": "First Unique Character in a String",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Bloomberg",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given a string `s` of lowercase English letters, return the **index** of the first character that appears exactly once in the whole string. If every character repeats, return `-1`.",
    "examples": [
     {
@@ -11393,12 +11363,7 @@
    "title": "Longest Common Prefix",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given a list of strings `strs`, return the longest string that is a prefix of **every** string in the list. If there is no common prefix, return an empty string.",
    "examples": [
     {
@@ -11515,12 +11480,7 @@
    "title": "Isomorphic Strings",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "LinkedIn",
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Two strings `s` and `t` of equal length are **isomorphic** if the characters of `s` can be replaced one-for-one to produce `t`. Every occurrence of a character must map to the same replacement, the order is preserved, and two different characters of `s` may not map to the same character of `t` (a character may map to itself).\n\nReturn `true` if `s` and `t` are isomorphic.",
    "examples": [
     {
@@ -11620,12 +11580,7 @@
    "title": "Word Pattern",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Dropbox",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a `pattern` made of lowercase letters and a string `s` of lowercase words separated by single spaces. Return `true` if `s` follows the pattern: there must be a **bijection** between letters of `pattern` and words of `s`, so every letter always stands for the same word and no two letters stand for the same word.\n\nThe number of words in `s` must equal the length of `pattern`.",
    "examples": [
     {
@@ -11733,12 +11688,7 @@
    "title": "Ransom Note",
    "difficulty": "Easy",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Apple",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given two strings `note` and `magazine`, decide whether `note` can be built by cutting individual letters out of `magazine`. Each letter in `magazine` can be used at most once.\n\nReturn `true` if it is possible, otherwise `false`.",
    "examples": [
     {
@@ -11837,12 +11787,7 @@
    "title": "Valid Palindrome II",
    "difficulty": "Easy",
    "pattern": "Two Pointers",
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Amazon",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given a string `s`, return `true` if `s` can become a palindrome after deleting **at most one** character (the deleted character may be anywhere).",
    "examples": [
     {
@@ -11948,12 +11893,7 @@
    "title": "Reverse Words in a String",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given a string `s` containing words separated by spaces, return a string with the words in reverse order, joined by exactly one space.\n\nThe input may contain leading spaces, trailing spaces, and several consecutive spaces between words. The output must not have any of these: no leading or trailing spaces and a single space between words.",
    "examples": [
     {
@@ -12053,12 +11993,7 @@
    "title": "String Compression",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Run-length encode the string `s`. Scan left to right and replace every maximal run of the same character with that character followed by the run length. If the run length is `1`, write only the character and **omit** the `1`. Lengths of 10 or more are written with all their digits (e.g. 12 identical letters `a` become `a12`).\n\nReturn the encoded string. `s` contains only letters, so digits in the output are never ambiguous.",
    "examples": [
     {
@@ -12150,12 +12085,7 @@
    "title": "Merge Sorted Array",
    "difficulty": "Easy",
    "pattern": "Two Pointers",
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Amazon",
-    "Apple"
-   ],
+   "companies": [],
    "description": "You are given two sorted (non-decreasing) integer arrays. `nums1` has length `m + n`: its first `m` entries are the values to merge and the last `n` entries are placeholder zeros that provide room. `nums2` has `n` values.\n\nMerge `nums2` into `nums1` **in place** so that `nums1` becomes one sorted array, and return `nums1`. A solution that needs no extra array fills `nums1` from the back.",
    "examples": [
     {
@@ -16250,12 +16180,7 @@
    "title": "Squares of a Sorted Array",
    "difficulty": "Easy",
    "pattern": "Two Pointers",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` sorted in non-decreasing order, return an array of the squares of each number, also sorted in non-decreasing order.\n\nSorting the squares works in O(n log n); aim for O(n).",
    "examples": [
     {
@@ -18402,12 +18327,7 @@
    "title": "Two Sum II - Sorted Input",
    "difficulty": "Medium",
    "pattern": "Two Pointers",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given a **1-indexed** array `numbers` that is sorted in non-decreasing order and an integer `target`, find two different positions whose values add up to `target`. Return `[i, j]` with `i < j` (1-indexed).\n\nExactly one valid answer exists. You must use only O(1) extra space, so a hash map is off the table.",
    "examples": [
     {
@@ -20561,12 +20481,7 @@
    "title": "4Sum",
    "difficulty": "Hard",
    "pattern": "Two Pointers",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` and an integer `target`, return every **unique** quadruplet `[a, b, c, d]` of values taken from four different indices such that `a + b + c + d == target`.\n\nEach quadruplet must be sorted in ascending order, and the list of quadruplets must itself be sorted lexicographically. No two quadruplets in the answer may be equal as value lists, even if they come from different index choices.\n\nValues can be as large as 10^9 in magnitude, so think about overflow in languages with fixed-width integers.",
    "examples": [
     {
@@ -22835,12 +22750,7 @@
    "title": "Sort Colors",
    "difficulty": "Medium",
    "pattern": "Two Pointers",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "An array `nums` contains only the values `0`, `1` and `2` (think red, white, blue). Sort it **in place** so that all `0`s come first, then all `1`s, then all `2`s, and return the array.\n\nDo it in a single pass with O(1) extra space, without calling a library sort and without counting-then-rewriting in two passes.",
    "examples": [
     {
@@ -25984,12 +25894,7 @@
    "title": "Rotate Array",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Rotate the array `nums` to the **right** by `k` positions and return the rotated array. Rotating right by 1 moves the last element to the front. `k` can be larger than the length of the array.\n\nA copy-based answer is easy. The interview version asks for O(1) extra space: there is an elegant approach using three in-place reversals.",
    "examples": [
     {
@@ -28145,13 +28050,7 @@
    "title": "Maximum Subarray",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "LinkedIn",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, find the contiguous non-empty subarray with the largest sum and return that sum.\n\nThe array may contain negative numbers; if every number is negative the answer is the largest (least negative) single element.",
    "examples": [
     {
@@ -30272,12 +30171,7 @@
    "title": "Maximum Product Subarray",
    "difficulty": "Hard",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "LinkedIn",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, find the contiguous non-empty subarray whose **product** is largest and return that product.\n\nThe array can contain negatives and zeros. A single very negative running product can flip into the best product when multiplied by another negative number, and a zero resets everything. The result is guaranteed to fit in a 32-bit signed integer, and so does every subarray product.",
    "examples": [
     {
@@ -31622,12 +31516,7 @@
    "title": "Subarray Sums Divisible by K",
    "difficulty": "Hard",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` and a positive integer `k`, return the number of non-empty contiguous subarrays whose sum is divisible by `k`.\n\nThe numbers can be negative. Be careful with how your language computes the remainder of a negative number: you need a non-negative remainder in `[0, k)` for the counting trick to work.",
    "examples": [
     {
@@ -34762,12 +34651,7 @@
    "title": "Continuous Subarray Sum",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Facebook",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an array of non-negative integers `nums` and an integer `k >= 1`, return `true` if some subarray of **length at least 2** has a sum that is a multiple of `k`, otherwise `false`. A sum of `0` counts as a multiple of `k`.\n\nThe length-two requirement is the part people forget: a single element divisible by `k` does not qualify by itself.",
    "examples": [
     {
@@ -37917,12 +37801,7 @@
    "title": "Minimum Size Subarray Sum",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Facebook",
-    "Amazon",
-    "Google",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given an array of **positive** integers `nums` and a positive integer `target`, return the minimal length of a contiguous subarray whose sum is **at least** `target`. If no subarray reaches the target, return `0`.\n\nBecause every element is positive, the sum only grows when you extend a window and only shrinks when you drop elements; use that to get O(n).",
    "examples": [
     {
@@ -43065,12 +42944,7 @@
    "title": "Max Consecutive Ones III",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given a binary array `nums` and an integer `k`, you may flip at most `k` zeros into ones. Return the length of the longest run of consecutive `1`s you can obtain.\n\nPhrase it differently and it becomes a classic window question: what is the longest subarray that contains at most `k` zeros?",
    "examples": [
     {
@@ -45229,12 +45103,7 @@
    "title": "Fruit Into Baskets",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A row of trees is described by the array `fruits`, where `fruits[i]` is the type of fruit on tree `i`. You carry exactly two baskets and each basket holds a single fruit type (unlimited quantity). Starting at any tree, you walk right and must pick exactly one fruit from every tree you pass, stopping at the first tree whose fruit does not fit in either basket.\n\nReturn the maximum number of fruits you can pick, which is the length of the longest contiguous stretch with at most two distinct types.",
    "examples": [
     {
@@ -47374,13 +47243,7 @@
    "title": "Longest Substring with At Most K Distinct Characters",
    "difficulty": "Hard",
    "pattern": "Sliding Window",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Given a string `s` and an integer `k`, return the length of the longest substring of `s` that contains **at most** `k` distinct characters.\n\nIf `k` is `0` the answer is `0`. Your solution should be linear: when the window becomes invalid you must shrink it correctly, remembering that a character only leaves the distinct set when its **last** occurrence in the window is dropped.",
    "examples": [
     {
@@ -47496,12 +47359,7 @@
    "title": "Find All Anagrams in a String",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given two strings `s` and `p`, return the starting indices (in ascending order) of every substring of `s` that is an anagram of `p`, i.e. a rearrangement of exactly the letters of `p`. Overlapping matches are all reported.\n\nIf `p` is longer than `s`, the answer is an empty list.",
    "examples": [
     {
@@ -48306,12 +48164,7 @@
    "title": "Range Sum Query - Immutable",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given an integer array `nums` that never changes and a list of `queries`, where each query `[l, r]` asks for the sum of `nums[l..r]` inclusive. Return a list with the answer to every query, in order.\n\nA loop per query is O(n) each. With many queries, preprocess once so that every query is O(1).",
    "examples": [
     {
@@ -51981,12 +51834,7 @@
    "title": "Find Pivot Index",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "The **pivot index** of an integer array `nums` is an index where the sum of all elements strictly to its left equals the sum of all elements strictly to its right. The element at the pivot itself is in neither sum, and the sum of an empty side is `0`.\n\nReturn the **leftmost** pivot index, or `-1` if none exists.",
    "examples": [
     {

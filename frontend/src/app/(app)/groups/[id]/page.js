@@ -83,7 +83,7 @@ function Challenge({ challenge, leaderboard, now }) {
           <h2 className="mt-1 text-lg font-semibold">{challenge.title}</h2>
           <p className="mt-1 text-sm text-muted">{challenge.description}</p>
         </div>
-        <span className="flex items-center gap-1.5 rounded-full bg-surface-2 px-3 py-1 font-mono text-xs tabular-nums">
+        <span className="flex items-center gap-1.5 rounded-[4px] bg-surface-2 px-3 py-1 font-mono text-xs tabular-nums">
           <Clock className="size-3.5 text-muted" /> Ends in {endsIn(challenge.ends_at, now)}
         </span>
       </div>

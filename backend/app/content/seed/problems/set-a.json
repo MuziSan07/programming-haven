@@ -5,12 +5,7 @@
    "title": "Product of Array Except Self",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, return an array `answer` where `answer[i]` is the product of every element of `nums` except `nums[i]`.\n\nDo not use division, and aim for O(n) time. The product of any prefix or suffix of `nums` fits in a 32-bit integer.",
    "examples": [
     {
@@ -2150,12 +2145,7 @@
    "title": "Longest Consecutive Sequence",
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an unsorted integer array `nums`, return the length of the longest run of consecutive integers that can be formed from its values (for example `4, 5, 6, 7`). The numbers do not need to be adjacent in the array.\n\nYour algorithm must run in O(n) time.",
    "examples": [
     {
@@ -27288,13 +27278,7 @@
    "title": "3Sum",
    "difficulty": "Medium",
    "pattern": "Two Pointers",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Google",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums`, return all unique triplets `[a, b, c]` such that `a + b + c == 0`. Each triplet uses three different indices, and the result must not contain duplicate triplets (the same three values in any order count as the same triplet).\n\nYou may return the triplets and the values inside each triplet in any order.",
    "examples": [
     {
@@ -28034,13 +28018,7 @@
    "title": "Trapping Rain Water",
    "difficulty": "Hard",
    "pattern": "Two Pointers",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given an array `height` of non-negative integers describing an elevation map where each bar has width 1. After rain, water collects in the gaps between bars.\n\nReturn the total units of water that stay trapped.",
    "examples": [
     {
@@ -38177,13 +38155,7 @@
    "title": "Minimum Window Substring",
    "difficulty": "Hard",
    "pattern": "Sliding Window",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Uber",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given two strings `s` and `t`, return the shortest substring of `s` that contains every character of `t`, counting duplicates (if `t` has two `A`s the window needs at least two `A`s).\n\nIf no such substring exists return the empty string. If several windows tie for the shortest length, return the leftmost one.",
    "examples": [
     {
@@ -38290,13 +38262,7 @@
    "title": "Sliding Window Maximum",
    "difficulty": "Hard",
    "pattern": "Sliding Window",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Netflix"
-   ],
+   "companies": [],
    "description": "You are given an integer array `nums` and a window size `k`. The window starts at the left end of the array and moves one position to the right at a time until it reaches the end.\n\nReturn an array containing the maximum value inside the window at each position.",
    "examples": [
     {
@@ -42400,12 +42366,7 @@
    "title": "Longest Repeating Character Replacement",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Given a string `s` of uppercase letters and an integer `k`, you may change at most `k` characters of `s` to any other uppercase letter.\n\nReturn the length of the longest substring that can be made to consist of a single repeated letter using at most `k` changes.",
    "examples": [
     {
@@ -42507,12 +42468,7 @@
    "title": "Permutation in String",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given two strings `s1` and `s2`, return `true` if `s2` contains a substring that is a rearrangement (permutation) of `s1`, and `false` otherwise.\n\nThe substring must be contiguous in `s2` and use exactly the letters of `s1`.",
    "examples": [
     {
@@ -42612,12 +42568,7 @@
    "title": "Daily Temperatures",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given an array `temperatures` of daily readings, return an array `answer` where `answer[i]` is the number of days you must wait after day `i` to see a strictly warmer temperature. If no warmer day exists, `answer[i]` is `0`.",
    "examples": [
     {
@@ -47781,13 +47732,7 @@
    "title": "Largest Rectangle in Histogram",
    "difficulty": "Hard",
    "pattern": "Stack",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Uber"
-   ],
+   "companies": [],
    "description": "You are given an array `heights` representing a histogram whose bars each have width 1. Return the area of the largest rectangle that fits entirely inside the histogram.\n\nThe rectangle's sides must align with the bars: it spans a contiguous range of bars and its height is limited by the shortest bar in that range.",
    "examples": [
     {
@@ -50920,12 +50865,7 @@
    "title": "Evaluate Reverse Polish Notation",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Amazon",
-    "LinkedIn",
-    "Google",
-    "Oracle"
-   ],
+   "companies": [],
    "description": "You are given an array of strings `tokens` forming a valid arithmetic expression in Reverse Polish Notation (postfix). Valid operators are `+`, `-`, `*` and `/`; every other token is an integer.\n\nEvaluate the expression and return the result as an integer. Division between two integers truncates toward zero. The expression is always valid, never divides by zero, and every intermediate value fits in a 32-bit signed integer.",
    "examples": [
     {
@@ -53068,12 +53008,7 @@
    "title": "Car Fleet",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Several cars drive in the same direction along a single-lane road toward a destination `target` miles away. Car `i` starts at `position[i]` and travels at a constant `speed[i]`, all positions being distinct.\n\nA car can never pass another. If a faster car catches up to a slower one ahead of it, it must slow down and drive bumper to bumper, forming a fleet that moves at the slower car's speed. A single car also counts as a fleet, and cars that meet exactly at the destination belong to the same fleet.\n\nReturn the number of distinct fleets that arrive at the destination.",
    "examples": [
     {
@@ -55229,13 +55164,7 @@
    "title": "Search in Rotated Sorted Array",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Google",
-    "Apple"
-   ],
+   "companies": [],
    "description": "An array of distinct integers was sorted in ascending order and then rotated at an unknown pivot, so for example `[0,1,2,4,5,6,7]` might become `[4,5,6,7,0,1,2]`.\n\nGiven the rotated array `nums` and an integer `target`, return the index of `target`, or `-1` if it is not present. Your solution must run in O(log n) time.",
    "examples": [
     {
@@ -75385,12 +75314,7 @@
    "title": "Find Minimum in Rotated Sorted Array",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "A sorted array of distinct integers has been rotated an unknown number of times (possibly zero). Given the rotated array `nums`, return its smallest element.\n\nYour algorithm must run in O(log n) time.",
    "examples": [
     {
@@ -85528,12 +85452,7 @@
    "title": "Koko Eating Bananas",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Airbnb"
-   ],
+   "companies": [],
    "description": "Koko has `n` piles of bananas, where pile `i` holds `piles[i]` bananas. She must finish all of them within `h` hours.\n\nEach hour she picks one pile and eats up to `k` bananas from it. If the pile has fewer than `k` bananas she finishes it and does nothing else that hour. Return the minimum integer eating speed `k` that lets her finish within `h` hours.",
    "examples": [
     {
@@ -86658,13 +86577,7 @@
    "title": "Median of Two Sorted Arrays",
    "difficulty": "Hard",
    "pattern": "Binary Search",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given two sorted arrays `nums1` and `nums2`, return the median of the combined sorted sequence as a number.\n\nIf the total count is odd the median is the middle element; if even, it is the average of the two middle elements (which may be a decimal such as `2.5`). The overall run time must be O(log(m + n)).",
    "examples": [
     {
@@ -89313,13 +89226,7 @@
    "title": "Reverse Linked List",
    "difficulty": "Easy",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Meta",
-    "Google"
-   ],
+   "companies": [],
    "description": "A singly linked list is given as an array `head` holding the node values from head to tail (an empty array is an empty list). Reverse the list and return the values of the reversed list in an array.\n\nIn an interview you would rewire the `next` pointers in place; here, implement the same pointer-reversal idea by building a linked list from the array internally, reversing it, and converting it back, or reason with the array form directly.",
    "examples": [
     {
@@ -92451,13 +92358,7 @@
    "title": "Merge k Sorted Lists",
    "difficulty": "Hard",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "You are given `lists`, an array of `k` sorted linked lists, each encoded as an array of its node values in ascending order (an empty array is an empty list).\n\nMerge all lists into one sorted list and return its values as an array. Think of it as merging linked lists: repeatedly take the smallest head among the k lists.",
    "examples": [
     {
@@ -93645,14 +93546,7 @@
    "title": "LRU Cache",
    "difficulty": "Medium",
    "pattern": "Design",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft",
-    "Uber",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Design a Least Recently Used (LRU) cache with a fixed `capacity`. It supports two operations, both in O(1) average time:\n\n- `get(key)` returns the value stored for `key`, or `-1` if it is absent. A successful get makes the key the most recently used.\n- `put(key, value)` inserts or updates the key and makes it the most recently used. If the insertion pushes the size above `capacity`, evict the least recently used key.\n\nIn this exercise you implement a function `lru_cache(capacity, operations)` that creates the cache, then runs each operation in order. Each operation is `[\"put\", key, value]` or `[\"get\", key]`. Return a list with one entry per operation: `null` for every put, and the result for every get.",
    "examples": [
     {
@@ -99394,13 +99288,7 @@
    "title": "Insert Interval",
    "difficulty": "Medium",
    "pattern": "Intervals",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "LinkedIn",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a list of non-overlapping intervals `intervals`, each `[start, end]`, sorted by start, and a new interval `newInterval`.\n\nInsert `newInterval` so the list stays sorted by start and has no overlaps, merging any intervals that overlap it (touching endpoints such as `[1,3]` and `[3,5]` count as overlapping). Return the resulting list.",
    "examples": [
     {
@@ -103652,13 +103540,7 @@
    "title": "Spiral Matrix",
    "difficulty": "Medium",
    "pattern": "Matrix",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Apple",
-    "Oracle"
-   ],
+   "companies": [],
    "description": "Given an `m x n` matrix, return all of its elements in spiral order: start at the top-left corner, move right along the top row, then down the right column, then left along the bottom row, then up the left column, and keep spiralling inward until every element has been visited once.",
    "examples": [
     {
@@ -106347,13 +106229,7 @@
    "title": "Rotate Image",
    "difficulty": "Medium",
    "pattern": "Matrix",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Apple",
-    "Google",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "You are given an `n x n` matrix representing an image. Rotate it 90 degrees clockwise and return the rotated matrix.\n\nIn an interview you would be asked to do this in place without allocating another matrix; do the same here (modify the input and return it), using O(1) extra space.",
    "examples": [
     {

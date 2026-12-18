@@ -11,7 +11,7 @@ export default function SeekerJobsPage() {
   return (
     <div>
       <PageHeader eyebrow="Jobs" title="Browse open roles"
-        description="Every role is posted by the Programming Haven team. Pick one, read the description and apply: vetting starts straight away." />
+        description="Every role is posted by the Programmers Heaven team. Pick one, read the description and apply: vetting starts straight away." />
       <JobBoard jobs={data.jobs} hrefFor={(j) => `/seeker/jobs/${j.id}`} />
     </div>
   );

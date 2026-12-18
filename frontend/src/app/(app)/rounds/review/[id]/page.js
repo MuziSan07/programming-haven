@@ -214,7 +214,7 @@ function Workspace({ round }) {
                 className={cx("flex shrink-0 items-center gap-1.5 border-b-2 px-3 py-2.5 font-mono text-xs",
                   active === f ? "border-brand text-text" : "border-transparent text-muted hover:text-text")}>
                 <FileCode className="size-3.5" />{f}
-                {counts[f] > 0 && <span className="rounded-full bg-brand/20 px-1.5 text-[10px] text-[#b4a3ff]">{counts[f]}</span>}
+                {counts[f] > 0 && <span className="rounded-[4px] bg-brand/20 px-1.5 text-[10px] text-[#b4a3ff]">{counts[f]}</span>}
               </button>
             ))}
           </div>

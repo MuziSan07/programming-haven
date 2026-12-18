@@ -116,7 +116,7 @@ export function Breathing({ patterns, onLogged }) {
         <div className="flex flex-col items-center justify-center gap-4 lg:w-72">
           <div className="relative flex size-56 items-center justify-center">
             <div className="absolute inset-0 rounded-full border border-line" />
-            <div className="rounded-full bg-gradient-to-br from-brand/50 to-brand-2/40"
+            <div className="rounded-full bg-brand/35"
               style={{ width: "100%", height: "100%", transform: `scale(${running ? scale : 0.55})`, transition: "transform 120ms linear" }} />
             <div className="absolute text-center">
               <p className="text-lg font-semibold">{running ? label : "Ready"}</p>
@@ -352,7 +352,7 @@ export function Habits({ habits, suggestions, onChange }) {
           <div className="mt-3 flex flex-wrap gap-2">
             {unused.map((s) => (
               <button key={s} type="button" onClick={() => add(s)}
-                className="rounded-full border border-line px-3 py-1 text-xs text-muted transition hover:border-brand/40 hover:text-text">
+                className="rounded-[4px] border border-line px-3 py-1 text-xs text-muted transition hover:border-brand/40 hover:text-text">
                 + {s}
               </button>
             ))}

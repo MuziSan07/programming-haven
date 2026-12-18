@@ -9,7 +9,7 @@ from .content import store
 from .database import SessionLocal
 from .migrate import upgrade
 from .routers import (activity, admin, ai, auth, badges, books, career, coach, community, compete, daily, dashboard, dsa, duels, flashcards,
-                      groups, hackathons, interviews, jobs, learn, mind, paths, projects, questions, rounds, skills, tests,
+                      groups, hackathons, interviews, jobs, learn, mind, projects, questions, rounds, skills, tests,
                       vetting)
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -20,7 +20,7 @@ with SessionLocal() as _db:
     store.seed(_db)
 
 app = FastAPI(
-    title="Programming Haven API",
+    title="Programmers Heaven API",
     description="AI-powered preparation for remote developer screening pipelines.",
     version="0.2.0",
 )
@@ -35,7 +35,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (auth, dashboard, learn, dsa, tests, interviews, paths, ai, questions, projects, activity, admin,
+for module in (auth, dashboard, learn, dsa, tests, interviews, ai, questions, projects, activity, admin,
                community, hackathons, flashcards, badges, rounds, compete, coach, career, groups, duels, daily, skills,
                vetting, books, mind, jobs):
     app.include_router(module.router)

@@ -90,7 +90,7 @@ export default function RoundsPage() {
   return (
     <div className="mx-auto max-w-6xl animate-fade-up">
       <PageHeader eyebrow="Live rounds" title="Debugging and code review"
-        description="Toptal and Lemon.io live rounds often skip the greenfield problem: you get a broken codebase and a bug ticket, or a pull request to review while the interviewer watches. Practise both here against real tests and a graded answer key." />
+        description="Live coding rounds often skip the fresh problem: you get a broken codebase and a bug ticket, or a pull request to review while the interviewer watches. Practise both here against real tests and a graded answer key." />
 
       <div className="mb-5 grid gap-3 sm:grid-cols-2">
         <Card className="flex items-start gap-3 p-4">
@@ -117,7 +117,7 @@ export default function RoundsPage() {
               className={cx("flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition",
                 tab === id ? "bg-brand text-white" : "text-muted hover:text-text")}>
               <Icon className="size-3.5" />{label}
-              <span className={cx("rounded-full px-1.5 text-[10px]", tab === id ? "bg-white/20" : "bg-surface-3")}>
+              <span className={cx("rounded-[4px] px-1.5 text-[10px]", tab === id ? "bg-white/20" : "bg-surface-3")}>
                 {data[id]?.length || 0}
               </span>
             </button>

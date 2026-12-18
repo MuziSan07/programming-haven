@@ -723,7 +723,7 @@ class SeekerProfile(Base):
 
 
 class Job(Base):
-    """A role posted by the Programming Haven team. The client is optional, internal by default."""
+    """A role posted by the Programmers Heaven team. The client is optional, internal by default."""
     __tablename__ = "jobs"
 
     id: Mapped[int] = mapped_column(primary_key=True)

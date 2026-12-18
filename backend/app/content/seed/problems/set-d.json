@@ -5,12 +5,7 @@
    "title": "Min Stack",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg",
-    "Google"
-   ],
+   "companies": [],
    "description": "Design a stack that supports `push`, `pop`, `top` and `getMin`, where every operation must run in O(1) time. `getMin` returns the smallest value currently in the stack.\n\nTo make this testable, implement `min_stack(ops)`. `ops` is a list of operations, each a list: `[\"push\", x]`, `[\"pop\"]`, `[\"top\"]` or `[\"getMin\"]`. Apply them in order to an initially empty stack and return a list with one result per operation: `null` for `push` and `pop`, and the returned value for `top` and `getMin`.\n\n`pop`, `top` and `getMin` are only ever called on a non-empty stack.",
    "examples": [
     {
@@ -5790,12 +5785,7 @@
    "title": "Implement Queue Using Stacks",
    "difficulty": "Easy",
    "pattern": "Design",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Build a first-in-first-out queue using only two stacks. You may only use stack operations: push to the top, pop from the top, look at the top, and check whether a stack is empty.\n\nImplement `queue_with_stacks(ops)`. `ops` is a list of operations: `[\"push\", x]` (enqueue x), `[\"pop\"]` (remove and return the front), `[\"peek\"]` (return the front without removing it) and `[\"empty\"]` (return whether the queue is empty). Return one result per operation: `null` for `push`, the value for `pop` and `peek`, and a boolean for `empty`.\n\n`pop` and `peek` are only called when the queue is non-empty. Aim for amortized O(1) per operation.",
    "examples": [
     {
@@ -11231,12 +11221,7 @@
    "title": "Next Greater Element (Circular)",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Bloomberg",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You are given a circular array `nums`: after the last element, the scan continues from the first element again. For every index `i`, find the first element strictly greater than `nums[i]` that you meet when walking forward (wrapping around at most once). If no such element exists, the answer for that index is `-1`.\n\nReturn an array `answer` of the same length.",
    "examples": [
     {
@@ -13787,12 +13772,7 @@
    "title": "Remove K Digits",
    "difficulty": "Hard",
    "pattern": "Stack",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta"
-   ],
+   "companies": [],
    "description": "You are given a string `num` holding a non-negative integer and an integer `k`. Remove exactly `k` digits so that the remaining number is as small as possible, and return it as a string.\n\nThe result must not contain leading zeros, except that if the result is zero it must be the single character `\"0\"`.",
    "examples": [
     {
@@ -13910,13 +13890,7 @@
    "title": "Decode String",
    "difficulty": "Hard",
    "pattern": "Stack",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Bloomberg",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "An encoded string uses the rule `k[text]`, meaning `text` is repeated exactly `k` times. Rules can be nested. Decode the string and return the result.\n\nThe input is always well formed: brackets match, `k` is a positive integer (possibly several digits), and digits only appear as repeat counts. Letters outside brackets are copied as is.",
    "examples": [
     {
@@ -14031,12 +14005,7 @@
    "title": "Simplify Path",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Meta",
-    "Microsoft",
-    "Amazon",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an absolute Unix-style file path, return its canonical form.\n\nRules: the path starts with `/`. A single `.` means the current directory and is ignored. `..` moves up one directory (at the root it stays at the root). Multiple consecutive slashes count as one. Any other run of characters, including names like `...`, is an ordinary directory name.\n\nThe canonical path starts with a single `/`, separates directories with a single `/`, and does not end with a `/` unless it is the root `/` itself.",
    "examples": [
     {
@@ -14144,13 +14113,7 @@
    "title": "Basic Calculator with Brackets",
    "difficulty": "Hard",
    "pattern": "Stack",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Evaluate an arithmetic expression given as a string `s`. It contains non-negative integers, the operators `+`, `-`, `*`, `/`, parentheses `(` and `)`, and optional spaces.\n\nStandard precedence applies: multiplication and division bind tighter than addition and subtraction, and parentheses override everything. Division is integer division that truncates toward zero (so `-7 / 2` is `-3`). There is no unary minus, so `-` always has a left operand, and every intermediate result fits in a 32-bit signed integer.\n\nReturn the value of the expression. Do not use `eval` or similar.",
    "examples": [
     {
@@ -14286,13 +14249,7 @@
    "title": "Linked List Cycle",
    "difficulty": "Easy",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Bloomberg",
-    "Apple",
-    "Meta"
-   ],
+   "companies": [],
    "description": "A singly linked list may contain a cycle: some node's `next` pointer leads back to an earlier node. Decide whether the list has a cycle.\n\nThe list is described by two arguments: `values`, the node values in order, and `pos`, the 0-based index of the node that the last node's `next` points back to, or `-1` if the last node points to nothing. Build the nodes inside your function and detect the cycle by pointer traversal; the index `pos` must not be used in the detection itself.\n\nReturn `true` if the list has a cycle, otherwise `false`.",
    "examples": [
     {
@@ -24435,12 +24392,7 @@
    "title": "Middle of the Linked List",
    "difficulty": "Easy",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Adobe",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given the values of a singly linked list as an array `head`, return the values of the list starting from its middle node to the end, as an array.\n\nIf the list has two middle nodes (an even number of nodes), use the second one. The list is given as a plain array of node values in order. Build the nodes yourself inside the function (or work directly with indices) - there is no node class provided.",
    "examples": [
     {
@@ -26065,13 +26017,7 @@
    "title": "Remove Nth Node From End of List",
    "difficulty": "Medium",
    "pattern": "Linked List",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Given the values of a singly linked list as an array `head` and an integer `n`, remove the `n`-th node counting from the end of the list (the last node is `n = 1`) and return the values of the resulting list as an array. The list is given as a plain array of node values in order. Build the nodes yourself inside the function (or work directly with indices) - there is no node class provided.\n\nTry to do it in a single pass over the list.",
    "examples": [
     {
@@ -30204,13 +30150,7 @@
    "title": "Reorder List",
    "difficulty": "Hard",
    "pattern": "Linked List",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "A list `L0 -> L1 -> ... -> L(n-1)` must be rearranged into `L0 -> L(n-1) -> L1 -> L(n-2) -> L2 -> ...`, alternating between the front and the back. Node values may not be modified; only the order of nodes changes. The list is given as a plain array of node values in order. Build the nodes yourself inside the function (or work directly with indices) - there is no node class provided. Return the values of the reordered list as an array.\n\nAim for O(1) extra space beyond the nodes themselves.",
    "examples": [
     {
@@ -32338,14 +32278,7 @@
    "title": "Add Two Numbers (Linked Lists)",
    "difficulty": "Medium",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Google",
-    "Adobe",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Two non-negative integers are stored as linked lists of digits in **reverse order**, so the first node holds the ones digit. Each list is given as an array of digits. Add the two numbers and return the sum in the same format: an array of digits, ones digit first. The list is given as a plain array of node values in order. Build the nodes yourself inside the function (or work directly with indices) - there is no node class provided.\n\nThe numbers have no leading zeros, except the number zero itself, which is `[0]`. The numbers can be far too long to fit in any integer type, so add digit by digit with a carry.",
    "examples": [
     {
@@ -32776,13 +32709,7 @@
    "title": "Palindrome Linked List",
    "difficulty": "Easy",
    "pattern": "Linked List",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Apple",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given the values of a singly linked list as an array `head`, return `true` if the sequence reads the same forwards and backwards, otherwise `false`. The list is given as a plain array of node values in order. Build the nodes yourself inside the function (or work directly with indices) - there is no node class provided.\n\nCopying the values into an array and comparing is easy; try to solve it with O(1) extra space by reversing half of the list in place.",
    "examples": [
     {
@@ -42908,13 +42835,7 @@
    "title": "Integer Square Root",
    "difficulty": "Easy",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Apple",
-    "Bloomberg",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given a non-negative integer `x`, return the largest integer `r` such that `r * r <= x` (the square root rounded down). Do not use a built-in exponent or square-root function.",
    "examples": [
     {
@@ -43027,13 +42948,7 @@
    "title": "First Bad Version",
    "difficulty": "Easy",
    "pattern": "Binary Search",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Versions `1..n` of a product were released one after another. From some version onward every release is bad (a bad version breaks all later ones). You can ask a function `isBadVersion(v)` whether version `v` is bad, but each call is expensive, so make as few calls as possible.\n\nHere the oracle is built in: you are given `n` and `bad`, the first bad version, and `isBadVersion(v)` is simply `v >= bad`. Write your solution so that it only learns about versions through that predicate, and return the first bad version using O(log n) calls.",
    "examples": [
     {
@@ -43140,13 +43055,7 @@
    "title": "Search a 2D Matrix",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given an `m x n` integer matrix with two properties: each row is sorted in non-decreasing order, and the first element of each row is greater than the last element of the previous row. Return `true` if `target` is in the matrix, otherwise `false`.\n\nYour solution should run in O(log(m * n)) time.",
    "examples": [
     {
@@ -63729,13 +63638,7 @@
    "title": "Find the Peak Element",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "An array `nums` is guaranteed to have exactly one peak: it strictly increases up to some index and then strictly decreases (either part may be empty). A peak is an element strictly greater than its neighbours, where the positions before the first and after the last element count as negative infinity.\n\nReturn the index of the peak. An O(log n) solution is expected.",
    "examples": [
     {
@@ -67389,13 +67292,7 @@
    "title": "Search Insert Position",
    "difficulty": "Easy",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Apple",
-    "Microsoft",
-    "Adobe",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given a sorted array of distinct integers `nums` and a `target`, return the index of `target` if it is present. Otherwise return the index where it would be inserted to keep the array sorted. Your algorithm must run in O(log n) time.",
    "examples": [
     {
@@ -87544,13 +87441,7 @@
    "title": "Split Array Largest Sum",
    "difficulty": "Hard",
    "pattern": "Binary Search",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Meta",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Split the array `nums` of non-negative integers into exactly `k` non-empty contiguous subarrays so that the largest subarray sum is as small as possible. Return that minimised largest sum.",
    "examples": [
     {
@@ -88700,13 +88591,7 @@
    "title": "Capacity to Ship Packages",
    "difficulty": "Medium",
    "pattern": "Binary Search",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Uber",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A conveyor belt carries packages with weights `weights[i]` that must be shipped **in the given order**. Each day, you load packages onto the ship in order, never exceeding the ship's weight capacity, and ship them. A package cannot be split or skipped.\n\nReturn the smallest ship capacity that allows all packages to be shipped within `days` days.",
    "examples": [
     {
@@ -93841,13 +93726,7 @@
    "title": "Can Attend All Meetings",
    "difficulty": "Easy",
    "pattern": "Intervals",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "You are given a list of meeting time intervals `intervals`, where `intervals[i] = [start, end]`. Return `true` if one person could attend every meeting, that is, no two meetings overlap in time, otherwise `false`.\n\nA meeting that ends at the exact moment another one starts does not overlap with it. The input is not necessarily sorted.",
    "examples": [
     {
@@ -101994,13 +101873,7 @@
    "title": "Non-overlapping Intervals",
    "difficulty": "Medium",
    "pattern": "Intervals",
-   "companies": [
-    "Amazon",
-    "Meta",
-    "Google",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Given a list of intervals `[start, end]`, return the minimum number of intervals you must remove so that the remaining intervals do not overlap. Intervals that merely touch (one ends exactly where another begins) do not overlap.",
    "examples": [
     {
@@ -106196,13 +106069,7 @@
    "title": "Minimum Arrows to Burst Balloons",
    "difficulty": "Medium",
    "pattern": "Intervals",
-   "companies": [
-    "Amazon",
-    "Google",
-    "Meta",
-    "Microsoft",
-    "Apple"
-   ],
+   "companies": [],
    "description": "Balloons are taped to a wall that we treat as a number line. Balloon `i` spans horizontally from `points[i][0]` to `points[i][1]` (inclusive). An arrow shot straight up from position `x` bursts every balloon with `start <= x <= end`, and keeps travelling.\n\nReturn the minimum number of arrows needed to burst all the balloons.",
    "examples": [
     {
@@ -110398,13 +110265,7 @@
    "title": "Set Matrix Zeroes",
    "difficulty": "Medium",
    "pattern": "Matrix",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an `m x n` integer matrix, whenever an element is `0`, set its entire row and its entire column to `0`. Return the resulting matrix.\n\nA zero that appears because of this rule must not trigger further changes: only the zeros present in the original matrix matter. A solution using O(1) extra space is possible by using the matrix's own first row and column as markers.",
    "examples": [
     {
@@ -114027,13 +113888,7 @@
    "title": "Game of Life",
    "difficulty": "Medium",
    "pattern": "Matrix",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Dropbox"
-   ],
+   "companies": [],
    "description": "The Game of Life is played on an `m x n` grid where each cell is alive (`1`) or dead (`0`). Each cell interacts with its eight neighbours (horizontal, vertical, diagonal). The next generation is computed for all cells simultaneously using these rules:\n\n1. A live cell with fewer than two live neighbours dies.\n2. A live cell with two or three live neighbours stays alive.\n3. A live cell with more than three live neighbours dies.\n4. A dead cell with exactly three live neighbours becomes alive.\n\nGiven the current `board`, return the board after one step. The update is simultaneous, so you must not let already-updated cells influence the neighbour counts of cells that come later. Try to do it in place with O(1) extra space by encoding transitions in the cell values.",
    "examples": [
     {
@@ -116227,13 +116082,7 @@
    "title": "Valid Sudoku",
    "difficulty": "Medium",
    "pattern": "Matrix",
-   "companies": [
-    "Amazon",
-    "Apple",
-    "Microsoft",
-    "Google",
-    "Uber"
-   ],
+   "companies": [],
    "description": "Determine whether a partially filled 9 x 9 Sudoku board is valid. Only the filled cells are checked, according to these rules:\n\n- Each row contains the digits `1-9` at most once.\n- Each column contains the digits `1-9` at most once.\n- Each of the nine 3 x 3 sub-boxes contains the digits `1-9` at most once.\n\nThe board is given as a 9 x 9 array of single-character strings: `\"1\"` to `\"9\"` for filled cells and `\".\"` for empty cells. A valid board does not have to be solvable; you only validate the digits already placed.",
    "examples": [
     {
@@ -117133,13 +116982,7 @@
    "title": "Number of 1 Bits",
    "difficulty": "Easy",
    "pattern": "Bit Manipulation",
-   "companies": [
-    "Apple",
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Given a non-negative integer `n` (it fits in 32 unsigned bits), return the number of `1` bits in its binary representation (also called the Hamming weight).",
    "examples": [
     {
@@ -117238,12 +117081,7 @@
    "title": "Counting Bits",
    "difficulty": "Easy",
    "pattern": "Bit Manipulation",
-   "companies": [
-    "Apple",
-    "Amazon",
-    "Microsoft",
-    "Google"
-   ],
+   "companies": [],
    "description": "Given an integer `n`, return an array `ans` of length `n + 1` where `ans[i]` is the number of `1` bits in the binary representation of `i`.\n\nCounting each number separately takes O(n log n). Try to do it in a single pass, O(n), by reusing earlier answers.",
    "examples": [
     {
@@ -118881,13 +118719,7 @@
    "title": "Single Number",
    "difficulty": "Easy",
    "pattern": "Bit Manipulation",
-   "companies": [
-    "Amazon",
-    "Apple",
-    "Microsoft",
-    "Google",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Every element of the integer array `nums` appears exactly twice, except for one element that appears exactly once. Find and return that single element.\n\nYour solution must run in linear time and use only constant extra space.",
    "examples": [
     {
@@ -123018,13 +122850,7 @@
    "title": "Power Function",
    "difficulty": "Medium",
    "pattern": "Math",
-   "companies": [
-    "Meta",
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "LinkedIn"
-   ],
+   "companies": [],
    "description": "Implement `my_pow(x, n)` that returns `x` raised to the integer power `n`, without using the built-in power operator or function. `n` may be negative, in which case the result is `1 / x^|n|`.\n\nReturn the result rounded to 5 decimal places. Multiplying `x` by itself `n` times is too slow for large `n`; use exponentiation by squaring so only O(log |n|) multiplications are needed.",
    "examples": [
     {
@@ -123150,13 +122976,7 @@
    "title": "Happy Number",
    "difficulty": "Easy",
    "pattern": "Math",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Uber",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Start with a positive integer `n` and repeatedly replace it with the sum of the squares of its digits. If this process eventually reaches `1`, the number is happy. Otherwise it loops forever in a cycle that never includes `1`.\n\nReturn `true` if `n` is a happy number, and `false` if it is not.",
    "examples": [
     {

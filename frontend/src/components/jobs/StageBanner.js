@@ -31,11 +31,12 @@ export function ApplicationBanner({ className = "mb-6" }) {
   );
 }
 
-/** Job Seekers don't see scores: the hiring team does. They get a "step submitted" card instead. */
+/** Applicants don't see vetting scores: the hiring team does. Job Seekers, and anyone opening a step from a job
+ * application, get a "step submitted" card instead. */
 export function SeekerResultGate({ children, what = "this step" }) {
   const { user } = useAuth();
   const appId = useSearchParams().get("application");
-  if (user?.account_type !== "seeker") return children;
+  if (user?.account_type !== "seeker" && !appId) return children;
   return (
     <div className="mx-auto max-w-2xl animate-fade-up">
       <ApplicationBanner />
@@ -43,7 +44,7 @@ export function SeekerResultGate({ children, what = "this step" }) {
         <CircleCheck className="size-10 text-ok" />
         <h1 className="text-xl font-bold">Thanks, {what} is submitted</h1>
         <p className="max-w-md text-sm text-muted">
-          Your results go to the Programming Haven hiring team. Your application page shows what&apos;s next.
+          Your results go to the Programmers Heaven hiring team. Your application page shows what&apos;s next.
         </p>
         <Button href={appId ? `/seeker/applications/${appId}` : "/seeker"} className="mt-2">Go to my application</Button>
       </Card>

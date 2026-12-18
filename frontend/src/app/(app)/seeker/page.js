@@ -44,8 +44,8 @@ export default function SeekerHome() {
 
   return (
     <div className="space-y-8">
-      <PageHeader eyebrow="Job Seeker" title={`Hi ${user.name.split(" ")[0]}`}
-        description="Apply for roles posted by the Programming Haven team. Each application goes through AI vetting, and the strongest candidates go to the hiring team."
+      <PageHeader eyebrow={user.account_type === "seeker" ? "Job Seeker" : "Jobs"} title={`Hi ${user.name.split(" ")[0]}`}
+        description="Apply for roles posted by the Programmers Heaven team. Each application goes through our vetting steps, and the strongest candidates go to the hiring team."
         actions={<Button href="/seeker/jobs">Browse jobs</Button>} />
 
       {p && !p.complete && (

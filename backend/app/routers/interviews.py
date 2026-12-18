@@ -86,8 +86,8 @@ KINDS = {
     },
     "english": {
         "title": "English Proficiency", "questions": 6, "minutes": 12, "mode": "standard",
-        "description": "A natural conversation scored on fluency, grammar, vocabulary and clarity, like a first Toptal or Lemon.io call.",
-        "brief": "an English proficiency interview, like the first call at Toptal or Lemon.io, for a {role}. Keep it "
+        "description": "A natural conversation scored on fluency, grammar, vocabulary and clarity, like the first call of a remote hiring process.",
+        "brief": "an English proficiency interview, like the first call of a remote hiring process, for a {role}. Keep it "
                  "conversational: background, daily work, explaining a technical concept to a non-technical "
                  "client, a difficult client situation, and opinions. Speak natural, idiomatic English and "
                  "occasionally ask them to elaborate or rephrase.",
@@ -236,7 +236,7 @@ def _panel_prompt(db: Session, s: InterviewSession) -> str:
     candidate = (s.context or {}).get("candidate") or "the candidate"
     brief = KINDS[s.kind]["brief"].format(role=s.role, level=s.level)
     return (
-        f"You are running {brief} at Programming Haven, as a two-person panel.\n"
+        f"You are running {brief} at Programmers Heaven, as a two-person panel.\n"
         f"Panelist 1: {lead['name']} (id \"{lead['id']}\"), {lead.get('title', 'interviewer')}. Personality: "
         f"{lead.get('personality', '')} {lead['name']} leads the TECHNICAL questions: the role's core technologies, "
         "a past-project deep dive, a production-incident scenario and trade-offs.\n"
@@ -274,7 +274,7 @@ def _pair_prompt(db: Session, s: InterviewSession) -> str:
                     + (f" Error output: {last['stderr'][:600]}" if last.get("stderr") else ""))
     history = ", ".join((s.context or {}).get("runs") or []) or "none"
     return (
-        f"You are {persona['name']}, {persona.get('title', 'a software engineer')} at Programming Haven. "
+        f"You are {persona['name']}, {persona.get('title', 'a software engineer')} at Programmers Heaven. "
         f"Personality: {persona.get('personality', '')}\n"
         f"You are pair programming with {candidate} in an interview round that evaluates collaboration. Your own "
         f"name is {persona['name']}; address the candidate as {candidate}.\n\n"
@@ -318,7 +318,7 @@ def _system_prompt(db: Session, s: InterviewSession) -> str:
     brief = kind["brief"].format(role=s.role, level=s.level, problem=_problem_text(problem) if problem else "")
     candidate = (s.context or {}).get("candidate") or "the candidate"
     return (
-        f"You are {persona['name']}, {persona.get('title', 'an interviewer')} at Programming Haven. "
+        f"You are {persona['name']}, {persona.get('title', 'an interviewer')} at Programmers Heaven. "
         f"Personality: {persona.get('personality', '')}\n"
         f"You are conducting {brief}\n\n"
         f"The candidate's name is {candidate}. Address them as {candidate}. Your own name is {persona['name']}: "
@@ -864,8 +864,8 @@ def end(session_id: int, body: EndIn | None = Body(default=None), user: User = D
                          f"{', '.join((s.context or {}).get('runs') or []) or 'none'}. Grade collaboration (thinking aloud, "
                          "asking the partner, reacting to suggestions) and communication, not just the fix.\n")
     messages = [
-        {"role": "system", "content": "You are a hiring panel lead at a top remote talent network (like Toptal or "
-                                      "Turing). You grade interview transcripts strictly, like a real panel that "
+        {"role": "system", "content": "You are a hiring panel lead at a top remote talent network. "
+                                      "You grade interview transcripts strictly, like a real panel that "
                                       "rejects most candidates, and give actionable coaching. Respond only with JSON."},
         {"role": "user", "content": f"Interview type: {KINDS[s.kind]['title']} for a {s.level} {s.role}.\n"
                                     f"{context_text}"

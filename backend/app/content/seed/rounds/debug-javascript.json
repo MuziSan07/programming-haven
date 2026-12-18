@@ -26,10 +26,7 @@
     "floating-point",
     "redux"
    ],
-   "companies": [
-    "Amazon",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-pagination-off-by-one",
@@ -57,10 +54,7 @@
     "off-by-one",
     "pagination"
    ],
-   "companies": [
-    "Amazon",
-    "Adobe"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-query-builder",
@@ -87,10 +81,7 @@
     "truthiness",
     "url-encoding"
    ],
-   "companies": [
-    "Google",
-    "Toptal"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-form-validator",
@@ -118,10 +109,7 @@
     "NaN",
     "validation"
    ],
-   "companies": [
-    "Microsoft",
-    "Turing"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-leaderboard-ties",
@@ -149,10 +137,7 @@
     "mutation",
     "ranking"
    ],
-   "companies": [
-    "Uber",
-    "Meta"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-debounce-throttle",
@@ -182,10 +167,7 @@
     "timers",
     "closures"
    ],
-   "companies": [
-    "Meta",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-promise-pool",
@@ -214,10 +196,7 @@
     "off-by-one",
     "promises"
    ],
-   "companies": [
-    "Uber",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-retry-backoff",
@@ -246,10 +225,7 @@
     "backoff",
     "off-by-one"
    ],
-   "companies": [
-    "Stripe",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-ttl-cache",
@@ -277,10 +253,7 @@
     "truthiness",
     "boundary"
    ],
-   "companies": [
-    "Amazon",
-    "Oracle"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-event-emitter",
@@ -309,10 +282,7 @@
     "iteration-mutation",
     "prototype-keys"
    ],
-   "companies": [
-    "Meta",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-currency-split",
@@ -342,10 +312,7 @@
     "rounding",
     "negative-modulo"
    ],
-   "companies": [
-    "Stripe",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-todo-undo",
@@ -374,10 +341,7 @@
     "shallow-copy",
     "state"
    ],
-   "companies": [
-    "Adobe",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-middleware-chain",
@@ -407,10 +371,7 @@
     "middleware",
     "error-handling"
    ],
-   "companies": [
-    "Uber",
-    "Netflix"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-billing-dates",
@@ -440,10 +401,7 @@
     "mutation",
     "calendar-math"
    ],
-   "companies": [
-    "Stripe",
-    "Atlassian"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-deep-merge-config",
@@ -472,10 +430,7 @@
     "mutation",
     "typeof-null"
    ],
-   "companies": [
-    "Google",
-    "Microsoft"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-json-diff",
@@ -505,10 +460,7 @@
     "in-operator",
     "diff"
    ],
-   "companies": [
-    "Google",
-    "Bloomberg"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-token-bucket",
@@ -538,10 +490,7 @@
     "rounding",
     "invariants"
    ],
-   "companies": [
-    "Stripe",
-    "Uber"
-   ]
+   "companies": []
   },
   {
    "id": "dbg-js-batch-loader",
@@ -571,10 +520,7 @@
     "this-binding",
     "dataloader"
    ],
-   "companies": [
-    "Meta",
-    "Netflix"
-   ]
+   "companies": []
   }
  ]
 }

@@ -24,7 +24,7 @@ function upload(path, form, onProgress) {
       if (xhr.status >= 200 && xhr.status < 300) resolve(data);
       else reject(new Error(typeof data?.detail === "string" ? data.detail : `Upload failed (${xhr.status})`));
     };
-    xhr.onerror = () => reject(new Error("Can't reach the Programming Haven server. Is the backend running?"));
+    xhr.onerror = () => reject(new Error("Can't reach the Programmers Heaven server. Is the backend running?"));
     xhr.send(form);
   });
 }

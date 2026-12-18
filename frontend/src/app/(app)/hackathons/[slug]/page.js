@@ -242,7 +242,7 @@ export default function HackathonPage() {
       </Link>
 
       <div className="relative overflow-hidden rounded-2xl p-6 text-white sm:p-8"
-        style={{ background: `linear-gradient(120deg, ${h.accent}, #0d1220 85%)` }}>
+        style={{ background: `color-mix(in srgb, ${h.accent} 35%, var(--color-hero))` }}>
         <div className="flex flex-wrap items-center gap-2">
           <Badge tone={PHASE_TONE[h.phase]} className="capitalize">{h.phase}</Badge>
           {h.has_prize ? <Badge tone="warn"><Gift className="size-3" /> Prizes</Badge> : <Badge tone="brand">Community hackathon</Badge>}

@@ -13,7 +13,7 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import ProfileReview, User
 from ..services import ai
-from ..services.coach import TARGETS
+from ..services.coach import target_info
 
 router = APIRouter(prefix="/api/career", tags=["career"])
 
@@ -26,10 +26,10 @@ KIND_BRIEF = {
     "github": "public GitHub profile (bio, pinned and recent repositories, languages, activity)",
 }
 NETWORK_NOTES = (
-    "What remote networks look for: Toptal wants measurable impact, seniority and clean English; Turing parses "
-    "skills and years per stack; Lemon.io wants 4+ years and product ownership; A.Team wants product builders "
-    "with outcomes and team roles; Braintrust wants a complete profile with rates and verified skills. Remote "
-    "US/UK/EU recruiters scan for impact numbers, timezone overlap, async communication and ATS keywords."
+    "What remote hiring teams look for: measurable impact, clear seniority and clean English; skills and years "
+    "for each stack; product ownership and outcomes; a complete profile with rates and proven skills. Remote "
+    "recruiters scan for impact numbers, time zone overlap, written communication and the keywords in the job. "
+    "Never name specific companies in your answer."
 )
 
 
@@ -111,7 +111,7 @@ def _fallback(kind: str, text: str) -> dict:
 
 
 def _review(kind: str, target: str, text: str, user: User) -> dict:
-    label = TARGETS.get(target, TARGETS["remote"])["label"]
+    label = target_info(target)["label"]
     messages = [
         {"role": "system", "content": "You are a senior technical recruiter who screens engineers for elite remote "
                                       "networks. Be specific and honest; quote the candidate's own lines when you "

@@ -167,7 +167,7 @@ export default function SeekerProfilePage() {
 
   return (
     <div>
-      <PageHeader eyebrow="Job Seeker" title="Profile & resume"
+      <PageHeader eyebrow="Jobs" title="Profile & resume"
         description="This is what the hiring team sees, together with your vetting results. Keep it honest and specific."
         actions={data.complete
           ? <Badge tone="ok"><CircleCheck className="size-3" /> Ready to apply</Badge>

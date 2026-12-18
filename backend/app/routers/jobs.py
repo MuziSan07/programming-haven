@@ -21,8 +21,7 @@ router = APIRouter(tags=["jobs"])
 
 
 def require_seeker(user: User = Depends(get_current_user)) -> User:
-    if user.account_type != "seeker":
-        raise HTTPException(403, "Job applications need a Job Seeker account. Sign up as a Job Seeker to apply.")
+    """Any signed-in account can keep a job profile and apply: Job Seekers and learners alike."""
     return user
 
 

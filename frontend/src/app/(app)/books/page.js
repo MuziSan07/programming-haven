@@ -75,7 +75,7 @@ export default function BooksPage() {
             <div className="flex gap-1.5 overflow-x-auto pb-1 sm:pb-0">
               {[{ name: "", count: null }, ...data.categories].map((c) => (
                 <button key={c.name || "all"} onClick={() => setCategory(c.name)}
-                  className={cx("shrink-0 rounded-full border px-3 py-1.5 text-xs font-medium transition",
+                  className={cx("shrink-0 rounded-[4px] border px-3 py-1.5 text-xs font-medium transition",
                     category === c.name ? "border-brand bg-brand/15 text-text" : "border-line text-muted hover:text-text")}>
                   {c.name || "All"}{c.count !== null && <span className="ml-1 text-faint">{c.count}</span>}
                 </button>

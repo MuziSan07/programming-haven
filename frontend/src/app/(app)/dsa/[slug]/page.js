@@ -84,7 +84,7 @@ function CoachTab({ problem, language, code }) {
 
       <div className="rounded-2xl border border-line p-4">
         <p className="flex items-center gap-2 text-sm font-semibold"><ClipboardCheck className="size-4 text-brand-2" /> AI code review</p>
-        <p className="mt-1 text-xs text-muted">Get graded like a Toptal or Turing reviewer would grade you.</p>
+        <p className="mt-1 text-xs text-muted">Get graded the way a strict hiring reviewer would grade you.</p>
         <Button size="sm" className="mt-3" onClick={getReview} loading={busy === "review"}>Review my code</Button>
         {review && (
           <div className="mt-4 animate-fade-up space-y-4">

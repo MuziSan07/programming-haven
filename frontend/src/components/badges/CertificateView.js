@@ -30,10 +30,10 @@ function NotVerified() {
       </span>
       <h1 className="mt-5 text-xl font-bold">This certificate could not be verified</h1>
       <p className="mt-2 text-sm text-muted">
-        No Programming Haven certificate exists with this ID. Check that the link was copied in full, or ask the holder
+        No Programmers Heaven certificate exists with this ID. Check that the link was copied in full, or ask the holder
         for a fresh link.
       </p>
-      <Button href="/" variant="secondary" className="mt-6">Go to Programming Haven</Button>
+      <Button href="/" variant="secondary" className="mt-6">Go to Programmers Heaven</Button>
     </div>
   );
 }
@@ -47,9 +47,9 @@ function Certificate({ cert }) {
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-2.5">
             <LogoMark className="size-9" />
-            <span className="text-sm font-semibold tracking-tight">Programming Haven</span>
+            <span className="text-sm font-semibold tracking-tight">Programmers Heaven</span>
           </div>
-          <span className="flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
+          <span className="flex items-center gap-1.5 rounded-[4px] px-3 py-1 text-xs font-semibold"
             style={{ background: "#dcfce7", color: "#166534" }}>
             <BadgeCheck className="size-4" /> Verified
           </span>
@@ -69,7 +69,7 @@ function Certificate({ cert }) {
           <Field label="Score" value={cert.score != null ? Math.round(cert.score) : "-"} />
           <Field label="Integrity" value={cert.integrity != null ? Math.round(cert.integrity) : "-"} />
           <Field label="Issued" value={issued} />
-          <Field label="Issuer" value={cert.issuer || "Programming Haven"} />
+          <Field label="Issuer" value={cert.issuer || "Programmers Heaven"} />
         </div>
 
         <div className="mt-8 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -80,7 +80,7 @@ function Certificate({ cert }) {
               <ShieldCheck className="size-8" />
             </span>
             <p className="text-xs leading-relaxed" style={{ color: SOFT }}>
-              Issued and verified by<br /><span className="font-semibold" style={{ color: INK }}>Programming Haven</span>
+              Issued and verified by<br /><span className="font-semibold" style={{ color: INK }}>Programmers Heaven</span>
             </p>
           </div>
         </div>
@@ -113,7 +113,7 @@ export default function CertificateView() {
       {data && (
         <p className="mx-auto mt-6 max-w-3xl text-center text-xs text-faint print:hidden">
           This page is the official verification record for certificate {data.id}.{" "}
-          <Link href="/" className="text-muted underline hover:text-text">Learn about Programming Haven</Link>
+          <Link href="/" className="text-muted underline hover:text-text">Learn about Programmers Heaven</Link>
         </p>
       )}
     </div>

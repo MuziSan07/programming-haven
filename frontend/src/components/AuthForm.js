@@ -46,8 +46,6 @@ export default function AuthForm({ mode }) {
 
   return (
     <div className="relative flex min-h-screen items-center justify-center px-4 py-12">
-      <div className="pointer-events-none absolute inset-0"
-        style={{ background: "radial-gradient(ellipse at top, rgba(124,92,255,0.08), transparent 55%)" }} />
       <div className="relative w-full max-w-md animate-pop">
         <div className="mb-8 flex justify-center">
           <Logo />
@@ -116,7 +114,7 @@ export default function AuthForm({ mode }) {
             </Button>
           </form>
           <p className="mt-6 text-center text-sm text-muted">
-            {isRegister ? "Already have an account? " : "New to Programming Haven? "}
+            {isRegister ? "Already have an account? " : "New to Programmers Heaven? "}
             <Link href={`${isRegister ? "/login" : "/register"}${params.get("next") ? `?next=${encodeURIComponent(params.get("next"))}${seeker ? "&type=seeker" : ""}` : seeker ? "?type=seeker" : ""}`}
               className="font-medium text-brand hover:underline">
               {isRegister ? "Sign in" : "Create one"}

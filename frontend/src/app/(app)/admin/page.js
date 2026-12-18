@@ -316,7 +316,7 @@ function ContentTab() {
       <div className="flex flex-wrap gap-2">
         {KINDS.map((k) => (
           <button key={k.id} onClick={() => { setKind(k.id); setEditing(null); setSearch(""); }}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
               kind === k.id ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {k.label}
           </button>

@@ -1,4 +1,4 @@
-"""Jobs posted by the Programming Haven team, applications from Job Seekers, and AI vetting of each applicant.
+"""Jobs posted by the Programmers Heaven team, applications from Job Seekers, and AI vetting of each applicant.
 
 Stages reuse the Mock Vetting engine: interviews, proctored tests and take-home projects are decided by the same
 code (`vetting.DECIDERS`). The AI resume screen is the one stage that only exists here. Seekers see where they are
@@ -343,7 +343,7 @@ def build_report(db: Session, app: JobApplication, passed: bool, done: list) -> 
 # ---------------------------------------------------------------- outputs
 
 def poster(job: Job) -> str:
-    return job.client_name if job.show_client and job.client_name else "Programming Haven"
+    return job.client_name if job.show_client and job.client_name else "Programmers Heaven"
 
 
 def stage_brief(db: Session, d: dict) -> dict:

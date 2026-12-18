@@ -58,7 +58,7 @@ export default function Whiteboard({ ref, interviewer = "The interviewer" }) {
     <div className="flex h-full min-h-[460px] w-full flex-col">
       <div className="flex items-center gap-2 border-b border-line px-3 py-1.5 text-xs">
         <span className="font-semibold tracking-wide text-muted uppercase">Whiteboard</span>
-        <span className="ml-auto flex items-center gap-1.5 rounded-full bg-ok/15 px-2.5 py-0.5 font-medium text-ok">
+        <span className="ml-auto flex items-center gap-1.5 rounded-[4px] bg-ok/15 px-2.5 py-0.5 font-medium text-ok">
           <Eye className="size-3.5" /> {interviewer} can see your board
         </span>
       </div>

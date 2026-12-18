@@ -180,7 +180,7 @@ export default function InterviewSetupPage() {
             <div className="mt-3 flex gap-2">
               {personas.map((p) => (
                 <button key={p.id} onClick={() => choosePersona(p.id)}
-                  className={cx("rounded-full border px-3 py-1 text-xs", p.id === persona?.id ? "border-brand bg-brand/15 text-text" : "border-line text-muted hover:text-text")}>
+                  className={cx("rounded-[4px] border px-3 py-1 text-xs", p.id === persona?.id ? "border-brand bg-brand/15 text-text" : "border-line text-muted hover:text-text")}>
                   {p.name}
                 </button>
               ))}

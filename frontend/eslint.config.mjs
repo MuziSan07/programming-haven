@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Third-party code vendored as-is
     "src/lib/vendor/**",
+    // Copied from node_modules by scripts/setup-proctoring.mjs
+    "public/mediapipe/**",
   ]),
 ]);
 

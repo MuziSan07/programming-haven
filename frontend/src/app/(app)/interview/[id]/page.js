@@ -442,7 +442,7 @@ function Room({ initial, onFinished }) {
     <div className="-mx-4 -my-6 flex flex-col sm:-mx-6 lg:-mx-10 lg:-my-8 lg:h-[calc(100vh-4rem)]">
       {integrityModal}
       <div className="flex flex-wrap items-center gap-2 border-b border-line px-4 py-2.5">
-        <span className="flex items-center gap-1.5 rounded-full bg-bad/15 px-2.5 py-0.5 text-xs font-semibold text-bad">
+        <span className="flex items-center gap-1.5 rounded-[4px] bg-bad/15 px-2.5 py-0.5 text-xs font-semibold text-bad">
           <span className="size-1.5 animate-pulse rounded-full bg-bad" /> LIVE
         </span>
         <p className="truncate text-sm font-semibold">{session.title}</p>
@@ -525,7 +525,7 @@ function Room({ initial, onFinished }) {
       ) : (
         <div className="grid min-h-0 flex-1 lg:grid-cols-[1fr_380px]">
           <div className="relative flex flex-col items-center justify-center gap-5 overflow-hidden px-4 py-8"
-            style={{ background: "radial-gradient(ellipse at center, rgba(124,92,255,0.06), transparent 65%)" }}>
+            style={{ background: "color-mix(in srgb, var(--color-brand) 5%, transparent)" }}>
             {panelMode ? (
               <>
                 <PanelStage panel={initial.panel} speakingId={speakingId} phase={phase}
