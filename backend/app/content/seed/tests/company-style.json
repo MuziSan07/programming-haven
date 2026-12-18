@@ -5,11 +5,7 @@
    "title": "Maximal Network Rank",
    "difficulty": "Medium",
    "pattern": "Graphs",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A country has `n` cities numbered `0..n-1` and a list of bidirectional `roads`, where `roads[i] = [a, b]` joins two different cities. No pair of cities is joined by more than one road.\n\nThe **network rank** of two distinct cities is the number of roads touching at least one of them. A road that touches both cities is counted only once.\n\nReturn the maximum network rank over all pairs of distinct cities.",
    "examples": [
     {
@@ -10210,11 +10206,7 @@
    "title": "Cheapest Cable Network",
    "difficulty": "Hard",
    "pattern": "Graphs / MST",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber"
-   ],
+   "companies": [],
    "description": "You are laying cable between `points[i] = [x, y]` on a plane. Connecting two points costs their **Manhattan distance**: `|x1 - x2| + |y1 - y2|`.\n\nReturn the minimum total cost so that every pair of points is connected, directly or through other points (the cables form a connected network).",
    "examples": [
     {
@@ -11974,13 +11966,7 @@
    "title": "Minimum Conference Rooms",
    "difficulty": "Medium",
    "pattern": "Intervals / Sweep Line",
-   "companies": [
-    "Google",
-    "Meta",
-    "Amazon",
-    "Microsoft",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Each meeting is a half-open interval `[start, end)`. A meeting that ends at time `t` frees its room for another meeting that starts at exactly `t`.\n\nGiven a list of `intervals`, return the minimum number of rooms needed so that no two overlapping meetings share a room. Return `0` for an empty list.",
    "examples": [
     {
@@ -92148,13 +92134,7 @@
    "title": "Count Message Decodings",
    "difficulty": "Medium",
    "pattern": "Dynamic Programming",
-   "companies": [
-    "Meta",
-    "Google",
-    "Amazon",
-    "Microsoft",
-    "Uber"
-   ],
+   "companies": [],
    "description": "A message of digits is encoded with `A = 1, B = 2, ..., Z = 26`. A digit string can usually be split into letters in several ways: `\"226\"` can be read as `2|2|6`, `22|6` or `2|26`.\n\nA group such as `\"06\"` or `\"0\"` is **not** valid (no leading zeros, and `0` alone maps to nothing).\n\nReturn the number of different ways to decode the digit string `s`, modulo `1_000_000_007`. Return `0` if there is no valid decoding.",
    "examples": [
     {
@@ -92261,13 +92241,7 @@
    "title": "K Closest to the Origin",
    "difficulty": "Medium",
    "pattern": "Heap / Sorting",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "Given a list of `points` and an integer `k`, return the `k` points closest to the origin `(0, 0)` by Euclidean distance.\n\nTo make the answer unique, return the points **ordered by squared distance ascending, then by `x` ascending, then by `y` ascending**. Duplicate points may appear in the input and each copy counts separately.",
    "examples": [
     {
@@ -104639,13 +104613,7 @@
    "title": "Longest Palindromic Substring",
    "difficulty": "Medium",
    "pattern": "Strings / Two Pointers",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Google",
-    "Bloomberg",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "Return the longest contiguous substring of `s` that reads the same forwards and backwards. If several have the maximum length, return the one that starts **leftmost** in `s`.",
    "examples": [
     {
@@ -104752,13 +104720,7 @@
    "title": "Count Subarrays With Target Sum",
    "difficulty": "Medium",
    "pattern": "Prefix Sums / Hashing",
-   "companies": [
-    "Meta",
-    "Amazon",
-    "Google",
-    "Apple",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given an integer array `nums` (which may contain negative numbers and zeros) and an integer `k`, return how many **contiguous** non-empty subarrays have a sum exactly equal to `k`.",
    "examples": [
     {
@@ -184904,13 +184866,7 @@
    "title": "Spreading Rot",
    "difficulty": "Medium",
    "pattern": "BFS / Grid",
-   "companies": [
-    "Amazon",
-    "Microsoft",
-    "Meta",
-    "Uber",
-    "Adobe"
-   ],
+   "companies": [],
    "description": "A `grid` holds `0` (empty), `1` (fresh orange) or `2` (rotten orange). Every minute, each fresh orange that is 4-directionally adjacent to a rotten one becomes rotten.\n\nReturn the minimum number of minutes until no fresh orange remains. If it can never happen, return `-1`. If there are no fresh oranges to begin with, return `0`.",
    "examples": [
     {
@@ -191728,13 +191684,7 @@
    "title": "Asteroid Field Collisions",
    "difficulty": "Medium",
    "pattern": "Stack",
-   "companies": [
-    "Uber",
-    "Amazon",
-    "Google",
-    "Microsoft",
-    "Meta"
-   ],
+   "companies": [],
    "description": "Asteroids move along a line, all at the same speed. In `asteroids`, the absolute value is the size and the sign is the direction: positive moves right, negative moves left.\n\nWhen two asteroids meet, the smaller one explodes; if they have equal size both explode. Asteroids moving in the same direction never meet. Return the state of the field after all collisions, in left-to-right order.",
    "examples": [
     {
@@ -232227,13 +232177,7 @@
    "title": "Best Freelance Schedule",
    "difficulty": "Hard",
    "pattern": "DP + Binary Search",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "A freelancer can pick from `n` jobs. Job `i` runs during `[start_time[i], end_time[i]]` and pays `profit[i]`. Only one job can be done at a time, but a job that ends at time `t` does not conflict with one that starts at exactly `t`.\n\nReturn the maximum total profit the freelancer can earn.",
    "examples": [
     {
@@ -322417,12 +322361,7 @@
    "title": "Group the Ones on a Ring",
    "difficulty": "Medium",
    "pattern": "Sliding Window",
-   "companies": [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Meta"
-   ],
+   "companies": [],
    "description": "You are given a binary array `data` that is treated as **circular**: the first and last elements are neighbours. In one swap you may exchange the values at any two positions.\n\nReturn the minimum number of swaps needed so that all the `1`s form one contiguous block on the ring. If there are no ones, return `0`.",
    "examples": [
     {
@@ -382564,12 +382503,7 @@
    "title": "Rising Islands",
    "difficulty": "Hard",
    "pattern": "Union-Find",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Meta"
-   ],
+   "companies": [],
    "description": "An `m x n` map starts as all water. Each entry of `positions` turns one water cell `[row, col]` into land. Land cells joined 4-directionally form an island.\n\nReturn a list where element `i` is the number of islands **after** the first `i + 1` operations. If a position is already land, the operation changes nothing and the count stays the same.",
    "examples": [
     {
@@ -392758,13 +392692,7 @@
    "title": "Shortest Path Through Walls",
    "difficulty": "Hard",
    "pattern": "BFS / State Search",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Uber",
-    "Meta",
-    "Apple"
-   ],
+   "companies": [],
    "description": "A `grid` contains `0` for open cells and `1` for walls. You start at the top-left cell and want to reach the bottom-right cell, moving one step up, down, left or right.\n\nYou may smash through at most `k` walls in total (smashing a wall means stepping onto that cell). Return the minimum number of steps needed, or `-1` if it is impossible. Both the start and target cells are open.",
    "examples": [
     {
@@ -398225,12 +398153,7 @@
    "title": "Two-Row Sliding Puzzle",
    "difficulty": "Expert",
    "pattern": "BFS / State Space",
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Apple",
-    "Amazon"
-   ],
+   "companies": [],
    "description": "A `2 x 3` board holds the tiles `1` to `5` and one empty slot `0`. In one move you slide a tile that is 4-directionally adjacent to the empty slot into it.\n\nThe puzzle is solved when the board reads `[[1,2,3],[4,5,0]]`. Return the minimum number of moves to solve the given `board`, or `-1` if it cannot be solved.",
    "examples": [
     {
@@ -398401,12 +398324,7 @@
    "title": "Shortest Window Containing a Subsequence",
    "difficulty": "Expert",
    "pattern": "Dynamic Programming / Strings",
-   "companies": [
-    "Google",
-    "Microsoft",
-    "Amazon",
-    "Bloomberg"
-   ],
+   "companies": [],
    "description": "Given strings `s` and `t`, find the shortest **contiguous** substring of `s` in which `t` appears as a **subsequence** (characters of `t` in order, not necessarily adjacent).\n\nIf several windows have the same minimum length, return the leftmost. If no such window exists, return the empty string.",
    "examples": [
     {
@@ -398514,12 +398432,7 @@
    "title": "Burst Balloons for Maximum Coins",
    "difficulty": "Expert",
    "pattern": "Interval DP",
-   "companies": [
-    "Google",
-    "Amazon",
-    "Apple",
-    "Microsoft"
-   ],
+   "companies": [],
    "description": "You have balloons labelled with the numbers in `nums`. Bursting balloon `i` earns `left * nums[i] * right` coins, where `left` and `right` are the current neighbours of balloon `i`. A missing neighbour (past either end) counts as a balloon with value `1`.\n\nBurst all the balloons in the best possible order and return the maximum total number of coins.",
    "examples": [
     {
@@ -398734,8 +398647,8 @@
  "tests": [
   {
    "id": "google-style-oa",
-   "title": "Google-style Online Assessment",
-   "style": "Google-style",
+   "title": "Hard Algorithms Assessment",
+   "style": "Online assessment",
    "difficulty": "Hard",
    "description": "Two hard algorithmic problems plus tricky complexity, probability and Python-semantics questions in the style of large-company online assessments.",
    "duration_minutes": 90,
@@ -398968,8 +398881,8 @@
   },
   {
    "id": "amazon-style-oa",
-   "title": "Amazon-style Online Assessment",
-   "style": "Amazon-style",
+   "title": "Graphs and Judgement Assessment",
+   "style": "Online assessment",
    "difficulty": "Hard",
    "description": "Two graph problems plus technical questions and engineering-judgment scenarios, mirroring the mixed format of large retail and cloud company assessments.",
    "duration_minutes": 105,
@@ -399197,8 +399110,8 @@
   },
   {
    "id": "microsoft-style-coding-round",
-   "title": "Microsoft Coding Round",
-   "style": "Microsoft-style",
+   "title": "Strings, Stacks and DP Round",
+   "style": "Coding round",
    "difficulty": "Hard",
    "description": "Three string, stack and DP problems under a tight clock, with a short quiz on OS, SQL and language semantics.",
    "duration_minutes": 90,
@@ -399378,8 +399291,8 @@
   },
   {
    "id": "meta-style-coding-screen",
-   "title": "Meta (Facebook) Coding Screen",
-   "style": "Meta-style",
+   "title": "Fast Coding Screen",
+   "style": "Coding screen",
    "difficulty": "Hard",
    "description": "Two fast-paced medium-hard problems on prefix sums and heaps, plus rapid-fire questions about graphs, feeds and language gotchas.",
    "duration_minutes": 60,
@@ -399556,8 +399469,8 @@
   },
   {
    "id": "apple-style-swe-screen",
-   "title": "Apple Software Engineer Screen",
-   "style": "Apple-style",
+   "title": "Systems Engineer Screen",
+   "style": "Systems screen",
    "difficulty": "Hard",
    "description": "Low-level and systems-flavoured questions on memory, concurrency and data representation, plus two demanding grid and ring problems.",
    "duration_minutes": 80,
@@ -400182,8 +400095,8 @@
   },
   {
    "id": "hackerrank-python-advanced-certification",
-   "title": "HackerRank Python (Advanced) Certification-style",
-   "style": "HackerRank-style",
+   "title": "Advanced Python Certification Test",
+   "style": "Certification test",
    "difficulty": "Hard",
    "description": "Advanced Python semantics (descriptors, MRO, generators, scoping, the GIL) and one graph problem, modelled on skills-certification tests.",
    "duration_minutes": 60,
@@ -400448,8 +400361,8 @@
   },
   {
    "id": "codility-advanced-edge-cases",
-   "title": "Codility Advanced (Edge Cases) Test",
-   "style": "Codility-style",
+   "title": "Edge Cases Test",
+   "style": "Timed test",
    "difficulty": "Expert",
    "description": "Two search problems with unforgiving hidden tests and questions about the integer, rounding and boundary traps that fail submissions.",
    "duration_minutes": 75,
@@ -400632,8 +400545,8 @@
   },
   {
    "id": "toptal-style-algorithm-screen",
-   "title": "Toptal Algorithm Screen",
-   "style": "Toptal-style",
+   "title": "Expert Algorithm Screen",
+   "style": "Algorithm screen",
    "difficulty": "Expert",
    "description": "A long, unforgiving algorithm screen: two expert-level problems (subsequence windows and interval DP) plus rigorous complexity and combinatorics questions.",
    "duration_minutes": 120,
@@ -400811,8 +400724,8 @@
   },
   {
    "id": "turing-style-deep-dive",
-   "title": "Turing Deep-Dive (Python + JavaScript)",
-   "style": "Turing-style",
+   "title": "Python and JavaScript Deep Dive",
+   "style": "Language deep dive",
    "difficulty": "Hard",
    "description": "Twenty advanced language-semantics questions split between Python and JavaScript, plus two real coding problems.",
    "duration_minutes": 90,
@@ -401107,8 +401020,8 @@
   },
   {
    "id": "lemon-io-senior-screen",
-   "title": "Lemon.io Senior Screen",
-   "style": "Lemon.io-style",
+   "title": "Senior Engineer Screen",
+   "style": "Senior screen",
    "difficulty": "Expert",
    "description": "Senior-engineer judgement questions about architecture, migrations, incidents and trade-offs, plus one hard scheduling problem.",
    "duration_minutes": 90,

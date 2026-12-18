@@ -9,7 +9,7 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import Submission, User
 from ..routers.auth import user_out
-from ..services import ai, runner
+from ..services import ai, daily, polyglot, runner
 from ..services.scoring import XP_PROBLEM, award, solved_slugs
 
 router = APIRouter(prefix="/api/dsa", tags=["dsa"])
@@ -42,8 +42,10 @@ def list_problems(user: User = Depends(get_current_user), db: Session = Depends(
 @router.get("/problems/{slug}")
 def get_problem(slug: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     data = public_problem(_problem(db, slug))
-    data["languages"] = [{"id": k, "label": runner.LANGUAGES[k]["label"]} for k in runner.HARNESS_LANGUAGES
-                         if runner.language_available(k)]
+    problem = _problem(db, slug)
+    langs = list(runner.HARNESS_LANGUAGES) + polyglot.supported_languages(problem)
+    data["languages"] = [{"id": k, "label": runner.LANGUAGES[k]["label"]} for k in langs if runner.language_available(k)]
+    data["starter"] = {**problem["starter"], **polyglot.starters(problem)}
     data["solved"] = slug in solved_slugs(db, user.id)
     last = db.scalars(select(Submission).where(Submission.user_id == user.id, Submission.problem_slug == slug)
                       .order_by(Submission.id.desc()).limit(10)).all()
@@ -55,14 +57,14 @@ def get_problem(slug: str, user: User = Depends(get_current_user), db: Session =
 
 class CodeIn(BaseModel):
     slug: str
-    language: str = Field(pattern="^(python|javascript)$")
+    language: str = Field(pattern="^(python|javascript|go|java|cpp)$")
     code: str = Field(min_length=1, max_length=50_000)
 
 
 @router.post("/run")
 def run(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
-    samples = [t for t in problem["tests"] if not t["hidden"]]
+    samples = [t for t in problem["tests"] if not t.get("hidden", False)]
     return runner.run_tests(problem, body.language, body.code, samples)
 
 
@@ -78,8 +80,10 @@ def submit(body: CodeIn, user: User = Depends(get_current_user), db: Session = D
     if result["status"] == "Accepted":
         xp = XP_PROBLEM.get(problem["difficulty"], 30) if first_solve else 0
         award(user, xp)
+    daily_bonus = daily.on_submit(db, user, body.slug, body.language, result)
     db.commit()
-    return {**result, "xp_gained": xp, "first_solve": first_solve and xp > 0, "user": user_out(user)}
+    extra = {"daily": daily_bonus} if daily_bonus else {}
+    return {**result, "xp_gained": xp, "first_solve": first_solve and xp > 0, **extra, "user": user_out(user)}
 
 
 class HintIn(CodeIn):
@@ -112,8 +116,8 @@ def hint(body: HintIn, user: User = Depends(get_current_user), db: Session = Dep
 def review(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     messages = [
-        {"role": "system", "content": "You are a senior engineer reviewing interview code the way Toptal or "
-                                      "Turing reviewers do. Be specific and constructive. Respond only with JSON."},
+        {"role": "system", "content": "You are a senior engineer reviewing interview code the way a strict "
+                                      "hiring reviewer would. Be specific and constructive. Respond only with JSON."},
         {"role": "user", "content": f"Problem: {problem['title']}\n{problem['description']}\n"
                                     f"Optimal complexity: {problem['complexity']}\n\n"
                                     f"Candidate {body.language} code:\n```\n{body.code}\n```\n\n"

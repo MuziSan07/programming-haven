@@ -1,4 +1,8 @@
 node_modules
 .next
-public/mediapipe
-.env*
+out
+.env
+.env.*
+npm-debug.log*
+*.tsbuildinfo
+next-env.d.ts

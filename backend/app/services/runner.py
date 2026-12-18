@@ -16,6 +16,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ..config import get_settings
+from . import polyglot
 
 RESULT_MARKER = "<<<HAVEN_RESULT>>>"
 MAX_OUTPUT = 20_000
@@ -53,13 +54,14 @@ class RunResult:
     timed_out: bool
 
 
-def _compile_command(language: str, path: str, workdir: str) -> list[str] | None:
+def _compile_command(language: str, paths: list[str], workdir: str) -> list[str] | None:
     if language == "java":
-        return [shutil.which("javac"), "-encoding", "UTF-8", path]
+        return [shutil.which("javac"), "-encoding", "UTF-8", *paths]
     if language == "cpp":
-        return [shutil.which("g++"), "-O2", "-std=c++17", path, "-o", os.path.join(workdir, "main.exe")]
+        return [shutil.which("g++"), "-O2", "-std=c++17", *[p for p in paths if p.endswith(".cpp")], "-o",
+                os.path.join(workdir, "main.exe")]
     if language == "go":
-        return [shutil.which("go"), "build", "-o", os.path.join(workdir, "main.exe"), path]
+        return [shutil.which("go"), "build", "-o", os.path.join(workdir, "main.exe"), *paths]
     return None
 
 
@@ -76,12 +78,39 @@ def _command(language: str, path: str, workdir: str) -> list[str]:
     raise ValueError(f"Unsupported language: {language}")
 
 
+def _sandbox_ids() -> tuple[int, int] | None:
+    """uid/gid that submitted code runs as, when the API runs as root inside its container.
+
+    Submissions then can't read the API's environment (secrets) through /proc, its uploads or its files.
+    """
+    name = get_settings().run_as_user
+    if os.name != "posix" or not name or os.geteuid() != 0:
+        return None
+    import pwd
+
+    entry = pwd.getpwnam(name)
+    return entry.pw_uid, entry.pw_gid
+
+
+def _demote(ids: tuple[int, int] | None) -> None:
+    if ids:
+        os.setgroups([])
+        os.setgid(ids[1])
+        os.setuid(ids[0])
+
+
+def _compile_preexec():
+    ids = _sandbox_ids()
+    return (lambda: _demote(ids)) if ids else None
+
+
 def _limits(language: str):
     if os.name != "posix":
         return None
     import resource
 
     settings = get_settings()
+    ids = _sandbox_ids()
 
     def apply():
         cpu = int(settings.run_timeout_seconds) + 1
@@ -91,8 +120,23 @@ def _limits(language: str):
         if language == "python":
             mem = settings.run_memory_mb * 1024 * 1024
             resource.setrlimit(resource.RLIMIT_AS, (mem, mem))
+        _demote(ids)
 
     return apply
+
+
+def _hand_over(workdir: str) -> None:
+    """Give the run folder (and the shared Go cache) to the sandbox user."""
+    ids = _sandbox_ids()
+    if not ids:
+        return
+    GO_CACHE.mkdir(parents=True, exist_ok=True)
+    for path in (GO_CACHE.parent, GO_CACHE):
+        os.chown(path, *ids)
+    for root, dirs, files in os.walk(workdir):
+        os.chown(root, *ids)
+        for name in files:
+            os.chown(os.path.join(root, name), *ids)
 
 
 def _env(workdir: str) -> dict:
@@ -105,7 +149,8 @@ def _env(workdir: str) -> dict:
     return env
 
 
-def execute(language: str, source: str, stdin: str = "", max_output: int = MAX_OUTPUT) -> RunResult:
+def execute(language: str, source: str, stdin: str = "", max_output: int = MAX_OUTPUT,
+            extra_files: dict[str, str] | None = None) -> RunResult:
     settings = get_settings()
     if not language_available(language):
         return RunResult("", f"{LANGUAGES.get(language, {}).get('label', language)} is not installed on this server",
@@ -114,13 +159,20 @@ def execute(language: str, source: str, stdin: str = "", max_output: int = MAX_O
         path = os.path.join(workdir, LANGUAGES[language]["file"])
         with open(path, "w", encoding="utf-8") as f:
             f.write(source)
+        paths = [path]
+        for name, content in (extra_files or {}).items():
+            extra = os.path.join(workdir, name)
+            with open(extra, "w", encoding="utf-8") as f:
+                f.write(content)
+            paths.append(extra)
         env = _env(workdir)
-        compile_cmd = _compile_command(language, path, workdir)
+        _hand_over(workdir)
+        compile_cmd = _compile_command(language, paths, workdir)
         if compile_cmd:
             GO_CACHE.mkdir(parents=True, exist_ok=True)
             try:
                 comp = subprocess.run(compile_cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                                      cwd=workdir, env=env, timeout=COMPILE_TIMEOUT)
+                                      cwd=workdir, env=env, timeout=COMPILE_TIMEOUT, preexec_fn=_compile_preexec())
             except subprocess.TimeoutExpired:
                 return RunResult("", "Compilation timed out", -1, 0, True)
             if comp.returncode != 0:
@@ -195,10 +247,19 @@ def _normalize(value, compare: str):
 
 def run_tests(problem: dict, language: str, code: str, tests: list[dict]) -> dict:
     """Run `code` against `tests` and return a structured verdict."""
-    fn = problem["function"][language]
-    driver = _python_driver(fn) if language == "python" else _js_driver(fn)
-    # The result payload can be large; only the learner's own prints are trimmed below
-    result = execute(language, code + driver, json.dumps([t["input"] for t in tests]), max_output=HARNESS_MAX_OUTPUT)
+    stdin = json.dumps([t["input"] for t in tests])
+    if language in polyglot.TYPED_LANGUAGES:
+        built = polyglot.build(language, problem, code)
+        if built is None:
+            return {"time_ms": 0, "total": len(tests), "status": "Not Supported", "passed": 0, "cases": [], "stdout": "",
+                    "stderr": f"{LANGUAGES[language]['label']} isn't available for this problem yet. Use Python or JavaScript."}
+        source, extra = built
+        result = execute(language, source, stdin, max_output=HARNESS_MAX_OUTPUT, extra_files=extra)
+    else:
+        fn = problem["function"][language]
+        driver = _python_driver(fn) if language == "python" else _js_driver(fn)
+        # The result payload can be large; only the learner's own prints are trimmed below
+        result = execute(language, code + driver, stdin, max_output=HARNESS_MAX_OUTPUT)
 
     base = {"time_ms": round(result.time_ms, 1), "total": len(tests)}
     if result.timed_out:

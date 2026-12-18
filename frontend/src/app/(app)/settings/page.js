@@ -6,6 +6,7 @@ import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { usePersona } from "@/lib/usePersona";
 import Avatar from "@/components/Avatar";
+import ThemePicker from "@/components/ThemePicker";
 import { Button, Card, PageHeader, cx } from "@/components/ui";
 
 const ROLES = [
@@ -35,10 +36,12 @@ export default function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-4xl animate-fade-up">
-      <PageHeader eyebrow="Settings" title="Your profile & interviewer" />
+      <PageHeader eyebrow="Settings" title="Your Profile, Theme and Interviewer" />
 
-      <Card className="p-6">
-        <h2 className="font-semibold">Choose your AI interviewer</h2>
+      <ThemePicker />
+
+      <Card className="mt-6 p-6">
+        <h2 className="font-semibold">Choose your interviewer</h2>
         <p className="mt-1 text-sm text-muted">They run your interviews, coach you while you code and check your setup on camera.</p>
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
           {personas.map((p) => {
@@ -47,7 +50,7 @@ export default function SettingsPage() {
               <button key={p.id} onClick={() => save({ persona_id: p.id })} disabled={saving}
                 className={cx("flex items-center gap-4 rounded-2xl border-2 p-4 text-left transition",
                   selected ? "border-brand bg-brand/10" : "border-line hover:border-faint")}>
-                <Avatar persona={p} size={96} state={selected ? "speaking" : "idle"} level={selected ? 0.3 : 0} />
+                <Avatar persona={p} size={120} state="idle" />
                 <div className="min-w-0 flex-1">
                   <p className="flex items-center gap-2 font-semibold">{p.name} {selected && <Check className="size-4 text-brand" />}</p>
                   <p className="text-xs text-muted">{p.title}</p>

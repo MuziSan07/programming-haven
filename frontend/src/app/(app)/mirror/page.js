@@ -69,7 +69,7 @@ export default function MirrorPage() {
       setMessages((m) => [...m, { role: "assistant", content: r.reply }]);
       if (voiceOn) speaker.speak(r.reply);
     } catch (err) {
-      setMessages((m) => [...m, { role: "assistant", content: `⚠️ ${err.message}` }]);
+      setMessages((m) => [...m, { role: "assistant", content: `Something went wrong: ${err.message}` }]);
     } finally {
       setBusy(false);
     }
@@ -114,7 +114,7 @@ export default function MirrorPage() {
               </div>
             )}
             {camera === "on" && (
-              <span className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full bg-black/60 px-2.5 py-1 text-xs text-white">
+              <span className="absolute top-3 left-3 flex items-center gap-1.5 rounded-[4px] bg-black/60 px-2.5 py-1 text-xs text-white">
                 <span className="size-2 animate-pulse rounded-full bg-bad" /> {name} can see you
               </span>
             )}
@@ -129,7 +129,7 @@ export default function MirrorPage() {
 
         <Card className="flex min-h-[520px] flex-col">
           <div className="flex items-center gap-4 border-b border-line p-4">
-            <Avatar persona={persona} size={88} level={speaker.level} state={avatarState} />
+            <Avatar persona={persona} size={140} level={speaker.level} state={avatarState} utterance={speaker.utterance} />
             <div className="flex-1">
               <p className="text-lg font-semibold">{name}</p>
               <p className="text-xs text-muted">{persona?.title}</p>
@@ -158,7 +158,7 @@ export default function MirrorPage() {
           <div className="flex flex-wrap gap-2 px-4 pb-2">
             {PROMPTS.map((p) => (
               <button key={p} onClick={() => ask(p)} disabled={busy}
-                className="rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text disabled:opacity-40">
+                className="rounded-[4px] border border-line px-3 py-1 text-xs text-muted hover:border-brand hover:text-text disabled:opacity-40">
                 {p}
               </button>
             ))}

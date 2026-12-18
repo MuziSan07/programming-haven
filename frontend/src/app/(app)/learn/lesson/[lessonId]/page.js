@@ -226,7 +226,7 @@ export default function LessonPage() {
               )}
               {!checked.correct && (
                 <button onClick={() => setTutorOpen(true)} className="mt-2 text-sm font-medium text-brand hover:underline">
-                  Ask Haven why →
+                  Ask Haven why
                 </button>
               )}
             </div>

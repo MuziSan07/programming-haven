@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import {
-  Bot, ChevronLeft, CircleCheck, Clock, History, Lightbulb, Play, RotateCcw, Send, Sparkles, Trophy, Zap,
+  Bot, ChevronLeft, CircleCheck, ClipboardCheck, Clock, Flame, History, Lightbulb, MessageSquare, Play, RotateCcw, Send, Trophy, Zap,
 } from "lucide-react";
 import { formatDuration, useActiveTime } from "@/lib/useActiveTime";
 import { usePersona } from "@/lib/usePersona";
@@ -83,8 +83,8 @@ function CoachTab({ problem, language, code }) {
       </div>
 
       <div className="rounded-2xl border border-line p-4">
-        <p className="flex items-center gap-2 text-sm font-semibold"><Sparkles className="size-4 text-brand-2" /> AI code review</p>
-        <p className="mt-1 text-xs text-muted">Get graded like a Toptal or Turing reviewer would grade you.</p>
+        <p className="flex items-center gap-2 text-sm font-semibold"><ClipboardCheck className="size-4 text-brand-2" /> AI code review</p>
+        <p className="mt-1 text-xs text-muted">Get graded the way a strict hiring reviewer would grade you.</p>
         <Button size="sm" className="mt-3" onClick={getReview} loading={busy === "review"}>Review my code</Button>
         {review && (
           <div className="mt-4 animate-fade-up space-y-4">
@@ -206,7 +206,7 @@ function Workspace({ problem, setProblem }) {
   const TABS = [
     { id: "description", label: "Problem", icon: null },
     { id: "coach", label: "AI Coach", icon: Bot },
-    { id: "chat", label: "Ask AI", icon: Sparkles },
+    { id: "chat", label: "Ask AI", icon: MessageSquare },
     { id: "submissions", label: "Submissions", icon: History },
   ];
 
@@ -289,6 +289,11 @@ function Workspace({ problem, setProblem }) {
               <p className="mt-4 flex items-center justify-center gap-1 text-lg font-bold text-brand">
                 <Zap className="size-5" /> +{celebrate.xp_gained} XP
               </p>
+            )}
+            {celebrate.daily && (
+              <Link href="/daily" className="mt-4 flex items-center justify-center gap-2 rounded-xl border border-warn/30 bg-warn/10 px-3 py-2 text-sm font-medium text-warn">
+                <Flame className="size-4" /> Daily challenge complete +{celebrate.daily.bonus_xp} XP, rank #{celebrate.daily.rank}
+              </Link>
             )}
             <div className="mt-6 flex gap-3">
               <Button className="flex-1" onClick={() => { setCelebrate(null); setTab("coach"); }}>Get AI review</Button>

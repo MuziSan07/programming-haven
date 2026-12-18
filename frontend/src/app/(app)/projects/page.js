@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, Building, Clock, Hammer } from "lucide-react";
+import { ArrowRight, Clock, Hammer } from "lucide-react";
 import { useApi } from "@/lib/useApi";
 import { Badge, Card, ErrorState, PageHeader, PageLoader, cx, scoreColor } from "@/components/ui";
+import { TechChip } from "@/components/TechLogo";
 
 const LEVEL_TONE = { Basic: "ok", Intermediate: "cyan", Advanced: "warn", Expert: "bad" };
 
@@ -21,12 +22,12 @@ export default function ProjectsPage() {
   return (
     <div className="mx-auto max-w-7xl animate-fade-up">
       <PageHeader eyebrow="Take-Home Projects" title="Real take-home assignments, for every niche"
-        description="The projects companies and talent networks actually assign. Build it, submit your code, and get reviewed against the same rubric a senior reviewer would use." />
+        description="The kind of projects hiring teams actually assign. Build it, submit your code, and get reviewed against the same rubric a senior reviewer would use." />
 
       <div className="mb-3 flex flex-wrap gap-2">
         {["", ...data.niches].map((n) => (
           <button key={n || "all"} onClick={() => setNiche(n)}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
               niche === n ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {n || "All niches"}{n && <span className="ml-1 opacity-60">{counts[n]}</span>}
           </button>
@@ -60,16 +61,10 @@ export default function ProjectsPage() {
               <h2 className="mt-4 font-semibold">{p.title}</h2>
               <p className="mt-1 line-clamp-3 flex-1 text-sm text-muted">{p.summary}</p>
               <div className="mt-4 flex flex-wrap gap-1.5">
-                {(p.tech || []).slice(0, 5).map((t) => (
-                  <span key={t} className="rounded-md bg-surface-2 px-2 py-0.5 text-[11px] text-muted">{t}</span>
-                ))}
+                {(p.tech || []).slice(0, 5).map((t) => <TechChip key={t} name={t} />)}
               </div>
               <div className="mt-5 flex items-center justify-between border-t border-line pt-4 text-xs text-muted">
                 <span className="flex items-center gap-1"><Clock className="size-3.5" />~{p.hours}h</span>
-                {p.companies?.length > 0 && (
-                  <span className="flex min-w-0 items-center gap-1 truncate"><Building className="size-3.5 shrink-0" />
-                    <span className="truncate">{p.companies.slice(0, 2).join(", ")}</span></span>
-                )}
                 {p.best_score !== null && p.best_score !== undefined ? (
                   <span className="font-bold" style={{ color: scoreColor(p.best_score) }}>Best {p.best_score}</span>
                 ) : (

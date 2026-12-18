@@ -11,7 +11,7 @@ export function cx(...classes) {
 
 const BUTTON_VARIANTS = {
   primary:
-    "bg-brand text-white hover:bg-brand/90 shadow-[0_8px_30px_-10px] shadow-brand/60 disabled:shadow-none",
+    "bg-cta text-white hover:bg-cta/90",
   secondary: "bg-surface-2 text-text border border-line hover:bg-surface-3",
   ghost: "text-muted hover:text-text hover:bg-surface-2",
   success: "bg-ok text-white hover:bg-ok/90",
@@ -26,7 +26,7 @@ const BUTTON_SIZES = {
 
 export function Button({ variant = "primary", size = "md", href, loading, className, children, ...props }) {
   const classes = cx(
-    "inline-flex shrink-0 items-center justify-center rounded-xl font-medium transition active:scale-[0.98]",
+    "inline-flex shrink-0 items-center justify-center rounded-md font-semibold transition active:scale-[0.98]",
     "disabled:cursor-not-allowed disabled:opacity-50",
     BUTTON_VARIANTS[variant],
     BUTTON_SIZES[size],
@@ -57,7 +57,7 @@ export function Card({ className, children, ...props }) {
 
 const BADGE_TONES = {
   neutral: "bg-surface-3 text-muted",
-  brand: "bg-brand/15 text-[#b4a3ff]",
+  brand: "bg-brand/12 text-brand",
   cyan: "bg-brand-2/15 text-brand-2",
   ok: "bg-ok/15 text-ok",
   warn: "bg-warn/15 text-warn",
@@ -66,7 +66,7 @@ const BADGE_TONES = {
 
 export function Badge({ tone = "neutral", className, children }) {
   return (
-    <span className={cx("inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium",
+    <span className={cx("inline-flex items-center gap-1 rounded-[3px] px-2 py-0.5 text-xs font-semibold",
       BADGE_TONES[tone], className)}>
       {children}
     </span>
@@ -83,7 +83,7 @@ export function Progress({ value, className, color }) {
         className="h-full rounded-full transition-all duration-700"
         style={{
           width: `${Math.max(0, Math.min(100, value))}%`,
-          background: color || "linear-gradient(90deg, var(--color-brand), var(--color-brand-2))",
+          background: color || "var(--color-brand)",
         }}
       />
     </div>
@@ -104,19 +104,13 @@ export function Ring({ value, size = 140, stroke = 12, label, sublabel, color })
   return (
     <div className="relative inline-flex items-center justify-center" style={{ width: size, height: size }}>
       <svg width={size} height={size} className="-rotate-90">
-        <defs>
-          <linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#7c5cff" />
-            <stop offset="100%" stopColor="#22d3ee" />
-          </linearGradient>
-        </defs>
         <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="var(--color-surface-3)" strokeWidth={stroke} />
         <circle
           cx={size / 2}
           cy={size / 2}
           r={r}
           fill="none"
-          stroke={color || "url(#ring-grad)"}
+          stroke={color || "var(--color-brand)"}
           strokeWidth={stroke}
           strokeLinecap="round"
           strokeDasharray={c}

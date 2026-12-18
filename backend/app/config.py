@@ -33,9 +33,19 @@ class Settings(BaseSettings):
     admin_emails: str = ""
     groq_vision_model: str = "qwen/qwen3.8-27b"
 
+    # Uploaded books (PDF / EPUB) live on disk here, outside git
+    books_dir: str = (BACKEND_DIR / "uploads" / "books").as_posix()
+    max_book_mb: int = 200
+
+    # Job seekers' resumes, outside git
+    resumes_dir: str = (BACKEND_DIR / "uploads" / "resumes").as_posix()
+    max_resume_mb: int = 5
+
     # Code runner limits
     run_timeout_seconds: float = 5.0
     run_memory_mb: int = 256
+    # Linux user that submitted code runs as when the API runs as root (the Docker image sets it)
+    run_as_user: str = ""
 
     @property
     def cors_origin_list(self) -> list[str]:

@@ -1,4 +1,6 @@
-export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+// 127.0.0.1 rather than localhost: on Windows "localhost" tries IPv6 first and each new connection stalls
+// In production the API is served from the same origin under /api (Caddy routes it), so the base is empty.
+export const API_URL = process.env.NEXT_PUBLIC_API_URL || (process.env.NODE_ENV === "production" ? "" : "http://127.0.0.1:8000");
 
 const TOKEN_KEY = "haven_token";
 
@@ -47,7 +49,7 @@ export async function api(path, { method, body, form, raw, signal } = {}) {
     });
   } catch (err) {
     if (err.name === "AbortError") throw err;
-    throw new ApiError("Can't reach the Programming Haven server. Is the backend running?", 0);
+    throw new ApiError("Can't reach the Programmers Heaven server. Is the backend running?", 0);
   }
 
   if (!res.ok) {

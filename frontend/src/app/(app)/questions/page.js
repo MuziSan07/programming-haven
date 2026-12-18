@@ -1,9 +1,9 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import {
-  ArrowRight, Building, ChevronLeft, Circle, CircleCheck, CircleDot, CircleQuestionMark, Lightbulb, Send, Sparkles,
-  Zap,
+  ArrowRight, BookOpen, ChevronLeft, Circle, CircleCheck, CircleDot, CircleQuestionMark, Lightbulb, Send, Zap,
 } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
@@ -93,12 +93,6 @@ function Practice({ question, onAnswered, onNext, onBack }) {
       </div>
       <h2 className="mt-4 text-lg leading-snug font-semibold"><RichText text={question.question} /></h2>
       {question.code && <CodeBlock code={question.code} className="mt-4" />}
-      {question.companies?.length > 0 && (
-        <p className="mt-3 flex flex-wrap items-center gap-1.5 text-xs text-muted">
-          <Building className="size-3.5" /> Reported at:
-          {question.companies.map((c) => <span key={c} className="rounded-md bg-surface-2 px-2 py-0.5">{c}</span>)}
-        </p>
-      )}
 
       {question.type === "mcq" ? (
         <div className="mt-5 grid gap-2.5">
@@ -177,7 +171,7 @@ function Practice({ question, onAnswered, onNext, onBack }) {
           )}
           {result.model_answer && (
             <div className="rounded-xl border border-brand/30 bg-brand/5 p-4">
-              <p className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-brand"><Sparkles className="size-3.5" /> Model answer</p>
+              <p className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-brand"><BookOpen className="size-3.5" /> Model answer</p>
               <Markdown>{result.model_answer}</Markdown>
             </div>
           )}
@@ -198,8 +192,9 @@ function Practice({ question, onAnswered, onNext, onBack }) {
 }
 
 export default function QuestionBankPage() {
-  const [topic, setTopic] = useState("");
-  const [level, setLevel] = useState("");
+  const searchParams = useSearchParams();
+  const [topic, setTopic] = useState(() => searchParams.get("topic") || "");
+  const [level, setLevel] = useState(() => searchParams.get("level") || "");
   const [type, setType] = useState("");
   const [activeId, setActiveId] = useState(null);
   const [statusOverride, setStatusOverride] = useState({});
@@ -245,7 +240,7 @@ export default function QuestionBankPage() {
       <div className="mb-4 flex flex-wrap items-center gap-2">
         {["", ...data.levels].map((lv) => (
           <button key={lv || "all"} onClick={() => { setLevel(lv); setActiveId(null); }}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
               level === lv ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {lv || "All levels"}
           </button>

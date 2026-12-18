@@ -15,7 +15,7 @@ router = APIRouter(prefix="/api", tags=["activity"])
 
 
 class HeartbeatIn(BaseModel):
-    area: str = Field(pattern="^(learn|dsa|test|interview|project|questions|mirror)$")
+    area: str = Field(pattern="^(learn|dsa|test|interview|project|questions|mirror|mind)$")
     ref: str = Field(default="", max_length=120)
     seconds: int = Field(ge=1, le=60)  # visible, focused seconds since the last heartbeat
 
@@ -50,4 +50,4 @@ def summary(user: User = Depends(get_current_user), db: Session = Depends(get_db
 @router.get("/personas")
 def personas(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     return [{k: p.get(k) for k in ("id", "name", "gender", "title", "personality", "voice", "browser_voice",
-                                   "appearance")} for p in q.personas(db)]
+                                   "appearance", "model_url", "body")} for p in q.personas(db)]

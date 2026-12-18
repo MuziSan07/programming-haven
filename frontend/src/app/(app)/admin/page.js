@@ -2,13 +2,17 @@
 
 import { useMemo, useState } from "react";
 import {
-  BookOpen, Brain, CircleCheck, Database, Download, Eye, EyeOff, LayoutDashboard, Plus, RotateCcw, Save, Search,
-  Shield, ShieldCheck, Trash, TriangleAlert, Upload, Users, X,
+  BookOpen, Brain, BriefcaseBusiness, CircleCheck, Library, Database, Download, Eye, EyeOff, Gavel, LayoutDashboard, Plus, RotateCcw, Save, Search, Shield, ShieldAlert, ShieldCheck, Trash, TriangleAlert, Trophy, Upload, Users, X,
 } from "lucide-react";
 import { API_URL, getToken } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { useApi } from "@/lib/useApi";
 import CodeEditor from "@/components/CodeEditor";
+import BooksTab from "@/components/admin/BooksTab";
+import HackathonsTab from "@/components/admin/HackathonsTab";
+import JobsTab from "@/components/admin/JobsTab";
+import IntegrityTab from "@/components/admin/IntegrityTab";
+import ModerationTab from "@/components/admin/ModerationTab";
 import { Badge, Button, Card, ErrorState, PageHeader, PageLoader, Spinner, cx } from "@/components/ui";
 
 const KINDS = [
@@ -19,7 +23,7 @@ const KINDS = [
 
 // Starting points for "New item", matching backend/app/content/seed/SCHEMA.md
 const TEMPLATES = {
-  track: { id: "new-track", title: "New Track", icon: "📘", color: "#7c5cff", available: true,
+  track: { id: "new-track", title: "New Track", icon: "python", color: "#7c5cff", available: true,
     description: "One sentence.", units: [{ id: "new-u1", title: "Foundations", description: "Short", level: "Basic" }] },
   lesson: { id: "new-lesson", track_id: "python", unit_id: "py-u1", title: "New lesson", minutes: 5, steps: [
     { type: "concept", title: "Heading", body: "Explanation with `inline code`.", code: "print('hello')" },
@@ -312,7 +316,7 @@ function ContentTab() {
       <div className="flex flex-wrap gap-2">
         {KINDS.map((k) => (
           <button key={k.id} onClick={() => { setKind(k.id); setEditing(null); setSearch(""); }}
-            className={cx("rounded-full px-3 py-1.5 text-xs font-medium transition",
+            className={cx("rounded-[4px] px-3 py-1.5 text-xs font-medium transition",
               kind === k.id ? "bg-brand text-white" : "bg-surface-2 text-muted hover:text-text")}>
             {k.label}
           </button>
@@ -544,7 +548,12 @@ function UsersTab() {
 
 const TABS = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
+  { id: "jobs", label: "Jobs", icon: BriefcaseBusiness },
   { id: "content", label: "Content", icon: Database },
+  { id: "moderation", label: "Moderation", icon: Gavel },
+  { id: "integrity", label: "Integrity", icon: ShieldAlert },
+  { id: "hackathons", label: "Hackathons", icon: Trophy },
+  { id: "books", label: "Books", icon: Library },
   { id: "knowledge", label: "Interviewer knowledge", icon: Brain },
   { id: "users", label: "Users", icon: Users },
 ];
@@ -567,8 +576,8 @@ export default function AdminPage() {
   return (
     <div className="mx-auto max-w-7xl animate-fade-up">
       <PageHeader eyebrow="Admin" title="Content & platform console"
-        description="Add lessons, questions, problems, mock tests, projects and interviewer knowledge without touching code. Everything is validated, and code is executed, before it goes live." />
-      <div className="mb-6 flex gap-1 overflow-x-auto border-b border-line">
+        description="Manage content, moderate the community, run hackathons and train the interviewer without touching code." />
+      <div className="mb-6 flex flex-wrap gap-1 border-b border-line">
         {TABS.map(({ id, label, icon: Icon }) => (
           <button key={id} onClick={() => setTab(id)}
             className={cx("flex shrink-0 items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition",
@@ -578,7 +587,12 @@ export default function AdminPage() {
         ))}
       </div>
       {tab === "overview" && <Overview />}
+      {tab === "jobs" && <JobsTab />}
       {tab === "content" && <ContentTab />}
+      {tab === "moderation" && <ModerationTab />}
+      {tab === "integrity" && <IntegrityTab />}
+      {tab === "hackathons" && <HackathonsTab />}
+      {tab === "books" && <BooksTab />}
       {tab === "knowledge" && <KnowledgeTab />}
       {tab === "users" && <UsersTab />}
     </div>

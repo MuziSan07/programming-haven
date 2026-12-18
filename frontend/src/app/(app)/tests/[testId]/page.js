@@ -1,6 +1,6 @@
 "use client";
 
-import { useParams, useRouter } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Camera, CircleCheck, ClipboardCheck, Clock, Code, Maximize, Play, ShieldCheck, TriangleAlert, User,
@@ -12,6 +12,7 @@ import { useProctor } from "@/lib/useProctor";
 import CodeEditor from "@/components/CodeEditor";
 import ProblemStatement from "@/components/ProblemStatement";
 import TestResults from "@/components/TestResults";
+import VettingBanner from "@/components/vetting/VettingBanner";
 import { Badge, Button, Card, CodeBlock, ErrorState, PageLoader, RichText, cx } from "@/components/ui";
 
 function formatTime(ms) {
@@ -29,7 +30,7 @@ function CameraBox({ proctor, videoRef, className }) {
         <div className="absolute inset-0 flex items-center justify-center text-faint"><Camera className="size-8" /></div>
       )}
       {camera === "on" && (
-        <span className={cx("absolute bottom-2 left-2 flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold",
+        <span className={cx("absolute bottom-2 left-2 flex items-center gap-1 rounded-[4px] px-2 py-0.5 text-[10px] font-semibold",
           !detectorReady ? "bg-surface-3 text-muted" : faceOk ? "bg-ok/90 text-white" : "bg-bad/90 text-white")}>
           <User className="size-3" />
           {!detectorReady ? "Starting AI…" : faces === 0 ? "No face" : faces > 1 ? `${faces} faces` : "Face OK"}
@@ -43,6 +44,7 @@ function PreCheck({ test, proctor, attachVideo, onStart, starting }) {
   const ready = proctor.camera === "on";
   return (
     <div className="mx-auto max-w-4xl animate-fade-up">
+      <VettingBanner />
       <Badge tone="brand">{test.style}</Badge>
       <h1 className="mt-3 text-3xl font-bold">{test.title}</h1>
       <p className="mt-2 text-muted">{test.description}</p>
@@ -90,6 +92,9 @@ function PreCheck({ test, proctor, attachVideo, onStart, starting }) {
 export default function TestRunnerPage() {
   const { testId } = useParams();
   const router = useRouter();
+  const params = useSearchParams();
+  const vettingRun = params.get("vetting");
+  const applicationId = params.get("application");
   const { setUser } = useAuth();
   const { data: test, error, loading, reload } = useApi(`/api/tests/${testId}`);
   const [session, setSession] = useState(null); // { attempt_id, test, endsAt }
@@ -136,13 +141,13 @@ export default function TestRunnerPage() {
       });
       setUser(result.user);
       proctor.stop();
-      router.push(`/tests/result/${session.attempt_id}`);
+      router.push(`/tests/result/${session.attempt_id}${vettingRun ? `?vetting=${vettingRun}` : applicationId ? `?application=${applicationId}` : ""}`);
     } catch (err) {
       submittedRef.current = false;
       setSubmitting(false);
       setStartError(err.message);
     }
-  }, [session, answers, code, proctor, router, setUser]);
+  }, [session, answers, code, proctor, router, setUser, vettingRun, applicationId]);
 
   // Countdown + auto-submit
   useEffect(() => {

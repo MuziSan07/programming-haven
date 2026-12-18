@@ -12,6 +12,7 @@ venv/
 *.sqlite3
 .pytest_cache/
 .cache/
+backend/uploads/
 
 # Node / Next.js
 node_modules/
@@ -28,3 +29,8 @@ Thumbs.db
 
 # Local tool settings
 .claude/
+
+# Personal books kept in the project folder (never commit)
+/*.pdf
+/*.epub
+/*.docx

@@ -12,7 +12,7 @@ from ..services import ai
 router = APIRouter(prefix="/api/ai", tags=["ai"])
 
 TUTOR_SYSTEM = (
-    "You are Haven, a friendly, encouraging programming tutor inside Programming Haven, a platform that "
+    "You are Haven, a friendly, encouraging programming tutor inside Programmers Heaven, a platform that "
     "prepares developers for technical screenings at remote talent networks. Explain concepts simply, use "
     "short code examples, and keep answers under 180 words unless asked for more. If the learner is working "
     "on an exercise, guide them toward the answer with questions and hints instead of giving the full "
