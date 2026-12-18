@@ -38,7 +38,9 @@ services:
       db: { condition: service_healthy }
     # Submitted code runs in here, so keep the container tight.
     cap_drop: [ALL]
-    cap_add: [SETUID, SETGID, CHOWN, KILL]
+    # The API needs these to hand each run folder to the "runner" user and clean it up afterwards.
+    # Submitted code gets none of them: switching to "runner" clears every capability.
+    cap_add: [SETUID, SETGID, CHOWN, KILL, DAC_OVERRIDE, FOWNER]
     security_opt: ["no-new-privileges:true"]
     pids_limit: 512
     mem_limit: 4g

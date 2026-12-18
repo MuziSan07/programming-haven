@@ -1,13 +1,13 @@
 # Programmers Heaven API (FastAPI) with the toolchains the code runner needs.
-FROM node:22-slim AS node
+FROM node:22-trixie-slim AS node
 
-FROM python:3.12-slim
+FROM python:3.12-slim-trixie
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 
 # Java, C++ and Go for submissions; Node.js is copied from the official image.
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends openjdk-17-jdk-headless g++ golang-go tini \
+    && apt-get install -y --no-install-recommends openjdk-21-jdk-headless g++ golang-go tini \
     && rm -rf /var/lib/apt/lists/*
 COPY --from=node /usr/local/bin/node /usr/local/bin/node
 
