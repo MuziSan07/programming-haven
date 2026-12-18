@@ -19,6 +19,8 @@ done
 
 $compose exec -T caddy caddy reload --config /etc/caddy/Caddyfile >/dev/null 2>&1 || true
 docker image prune -f >/dev/null
+# Nightly backup at 03:30 UTC (the first deploy has no crontab yet, so tolerate an empty one)
 chmod +x backup.sh
-( crontab -l 2>/dev/null | grep -v 'haven/backup.sh'; echo "30 3 * * * $PWD/backup.sh >> $HOME/backups/backup.log 2>&1" ) | crontab -
+mkdir -p "$HOME/backups" && chmod 700 "$HOME/backups"
+{ crontab -l 2>/dev/null | grep -v 'haven/backup.sh' || true; echo "30 3 * * * $PWD/backup.sh >> $HOME/backups/backup.log 2>&1"; } | crontab -
 echo "deployed $tag"
