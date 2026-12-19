@@ -4,8 +4,7 @@ name: Deploy
 
 on:
   push:
-    # Remove feature/community-hackathons once it is merged into main.
-    branches: [main, feature/community-hackathons]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:

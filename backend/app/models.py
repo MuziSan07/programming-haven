@@ -23,6 +23,19 @@ class User(Base):
     is_admin: Mapped[bool] = mapped_column(Boolean, default=False)
     # "learner" uses the training platform; "seeker" is a free job-seeker account that applies for jobs
     account_type: Mapped[str] = mapped_column(String(12), default="learner")
+    # Accounts that existed before email verification count as verified; sign ups set this to False
+    email_verified: Mapped[bool] = mapped_column(Boolean, default=True)
+    verify_code_hash: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    verify_expires: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    verify_sent_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    verify_attempts: Mapped[int] = mapped_column(Integer, default=0)
+    # Password reset codes work the same way as verification codes
+    reset_code_hash: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    reset_expires: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    reset_sent_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    reset_attempts: Mapped[int] = mapped_column(Integer, default=0)
+    # Part of every login token; a password reset bumps it so old sessions stop working
+    token_version: Mapped[int] = mapped_column(Integer, default=0)
     xp: Mapped[int] = mapped_column(Integer, default=0)
     streak: Mapped[int] = mapped_column(Integer, default=0)
     last_active: Mapped[date | None] = mapped_column(Date, nullable=True)

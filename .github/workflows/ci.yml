@@ -4,8 +4,8 @@ name: CI
 on:
   pull_request:
   push:
-    # Deploy branches run these same checks inside deploy.yml
-    branches-ignore: [main, feature/community-hackathons]
+    # main runs these same checks inside deploy.yml
+    branches-ignore: [main]
   workflow_call:
 
 permissions:

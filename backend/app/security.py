@@ -26,15 +26,22 @@ def verify_password(password: str, stored: str) -> bool:
         return False
 
 
-def create_token(user_id: int) -> str:
+def create_token(user_id: int, version: int = 0) -> str:
+    """`version` is the user's token_version: bumping it (password reset) signs out every old token."""
     settings = get_settings()
     expires = datetime.now(timezone.utc) + timedelta(minutes=settings.jwt_expire_minutes)
-    return jwt.encode({"sub": str(user_id), "exp": expires}, settings.jwt_secret, algorithm="HS256")
+    return jwt.encode({"sub": str(user_id), "ver": version, "exp": expires}, settings.jwt_secret, algorithm="HS256")
+
+
+def decode_token_claims(token: str) -> tuple[int, int] | None:
+    """(user id, token version), or None when the token is invalid or expired."""
+    try:
+        payload = jwt.decode(token, get_settings().jwt_secret, algorithms=["HS256"])
+        return int(payload["sub"]), int(payload.get("ver", 0))
+    except (jwt.PyJWTError, KeyError, ValueError, TypeError):
+        return None
 
 
 def decode_token(token: str) -> int | None:
-    try:
-        payload = jwt.decode(token, get_settings().jwt_secret, algorithms=["HS256"])
-        return int(payload["sub"])
-    except (jwt.PyJWTError, KeyError, ValueError):
-        return None
+    claims = decode_token_claims(token)
+    return claims[0] if claims else None
