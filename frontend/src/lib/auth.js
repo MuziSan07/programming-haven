@@ -41,8 +41,10 @@ export function AuthProvider({ children }) {
     };
   }, []);
 
+  // Returns the user, or { verification_required, email, resend_in } when the email still needs its code
   const signIn = useCallback(async (path, payload) => {
     const data = await api(path, { body: payload });
+    if (data.verification_required) return data;
     clearApiCache();
     setToken(data.token);
     setUser(data.user);
@@ -57,6 +59,10 @@ export function AuthProvider({ children }) {
       refresh,
       login: (email, password) => signIn("/api/auth/login", { email, password }),
       register: (payload) => signIn("/api/auth/register", payload),
+      verifyEmail: (email, code) => signIn("/api/auth/verify-email", { email, code }),
+      resendCode: (email) => api("/api/auth/resend-code", { body: { email } }),
+      forgotPassword: (email) => api("/api/auth/forgot-password", { body: { email } }),
+      resetPassword: (email, code, password) => signIn("/api/auth/reset-password", { email, code, password }),
       logout: () => {
         clearApiCache();
         setToken(null);

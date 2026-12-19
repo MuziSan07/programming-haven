@@ -41,6 +41,18 @@ class Settings(BaseSettings):
     resumes_dir: str = (BACKEND_DIR / "uploads" / "resumes").as_posix()
     max_resume_mb: int = 5
 
+    # Outgoing email (verification codes). Email stays off until SMTP_HOST and SMTP_FROM are set,
+    # and while it is off new accounts are verified automatically.
+    smtp_host: str = ""
+    smtp_port: int = 587
+    # "starttls" (port 587), "ssl" (port 465) or "none" (local test servers only)
+    smtp_security: str = "starttls"
+    smtp_user: str = ""
+    smtp_password: str = ""
+    smtp_from: str = ""
+    smtp_from_name: str = "Programmers Heaven"
+    verify_code_minutes: int = 15
+
     # Code runner limits
     run_timeout_seconds: float = 5.0
     run_memory_mb: int = 256
