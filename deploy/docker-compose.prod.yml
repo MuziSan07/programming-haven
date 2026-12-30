@@ -66,6 +66,8 @@ services:
       - "443:443/udp"
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS in .env}
+      # Comma separated. The default is a name that never exists, so nothing redirects.
+      REDIRECT_ADDRESSES: ${REDIRECT_ADDRESSES:-http://redirects.invalid}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data

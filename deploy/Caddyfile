@@ -1,4 +1,10 @@
-# HTTPS certificates are issued and renewed automatically for SITE_ADDRESS.
+# HTTPS certificates are issued and renewed automatically for every address here.
+
+# Other names for the site (www, the second domain, the first test link) go to the main address
+{$REDIRECT_ADDRESSES} {
+	redir https://{$SITE_ADDRESS}{uri} 308
+}
+
 {$SITE_ADDRESS} {
 	encode zstd gzip
 

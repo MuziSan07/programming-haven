@@ -15,7 +15,7 @@ env:
   IMAGE_PREFIX: ghcr.io/muzisan07/programming-haven
   DEPLOY_HOST: ${{ vars.DEPLOY_HOST || '169.58.157.3' }}
   DEPLOY_USER: ${{ vars.DEPLOY_USER || 'dev' }}
-  SITE_ADDRESS: ${{ vars.SITE_ADDRESS || '169-58-157-3.sslip.io' }}
+  SITE_ADDRESS: ${{ vars.SITE_ADDRESS || 'moonwalker-ai.club' }}
 
 jobs:
   checks:
@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: production
-      url: https://${{ vars.SITE_ADDRESS || '169-58-157-3.sslip.io' }}
+      url: https://${{ vars.SITE_ADDRESS || 'moonwalker-ai.club' }}
     permissions:
       contents: read
       packages: read
