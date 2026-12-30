@@ -14,8 +14,9 @@ from ..deps import get_current_user
 from ..models import ProfileReview, User
 from ..services import ai
 from ..services.coach import target_info
+from ..services import plans
 
-router = APIRouter(prefix="/api/career", tags=["career"])
+router = APIRouter(prefix="/api/career", tags=["career"], dependencies=[Depends(plans.guard("practice", "Profile review"))])
 
 MAX_UPLOAD = 5 * 1024 * 1024
 MAX_TEXT = 20_000

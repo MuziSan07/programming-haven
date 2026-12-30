@@ -5,7 +5,7 @@ import { useParams } from "next/navigation";
 import { Check, ChevronLeft, Lock, Star } from "lucide-react";
 import { useApi } from "@/lib/useApi";
 import TechLogo from "@/components/TechLogo";
-import { Badge, ErrorState, LEVEL_TONE, PageLoader, cx } from "@/components/ui";
+import { Badge, Button, ErrorState, LEVEL_TONE, PageLoader, cx } from "@/components/ui";
 
 // Zig-zag offsets for the Duolingo-style path
 const OFFSETS = [0, 56, 84, 56, 0, -56, -84, -56];
@@ -31,6 +31,15 @@ export default function PathPage() {
           <p className="text-sm text-muted">{path.description}</p>
         </div>
       </div>
+
+      {path.plan_locked && (
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 rounded-md border border-line bg-surface-2 px-5 py-4">
+          <p className="text-sm">
+            {path.free_lessons ? `The first ${path.free_lessons} lessons are free. A plan opens the rest.` : "This path is not in your plan."}
+          </p>
+          <Button href="/plans" size="sm">See Plans</Button>
+        </div>
+      )}
 
       {path.units.map((unit, u) => (
         <section key={unit.id} className="mb-12">

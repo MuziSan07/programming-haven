@@ -12,10 +12,10 @@ from ..deps import get_current_user
 from ..models import User, VettingRun
 from ..routers import interviews
 from ..routers.auth import user_out
-from ..services import vetting as v
+from ..services import vetting as v, plans
 from ..services.gamification import evaluate
 
-router = APIRouter(prefix="/api/vetting", tags=["vetting"])
+router = APIRouter(prefix="/api/vetting", tags=["vetting"], dependencies=[Depends(plans.guard("practice", "Mock vetting"))])
 
 LEVELS = ("Junior", "Mid-level", "Senior")
 
@@ -148,6 +148,7 @@ def begin_stage(run_id: int, index: int, user: User = Depends(get_current_user),
     d, st = v.stage_defs(run.platform)[index], run.stages[index]
     started = v.now()
     if d["type"] == "interview":
+        plans.check_interview_quota(db, user)
         session = interviews.start(interviews.StartIn(kind=d["kind"], role=run.role, level=run.level,
                                                       language=run.language), user, db)
         st["ref"] = session["id"]

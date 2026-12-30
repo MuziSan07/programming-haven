@@ -2,9 +2,9 @@
 // Plain English, Title Case headings, no dashes, no emojis, no company names.
 
 export const COMPANY = {
-  name: "Moonwalk AI",
+  name: "Moonwalker AI",
   product: "Programmers Heaven",
-  tagline: "A Moonwalk AI product",
+  tagline: "A Moonwalker AI product",
   stage: "Beta",
 };
 
@@ -276,7 +276,7 @@ export const NAV = [
     [{ label: "For Hiring Teams", href: "/hiring-teams" }, { label: "Post a Role", href: "/contact" }],
   ] },
   { label: "Company", columns: [
-    [{ label: "About Programmers Heaven", href: "/about" }, { label: "Moonwalk AI", href: "/moonwalk-ai" }, { label: "How It Works", href: "/how-it-works" }],
+    [{ label: "About Programmers Heaven", href: "/about" }, { label: "Moonwalker AI", href: "/moonwalker-ai" }, { label: "How It Works", href: "/how-it-works" }],
     [{ label: "Contact Us", href: "/contact" }, { label: "Privacy", href: "/privacy" }, { label: "Terms", href: "/terms" }],
   ] },
 ];
@@ -286,25 +286,26 @@ export const FOOTER = [
   { title: "Interviews", links: [...INTERVIEWS.map((i) => ({ label: i.title, href: `/prepare/${i.slug}` })), { label: "Mock Vetting", href: "/mock-vetting" }] },
   { title: "Roles", links: ROLES.map((r) => ({ label: r.title, href: `/roles/${r.slug}` })) },
   { title: "Jobs", links: [{ label: "Open Jobs", href: "/jobs" }, { label: "Join as a Job Seeker", href: "/register?type=seeker" }, { label: "For Hiring Teams", href: "/hiring-teams" }] },
-  { title: "Company", links: [{ label: "About", href: "/about" }, { label: "Moonwalk AI", href: "/moonwalk-ai" }, { label: "How It Works", href: "/how-it-works" }, { label: "Contact", href: "/contact" }, { label: "Privacy", href: "/privacy" }, { label: "Terms", href: "/terms" }] },
+  { title: "Company", links: [{ label: "About", href: "/about" }, { label: "Pricing", href: "/pricing" }, { label: "Moonwalker AI", href: "/moonwalker-ai" }, { label: "How It Works", href: "/how-it-works" }, { label: "Contact", href: "/contact" }, { label: "Privacy", href: "/privacy" }, { label: "Terms", href: "/terms" }] },
 ];
 
 // ---------------------------------------------------------------- simple pages
 
 export const PAGES = {
   "about": {
-    eyebrow: "ABOUT US", title: "We Help Developers Get Hired",
-    intro: "Programmers Heaven is where developers practise every round of a hiring process, from the first coding test to the final interview, and then apply for real jobs in the same place. It is a Moonwalk AI product.",
+    eyebrow: "ABOUT US", title: "Confidence Comes From Competence",
+    intro: "Clean code leads to confident hiring. We help programmers at every level grow, prove their skills and find the right opportunities. We give companies trusted talent for secure, well built software, at a price that works for both.",
     sections: [
-      ["Why We Built It", "Most developers who fail a hiring process do not fail for lack of skill. They fail because they have never practised the format: the clock, the camera, the follow up question, the silence. We built one place to practise all of it, with honest feedback after every step."],
-      ["What We Believe", "Practice should feel like the real thing. Feedback should be specific and kind but never vague. A good developer should be able to prove it, whatever their background, and find work that fits."],
-      ["Who It Is For", "Beginners who are learning their first language, experienced developers preparing for a strict screen, and hiring teams who want candidates who have already proven their skills."],
+      ["Why We Built It", "AI can generate code. It cannot take responsibility for it. Security still depends on people who can read the code and understand what they ship. We teach programming, sharpen expert skills and prepare candidates for timed technical tests. Hiring teams get a faster route to qualified developers."],
+      ["What We Believe", "Real preparation means real conditions. Feedback should be honest, clear and constructive. Skills matter more than pedigree, and every candidate deserves a fair chance to prove their worth. AI can speed up good work, but only people who understand it can use it safely."],
+      ["Who It Is For", "Programmers who want to learn, improve and prove themselves, and companies that want to discover and hire the right talent."],
+      ["Built by Moonwalker AI", "Programmers Heaven is a product of Moonwalker AI. Built by experts, honestly priced and properly supported."],
     ],
     facts: [["Interview questions", "905"], ["Coding problems", "218"], ["Take home projects", "40"], ["Timed tests", "20"]],
   },
-  "moonwalk-ai": {
-    eyebrow: "OUR COMPANY", title: "Built by Moonwalk AI",
-    intro: "Moonwalk AI is the company behind Programmers Heaven. We build practical software that helps people learn, practise and get to work.",
+  "moonwalker-ai": {
+    eyebrow: "OUR COMPANY", title: "Built by Moonwalker AI",
+    intro: "Moonwalker AI is the company behind Programmers Heaven. We build practical software that helps people learn, practise and get to work.",
     sections: [
       ["Our Mission", "Make it possible for any capable developer to prove their skills and find good work, wherever they live and whatever their background."],
       ["What We Make", "Programmers Heaven is our first product: interview practice, study plans and a jobs board with vetting built in."],

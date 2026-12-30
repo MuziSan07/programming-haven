@@ -14,6 +14,9 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import StudyPlan, User
 from ..services import coach
+from ..services import plans
+
+LOCKED = [Depends(plans.guard("coach", "The career coach"))]
 
 router = APIRouter(prefix="/api/coach", tags=["coach"])
 
@@ -63,12 +66,12 @@ def levels():
     return [{"id": k, "label": v["label"], "weeks": v["weeks"]} for k, v in coach.EXPERIENCE.items()]
 
 
-@router.get("/analysis")
+@router.get("/analysis", dependencies=LOCKED)
 def analysis(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     return coach.analyse(db, user)
 
 
-@router.get("/plan")
+@router.get("/plan", dependencies=LOCKED)
 def get_plan(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     plan = _active(db, user)
     if not plan:
@@ -95,7 +98,7 @@ class PlanIn(BaseModel):
     start: Literal["today", "tomorrow", "monday"] = "today"
 
 
-@router.post("/plan")
+@router.post("/plan", dependencies=LOCKED)
 def create_plan(body: PlanIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     target = coach.resolve_target(body.target)
     if not target:
@@ -141,7 +144,7 @@ def _replan(db: Session, user: User, plan: StudyPlan, today: date) -> None:
     plan.coach = {"adjusted_week": week, "notes": notes, "analysis": analysis_data}
 
 
-@router.post("/plan/replan")
+@router.post("/plan/replan", dependencies=LOCKED)
 def replan(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     plan = _active(db, user)
     if not plan:
@@ -157,7 +160,7 @@ class ToggleIn(BaseModel):
     done: bool
 
 
-@router.post("/plan/tasks")
+@router.post("/plan/tasks", dependencies=LOCKED)
 def toggle(body: ToggleIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     plan = _active(db, user)
     if not plan:
@@ -174,7 +177,7 @@ def toggle(body: ToggleIn, user: User = Depends(get_current_user), db: Session =
     raise HTTPException(404, "Task not found")
 
 
-@router.delete("/plan")
+@router.delete("/plan", dependencies=LOCKED)
 def stop_plan(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     plan = _active(db, user)
     if plan:

@@ -15,6 +15,7 @@ from ..routers.auth import user_out
 from ..services import runner
 from ..services.gamification import cert_out, evaluate, issue_certificate
 from ..services.scoring import XP_TEST, award
+from ..services import plans
 
 router = APIRouter(prefix="/api/tests", tags=["tests"])
 
@@ -53,12 +54,12 @@ def history(user: User = Depends(get_current_user), db: Session = Depends(get_db
              "finished_at": a.finished_at.isoformat() if a.finished_at else None} for a in attempts]
 
 
-@router.get("/{test_id}")
+@router.get("/{test_id}", dependencies=[Depends(plans.guard("practice", "This test", ("test", "test_id")))])
 def get_test(test_id: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     return public_test(_test(db, test_id))
 
 
-@router.post("/{test_id}/start")
+@router.post("/{test_id}/start", dependencies=[Depends(plans.guard("practice", "This test", ("test", "test_id")))])
 def start(test_id: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     test = _test(db, test_id)
     attempt = TestAttempt(user_id=user.id, test_id=test_id, violations=[], result={})

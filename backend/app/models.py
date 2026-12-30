@@ -36,6 +36,12 @@ class User(Base):
     reset_attempts: Mapped[int] = mapped_column(Integer, default=0)
     # Part of every login token; a password reset bumps it so old sessions stop working
     token_version: Mapped[int] = mapped_column(Integer, default=0)
+    # Subscription: see services/plans.py. plan_skills holds the three skills a Basic member chose.
+    plan: Mapped[str] = mapped_column(String(12), default="free")
+    plan_interval: Mapped[str | None] = mapped_column(String(8), nullable=True)  # monthly | yearly
+    plan_expires: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    plan_skills: Mapped[list | None] = mapped_column(JSON(none_as_null=True), default=list, nullable=True)
+    plan_request: Mapped[dict | None] = mapped_column(JSON(none_as_null=True), nullable=True)  # waiting for the team
     xp: Mapped[int] = mapped_column(Integer, default=0)
     streak: Mapped[int] = mapped_column(Integer, default=0)
     last_active: Mapped[date | None] = mapped_column(Date, nullable=True)

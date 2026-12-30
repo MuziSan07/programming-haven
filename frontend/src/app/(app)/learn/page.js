@@ -23,7 +23,8 @@ export default function LearnPage() {
               <div className="flex items-start justify-between">
                 <TechLogo slug={p.icon} label={p.title} size={56} />
                 {p.available ? (
-                  pct === 100 ? <Badge tone="ok">Completed</Badge> : pct > 0 ? <Badge tone="brand">In progress</Badge> : null
+                  pct === 100 ? <Badge tone="ok">Completed</Badge> : pct > 0 ? <Badge tone="brand">In progress</Badge>
+                    : p.plan_locked ? <Badge><Lock className="size-3" /> {p.free_lessons ? `First ${p.free_lessons} lessons free` : "Not in your plan"}</Badge> : null
                 ) : (
                   <Badge><Lock className="size-3" /> Coming soon</Badge>
                 )}
@@ -51,7 +52,7 @@ export default function LearnPage() {
               className="card group flex flex-col p-6 transition hover:-translate-y-0.5 hover:border-brand/50">
               {body}
               <span className="mt-4 flex items-center gap-1 text-sm font-medium text-brand">
-                {p.lessons_completed ? "Continue" : "Start path"}
+                {p.lessons_completed ? "Continue" : p.plan_locked && !p.free_lessons ? "Look inside" : "Start path"}
                 <ArrowRight className="size-4 transition group-hover:translate-x-1" />
               </span>
             </Link>

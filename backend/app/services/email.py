@@ -83,7 +83,7 @@ def send_code_email(to: str, name: str, code: str, minutes: int, purpose: str) -
         f"Your Programmers Heaven {words['label']} is {code}\n\n"
         f"{words['where']} The code works for {minutes} minutes.\n\n"
         f"{words['ignore']}\n\n"
-        "Programmers Heaven\nA Moonwalk AI product\n"
+        "Programmers Heaven\nA Moonwalker AI product\n"
     )
     html = f"""<!doctype html>
 <html><body style="margin:0;background:#f3f5f9;font-family:Arial,Helvetica,sans-serif;color:#0f1b2d">
@@ -100,7 +100,7 @@ def send_code_email(to: str, name: str, code: str, minutes: int, purpose: str) -
           <p style="margin:0 0 8px;font-size:14px;color:#51607a">The code works for {minutes} minutes.</p>
           <p style="margin:0;font-size:14px;color:#51607a">{words['ignore']}</p>
         </td></tr>
-        <tr><td style="padding:16px 28px;border-top:1px solid #e2e7ef;font-size:12px;color:#8592a8">A Moonwalk AI product</td></tr>
+        <tr><td style="padding:16px 28px;border-top:1px solid #e2e7ef;font-size:12px;color:#8592a8">A Moonwalker AI product</td></tr>
       </table>
     </td></tr>
   </table>

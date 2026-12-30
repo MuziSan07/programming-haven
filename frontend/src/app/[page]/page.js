@@ -59,7 +59,7 @@ export default async function InfoPage({ params }) {
       {page === "about" && p.sections ? (
         <section className="mx-auto max-w-6xl px-4 py-24 sm:px-8">
           <SectionTitle title="What Drives Us" />
-          <BigIconGrid items={[...p.sections, ["Built by Moonwalk AI", "Programmers Heaven is a Moonwalk AI product, built by a small team that cares about honest practice."]]} />
+          <BigIconGrid items={p.sections} />
         </section>
       ) : p.sections && <SectionPairs sections={p.sections} />}
       {p.steps && (

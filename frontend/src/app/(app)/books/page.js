@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Library, Search } from "lucide-react";
+import { Library, Lock, Search } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { useApi } from "@/lib/useApi";
 import { Button, Card, ErrorState, PageHeader, PageLoader, cx } from "@/components/ui";
@@ -15,6 +15,7 @@ function BookTile({ book }) {
       <div className="transition group-hover:-translate-y-0.5">
         <BookCover book={book} className="shadow-lg shadow-black/30 group-hover:border-brand/50" />
       </div>
+      {book.locked && <p className="mt-2 flex items-center gap-1 text-xs font-medium text-muted"><Lock className="size-3" /> Not in your plan</p>}
       {pct > 0 && (
         <div className="mt-2 h-1 overflow-hidden rounded-full bg-surface-3">
           <div className="h-full rounded-full bg-brand" style={{ width: `${pct}%` }} />

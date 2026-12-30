@@ -53,6 +53,10 @@ class Settings(BaseSettings):
     smtp_from_name: str = "Programmers Heaven"
     verify_code_minutes: int = 15
 
+    # Subscription plans. Off during the beta: everyone keeps full access.
+    plans_enabled: bool = False
+    interviews_per_month: int = 20  # Diamond members; job application interviews don't count
+
     # Code runner limits
     run_timeout_seconds: float = 5.0
     run_memory_mb: int = 256

@@ -11,6 +11,9 @@ from ..models import Submission, User
 from ..routers.auth import user_out
 from ..services import ai, daily, polyglot, runner
 from ..services.scoring import XP_PROBLEM, award, solved_slugs
+from ..services import plans
+
+LOCKED = [Depends(plans.guard("practice", "Coding problems"))]
 
 router = APIRouter(prefix="/api/dsa", tags=["dsa"])
 
@@ -22,7 +25,7 @@ def _problem(db: Session, slug: str) -> dict:
     return problem
 
 
-@router.get("/problems")
+@router.get("/problems", dependencies=LOCKED)
 def list_problems(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     solved = solved_slugs(db, user.id)
     attempted = set(db.scalars(select(Submission.problem_slug).where(Submission.user_id == user.id)))
@@ -39,7 +42,7 @@ def list_problems(user: User = Depends(get_current_user), db: Session = Depends(
     }
 
 
-@router.get("/problems/{slug}")
+@router.get("/problems/{slug}", dependencies=LOCKED)
 def get_problem(slug: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     data = public_problem(_problem(db, slug))
     problem = _problem(db, slug)
@@ -64,11 +67,12 @@ class CodeIn(BaseModel):
 @router.post("/run")
 def run(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
+    plans.check_code_run(db, user, body.slug)  # timed tests run code here too
     samples = [t for t in problem["tests"] if not t.get("hidden", False)]
     return runner.run_tests(problem, body.language, body.code, samples)
 
 
-@router.post("/submit")
+@router.post("/submit", dependencies=LOCKED)
 def submit(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     first_solve = body.slug not in solved_slugs(db, user.id)
@@ -97,7 +101,7 @@ HINT_STYLE = {
 }
 
 
-@router.post("/hint")
+@router.post("/hint", dependencies=LOCKED)
 def hint(body: HintIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     messages = [
@@ -112,7 +116,7 @@ def hint(body: HintIn, user: User = Depends(get_current_user), db: Session = Dep
     return {"hint": text, "level": body.level, "ai": used_ai}
 
 
-@router.post("/review")
+@router.post("/review", dependencies=LOCKED)
 def review(body: CodeIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     messages = [
@@ -174,7 +178,7 @@ class CompanionIn(BaseModel):
     history: list[CompanionMsg] = Field(default_factory=list, max_length=20)
 
 
-@router.post("/companion")
+@router.post("/companion", dependencies=LOCKED)
 def companion(body: CompanionIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     problem = _problem(db, body.slug)
     persona = q.persona(db, user.persona_id)

@@ -7,7 +7,7 @@ from ..content import queries as q
 from ..database import get_db
 from ..deps import get_current_user
 from ..models import User
-from ..services import ai
+from ..services import ai, plans
 
 router = APIRouter(prefix="/api/ai", tags=["ai"])
 
@@ -87,7 +87,7 @@ class MirrorIn(BaseModel):
     history: list[ChatMessage] = Field(default_factory=list, max_length=12)
 
 
-@router.post("/mirror")
+@router.post("/mirror", dependencies=[Depends(plans.guard("practice", "Test your interviewer"))])
 def mirror(body: MirrorIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     """'Test your interviewer': the persona looks through the camera and answers questions about appearance,
     background, lighting and interview readiness."""

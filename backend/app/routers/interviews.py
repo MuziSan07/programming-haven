@@ -16,7 +16,7 @@ from ..deps import get_current_user
 from ..models import InterviewSession, User
 from ..routers.auth import user_out
 from ..routers.rounds import XP_ROUND, _check_files
-from ..services import ai, integrity, speech
+from ..services import ai, integrity, plans, speech
 from ..services.rounds import TEST_FILE, run_challenge
 from ..services.scoring import XP_INTERVIEW, award
 
@@ -459,7 +459,7 @@ def _panel_lines(data: dict, panel_ids: list[str], default_speaker: str) -> list
     return entries
 
 
-@router.post("")
+@router.post("", dependencies=[Depends(plans.interview_guard)])
 def start(body: StartIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     if body.kind not in KINDS:
         raise HTTPException(400, "Unknown interview type")

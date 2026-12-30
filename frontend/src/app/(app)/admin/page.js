@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import {
-  BookOpen, Brain, BriefcaseBusiness, CircleCheck, Library, Database, Download, Eye, EyeOff, Gavel, LayoutDashboard, Plus, RotateCcw, Save, Search, Shield, ShieldAlert, ShieldCheck, Trash, TriangleAlert, Trophy, Upload, Users, X,
+  BookOpen, Brain, BriefcaseBusiness, CircleCheck, CreditCard, Library, Database, Download, Eye, EyeOff, Gavel, LayoutDashboard, Plus, RotateCcw, Save, Search, Shield, ShieldAlert, ShieldCheck, Trash, TriangleAlert, Trophy, Upload, Users, X,
 } from "lucide-react";
 import { API_URL, getToken } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
@@ -13,6 +13,7 @@ import HackathonsTab from "@/components/admin/HackathonsTab";
 import JobsTab from "@/components/admin/JobsTab";
 import IntegrityTab from "@/components/admin/IntegrityTab";
 import ModerationTab from "@/components/admin/ModerationTab";
+import PlansTab from "@/components/admin/PlansTab";
 import { Badge, Button, Card, ErrorState, PageHeader, PageLoader, Spinner, cx } from "@/components/ui";
 
 const KINDS = [
@@ -549,6 +550,7 @@ function UsersTab() {
 const TABS = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "jobs", label: "Jobs", icon: BriefcaseBusiness },
+  { id: "plans", label: "Plans", icon: CreditCard },
   { id: "content", label: "Content", icon: Database },
   { id: "moderation", label: "Moderation", icon: Gavel },
   { id: "integrity", label: "Integrity", icon: ShieldAlert },
@@ -588,6 +590,7 @@ export default function AdminPage() {
       </div>
       {tab === "overview" && <Overview />}
       {tab === "jobs" && <JobsTab />}
+      {tab === "plans" && <PlansTab />}
       {tab === "content" && <ContentTab />}
       {tab === "moderation" && <ModerationTab />}
       {tab === "integrity" && <IntegrityTab />}

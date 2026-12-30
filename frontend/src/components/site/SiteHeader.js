@@ -84,6 +84,7 @@ function MobileMenu({ onClose }) {
             )}
           </div>
         ))}
+        <Link href="/pricing" onClick={onClose} className="block border-b border-hero-fg/15 py-4 text-lg font-semibold">Pricing</Link>
         <Link href="/register" onClick={onClose} className="mt-6 block rounded-md bg-cta py-4 text-center font-semibold text-white">Start Practising Free</Link>
         <Link href="/login" onClick={onClose} className="mt-3 block py-3 text-center">Log In</Link>
       </nav>
@@ -105,7 +106,7 @@ export default function SiteHeader() {
         <header className="mx-auto max-w-6xl px-4 sm:px-8">
           <div className="flex items-center gap-4 border-b border-hero-fg/15 py-4">
             <Logo />
-            <span className="hidden border-l border-hero-fg/20 pl-4 text-sm text-hero-fg/65 md:inline">A Moonwalk AI product</span>
+            <span className="hidden border-l border-hero-fg/20 pl-4 text-sm text-hero-fg/65 md:inline">A Moonwalker AI product</span>
             <div className="flex-1" />
             {home ? (
               <Link href={home} className="hidden rounded-md bg-cta px-5 py-3 text-[15px] font-semibold text-white hover:bg-cta/90 sm:inline-block">
@@ -130,6 +131,7 @@ export default function SiteHeader() {
                 onOpen={() => setOpen(item.label)} onClose={() => setOpen((o) => (o === item.label ? null : o))} />
             ))}
             <Link href="/jobs" className="flex h-11 items-center text-[15px] text-hero-fg/85 hover:text-hero-fg">Open Jobs</Link>
+            <Link href="/pricing" className="flex h-11 items-center text-[15px] text-hero-fg/85 hover:text-hero-fg">Pricing</Link>
             <Link href="/about" className="flex h-11 items-center text-[15px] text-hero-fg/85 hover:text-hero-fg">About Us</Link>
           </nav>
         </header>

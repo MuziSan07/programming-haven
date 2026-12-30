@@ -12,12 +12,12 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import RoundAttempt, User
 from ..routers.auth import user_out
-from ..services import ai
+from ..services import ai, plans
 from ..services.gamification import evaluate
 from ..services.rounds import run_challenge
 from ..services.scoring import award
 
-router = APIRouter(prefix="/api/rounds", tags=["rounds"])
+router = APIRouter(prefix="/api/rounds", tags=["rounds"], dependencies=[Depends(plans.guard("practice", "Debug and review practice"))])
 
 XP_ROUND = {"Easy": 25, "Medium": 45, "Hard": 70, "Expert": 100}
 SEVERITY_WEIGHT = {"critical": 4, "high": 3, "medium": 2, "low": 1}

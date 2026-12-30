@@ -12,8 +12,9 @@ from ..routers.flashcards import add_card
 from ..services import ai
 from ..services.gamification import evaluate
 from ..services.scoring import XP_QUESTION, award
+from ..services import plans
 
-router = APIRouter(prefix="/api/questions", tags=["questions"])
+router = APIRouter(prefix="/api/questions", tags=["questions"], dependencies=[Depends(plans.guard("practice", "The question bank"))])
 
 
 def _public(item: dict) -> dict:

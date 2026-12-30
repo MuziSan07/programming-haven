@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import {
-  Award, BookOpen, Brain, BriefcaseBusiness, ClipboardList, Crown, Search, UserRound, Library, CalendarCheck, Briefcase, Bug, ClipboardCheck, Code, Compass, FileUser, Flame, Layers, LayoutDashboard, LogOut,
+  Award, BookOpen, Brain, BriefcaseBusiness, ClipboardList, CreditCard, Crown, Search, UserRound, Library, CalendarCheck, Briefcase, Bug, ClipboardCheck, Code, Compass, FileUser, Flame, Layers, LayoutDashboard, Lock, LogOut,
   Medal, Menu, Network, MessageSquare, MessagesSquare, Mic, ScanFace, Settings, ShieldCheck, Sword, Swords, Trophy, UsersRound, X, Zap,
 } from "lucide-react";
 import { api } from "@/lib/api";
@@ -12,6 +12,8 @@ import { useAuth } from "@/lib/auth";
 import { Logo } from "./Logo";
 import ThemeSwitcher from "./ThemeSwitcher";
 import { useAppTheme } from "@/lib/theme";
+import { planNeeded } from "@/lib/plans";
+import PlanLock from "./plans/PlanLock";
 import { PageLoader, cx } from "./ui";
 
 export const NAV = [
@@ -42,6 +44,7 @@ export const NAV = [
   { href: "/community", label: "Community", short: "Community", icon: MessagesSquare, section: "Together" },
   { href: "/groups", label: "Study Groups", short: "Groups", icon: UsersRound, section: "Together" },
   { href: "/hackathons", label: "Hackathons", short: "Hackathons", icon: Trophy, section: "Together" },
+  { href: "/plans", label: "Plans", short: "Plans", icon: CreditCard, section: "More" },
   { href: "/settings", label: "Settings", short: "Settings", icon: Settings, section: "More" },
   { href: "/admin", label: "Admin", short: "Admin", icon: ShieldCheck, admin: true, section: "More" },
 ];
@@ -66,9 +69,9 @@ function NavLinks({ mobile, isAdmin, seeker, onNavigate }) {
 }
 
 function NavList({ mobile, pathname = "", isAdmin, seeker, onNavigate }) {
+  const { user } = useAuth();
   const items = seeker ? SEEKER_NAV : NAV.filter((n) => (mobile ? n.mobile : !n.admin || isAdmin));
-  let section = null;
-  return items.map(({ href, label, short, icon: Icon, section: group, exact }) => {
+  return items.map(({ href, label, short, icon: Icon, section: group, exact }, i) => {
     const active = pathname === href || (!exact && pathname.startsWith(`${href}/`))
       || (exact && pathname.startsWith(`${href}/applications`));
     if (mobile) {
@@ -81,8 +84,7 @@ function NavList({ mobile, pathname = "", isAdmin, seeker, onNavigate }) {
         </Link>
       );
     }
-    const heading = group && group !== section ? group : null;
-    section = group;
+    const heading = group && group !== items[i - 1]?.section ? group : null;
     return (
       <div key={href}>
         {heading && (
@@ -93,6 +95,9 @@ function NavList({ mobile, pathname = "", isAdmin, seeker, onNavigate }) {
             active ? "bg-hero-fg/12 font-semibold text-hero-fg" : "text-hero-fg/70 hover:bg-hero-fg/8 hover:text-hero-fg")}>
           <Icon className={cx("size-[18px]", active ? "text-cta" : "text-hero-fg/60")} />
           {label}
+          {!seeker && planNeeded(user, href) && (
+            <Lock className="ml-auto size-3.5 text-hero-fg/45" aria-label={`Needs the ${planNeeded(user, href)} plan`} />
+          )}
         </Link>
       </div>
     );
@@ -156,7 +161,7 @@ function XpBadge({ user }) {
 }
 
 /** Keeps each account type in its own area. Reads the path, so it lives inside Suspense. */
-function AreaGuard({ seeker, children }) {
+function AreaGuard({ user, seeker, children }) {
   const pathname = usePathname();
   const router = useRouter();
   // Job Seekers stay in the jobs area; learners can use everything, jobs included
@@ -164,7 +169,13 @@ function AreaGuard({ seeker, children }) {
   useEffect(() => {
     if (misplaced) router.replace("/seeker");
   }, [misplaced, seeker, router]);
-  return misplaced ? <PageLoader label="Loading" /> : children;
+  if (misplaced) return <PageLoader label="Loading" />;
+  const needed = seeker ? null : planNeeded(user, pathname);
+  if (needed) {
+    const area = NAV.find((n) => pathname === n.href || pathname.startsWith(`${n.href}/`))?.label;
+    return <PlanLock title={area} message={`This is part of the ${needed} plan. You are on ${user.plan.name} now.`} />;
+  }
+  return children;
 }
 
 export default function AppShell({ children }) {
@@ -225,7 +236,7 @@ export default function AppShell({ children }) {
         </header>
         <main className="flex-1 px-4 py-6 pb-24 sm:px-6 lg:px-10 lg:py-8 lg:pb-10">
           <Suspense fallback={<PageLoader label="Loading" />}>
-            <AreaGuard seeker={seeker}>{children}</AreaGuard>
+            <AreaGuard user={user} seeker={seeker}>{children}</AreaGuard>
           </Suspense>
         </main>
       </div>

@@ -6,9 +6,9 @@ from sqlalchemy.orm import Session
 from ..database import get_db
 from ..deps import get_current_user
 from ..models import User
-from ..services import daily
+from ..services import daily, plans
 
-router = APIRouter(prefix="/api/daily", tags=["daily"])
+router = APIRouter(prefix="/api/daily", tags=["daily"], dependencies=[Depends(plans.guard("practice", "The daily challenge"))])
 
 
 @router.get("")

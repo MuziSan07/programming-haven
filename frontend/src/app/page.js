@@ -226,7 +226,7 @@ export default function Landing() {
             ["What do I need for voice interviews?", "A microphone. Live coding and panel rounds work best with a camera too."],
             ["Which languages can I code in?", "Python, JavaScript, Java, C++ and Go run in the browser."],
             ["How do the jobs work?", "Our team posts roles for hiring teams. You apply with a free Job Seeker account and go through the vetting steps each role lists."],
-            ["Who makes Programmers Heaven?", "Programmers Heaven is a product of Moonwalk AI."],
+            ["Who makes Programmers Heaven?", "Programmers Heaven is a product of Moonwalker AI."],
           ]} />
         </div>
       </section>

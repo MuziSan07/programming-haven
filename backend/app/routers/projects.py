@@ -8,7 +8,7 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import ProjectSubmission, User
 from ..routers.auth import user_out
-from ..services import ai, repo_review
+from ..services import ai, plans, repo_review
 from ..services.scoring import XP_PROJECT, award
 
 router = APIRouter(prefix="/api/projects", tags=["projects"])
@@ -45,7 +45,7 @@ def list_projects(user: User = Depends(get_current_user), db: Session = Depends(
     }
 
 
-@router.get("/{pid}")
+@router.get("/{pid}", dependencies=[Depends(plans.guard("practice", "This project", ("project", "pid")))])
 def get_project(pid: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     p = q.project(db, pid)
     if not p:
@@ -62,7 +62,7 @@ class SubmitIn(BaseModel):
     code: str = Field(default="", max_length=120_000)
 
 
-@router.post("/{pid}/submit")
+@router.post("/{pid}/submit", dependencies=[Depends(plans.guard("practice", "This project", ("project", "pid")))])
 def submit(pid: str, body: SubmitIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     p = q.project(db, pid)
     if not p:
@@ -108,7 +108,7 @@ class RepoReviewIn(BaseModel):
     notes: str = Field(default="", max_length=10_000)
 
 
-@router.post("/{pid}/review-repo")
+@router.post("/{pid}/review-repo", dependencies=[Depends(plans.guard("practice", "This project", ("project", "pid")))])
 def review_repo(pid: str, body: RepoReviewIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     p = q.project(db, pid)
     if not p:

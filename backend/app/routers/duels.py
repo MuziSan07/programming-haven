@@ -11,11 +11,11 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import Duel, DuelStats, Submission, User
 from ..routers.auth import user_out
-from ..services import duels as ds
+from ..services import duels as ds, plans
 from ..services import polyglot, runner
 from ..services.gamification import evaluate
 
-router = APIRouter(prefix="/api/duels", tags=["duels"])
+router = APIRouter(prefix="/api/duels", tags=["duels"], dependencies=[Depends(plans.guard("practice", "Duels"))])
 
 DIFFICULTY_PATTERN = "^(Easy|Medium|Hard)$"
 

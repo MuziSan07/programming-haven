@@ -10,6 +10,7 @@ from ..deps import get_current_user
 from ..models import Book, BookProgress, User
 from ..routers.admin import require_admin
 from ..services import books as store
+from ..services import plans
 
 router = APIRouter(prefix="/api", tags=["books"])
 
@@ -65,14 +66,16 @@ def list_books(search: str = "", category: str = "", user: User = Depends(get_cu
     reading = sorted((p for p in progress.values() if 0 < p.percent < 99.5), key=lambda p: p.updated_at, reverse=True)
     by_id = {b.id: b for b in db.scalars(select(Book).where(Book.id.in_([p.book_id for p in reading]),
                                                          Book.published.is_(True)))}
-    return {"books": [_book_out(b, progress.get(b.id)) for b in rows],
+    return {"books": [{**_book_out(b, progress.get(b.id)), "locked": plans.book_locked(user, b)} for b in rows],
             "categories": [{"name": c, "count": n} for c, n in categories],
-            "continue": [_book_out(by_id[p.book_id], p) for p in reading if p.book_id in by_id][:6]}
+            "continue": [_book_out(by_id[p.book_id], p) for p in reading if p.book_id in by_id
+                         and not plans.book_locked(user, by_id[p.book_id])][:6]}
 
 
 @router.get("/books/{book_id}")
 def get_book(book_id: int, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     b = _visible(db, book_id, user)
+    plans.check_book(user, b)
     p = db.scalar(select(BookProgress).where(BookProgress.user_id == user.id, BookProgress.book_id == b.id))
     return _book_out(b, p)
 
@@ -80,6 +83,7 @@ def get_book(book_id: int, user: User = Depends(get_current_user), db: Session =
 @router.get("/books/{book_id}/file")
 def book_file(book_id: int, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     b = _visible(db, book_id, user)
+    plans.check_book(user, b)
     path = store.path_for(b.filename)
     if not path.exists():
         raise HTTPException(410, "The file for this book is missing. Ask an admin to upload it again.")
@@ -106,6 +110,7 @@ class ProgressIn(BaseModel):
 def save_progress(book_id: int, body: ProgressIn, user: User = Depends(get_current_user),
                   db: Session = Depends(get_db)):
     b = _visible(db, book_id, user)
+    plans.check_book(user, b)
     p = db.scalar(select(BookProgress).where(BookProgress.user_id == user.id, BookProgress.book_id == b.id))
     if p is None:
         p = BookProgress(user_id=user.id, book_id=b.id)

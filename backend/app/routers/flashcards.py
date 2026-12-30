@@ -14,8 +14,9 @@ from ..models import Flashcard, FlashcardReview, User
 from ..routers.auth import user_out
 from ..services.gamification import evaluate, review_streak
 from ..services.scoring import award
+from ..services import plans
 
-router = APIRouter(prefix="/api/flashcards", tags=["flashcards"])
+router = APIRouter(prefix="/api/flashcards", tags=["flashcards"], dependencies=[Depends(plans.guard("practice", "Flashcards"))])
 
 XP_PER_REVIEW = 1
 XP_DAILY_CAP = 30

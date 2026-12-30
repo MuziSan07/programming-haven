@@ -16,6 +16,7 @@ from ..models import User
 from ..security import create_token, hash_password, verify_password
 from ..services.email import EmailError, email_enabled, send_reset_code, send_verification_code
 from ..services.scoring import level_for, touch_activity
+from ..services import plans
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
@@ -117,6 +118,7 @@ def user_out(user: User) -> dict:
         "account_type": user.account_type or "learner",
         "xp": user.xp,
         "streak": user.streak,
+        "plan": plans.plan_out(user),
         **level_for(user.xp),
     }
 

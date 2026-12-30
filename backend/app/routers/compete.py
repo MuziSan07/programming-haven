@@ -13,7 +13,7 @@ from ..database import get_db
 from ..deps import get_current_user
 from ..models import Contest, ContestEntry, Submission, User
 from ..routers.auth import user_out
-from ..services import contests as cs
+from ..services import contests as cs, plans
 from ..services import leagues, polyglot, runner
 from ..services.gamification import evaluate
 from ..services.scoring import award
@@ -62,14 +62,14 @@ def _get(db: Session, slug: str) -> Contest:
     return c
 
 
-@router.get("/api/contests")
+@router.get("/api/contests", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def list_contests(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     cs.ensure_weekly(db)
     items = db.scalars(select(Contest).order_by(Contest.starts_at.desc()).limit(12)).all()
     return {"contests": [_contest_out(db, c, user) for c in items]}
 
 
-@router.get("/api/contests/{slug}")
+@router.get("/api/contests/{slug}", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def get_contest(slug: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     c = _get(db, slug)
     data = _contest_out(db, c, user, full=True)
@@ -77,7 +77,7 @@ def get_contest(slug: str, user: User = Depends(get_current_user), db: Session =
     return data
 
 
-@router.post("/api/contests/{slug}/start")
+@router.post("/api/contests/{slug}/start", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def start(slug: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     c = _get(db, slug)
     if cs.phase(c) != "live":
@@ -105,7 +105,7 @@ def _entry_and_problem(db: Session, slug: str, problem_slug: str, user: User):
     return c, entry, problem
 
 
-@router.get("/api/contests/{slug}/problems/{problem_slug}")
+@router.get("/api/contests/{slug}/problems/{problem_slug}", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def contest_problem(slug: str, problem_slug: str, user: User = Depends(get_current_user),
                     db: Session = Depends(get_db)):
     _, entry, problem = _entry_and_problem(db, slug, problem_slug, user)
@@ -125,14 +125,14 @@ class ContestCodeIn(BaseModel):
     code: str = Field(min_length=1, max_length=50_000)
 
 
-@router.post("/api/contests/{slug}/problems/{problem_slug}/run")
+@router.post("/api/contests/{slug}/problems/{problem_slug}/run", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def contest_run(slug: str, problem_slug: str, body: ContestCodeIn, user: User = Depends(get_current_user),
                 db: Session = Depends(get_db)):
     _, _, problem = _entry_and_problem(db, slug, problem_slug, user)
     return runner.run_tests(problem, body.language, body.code, [t for t in problem["tests"] if not t["hidden"]])
 
 
-@router.post("/api/contests/{slug}/problems/{problem_slug}/submit")
+@router.post("/api/contests/{slug}/problems/{problem_slug}/submit", dependencies=[Depends(plans.guard("practice", "Contests"))])
 def contest_submit(slug: str, problem_slug: str, body: ContestCodeIn, user: User = Depends(get_current_user),
                    db: Session = Depends(get_db)):
     c, entry, problem = _entry_and_problem(db, slug, problem_slug, user)

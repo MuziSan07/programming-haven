@@ -4,6 +4,7 @@ import Link from "next/link";
 import { LoaderCircle } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import PlanLock from "@/components/plans/PlanLock";
 
 export function cx(...classes) {
   return classes.filter(Boolean).join(" ");
@@ -142,6 +143,8 @@ export function PageLoader({ label = "Loading" }) {
 }
 
 export function ErrorState({ error, onRetry }) {
+  // 402: the account's plan does not include this
+  if (error?.status === 402) return <PlanLock title="Not in Your Plan" message={error.message} />;
   return (
     <div className="flex min-h-[40vh] flex-col items-center justify-center gap-3 text-center">
       <p className="max-w-md text-sm text-bad">{error?.message || String(error)}</p>
